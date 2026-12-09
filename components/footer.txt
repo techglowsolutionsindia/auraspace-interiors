@@ -1,0 +1,210 @@
+<footer class="site-footer">
+      <!-- Decorative Botanical Illustration -->
+      <svg
+        class="footer-botanical"
+        viewBox="0 0 220 220"
+        fill="currentColor"
+        aria-hidden="true"
+        focusable="false"
+      >
+        <path d="M0 220C65 164 102 96 120 12L124 14C109 103 68 174 5 220Z" />
+        <path d="M48 174C4 145 0 97 14 60C49 91 67 133 48 174Z" />
+        <path d="M77 138C89 91 128 72 164 77C149 115 115 139 77 138Z" />
+        <path d="M106 83C72 57 75 22 92 0C117 26 128 55 106 83Z" />
+        <path d="M24 201C82 162 141 174 187 216C125 228 67 220 24 201Z" />
+      </svg>
+
+      <div class="footer-main">
+        <div class="container">
+          <div class="footer-grid">
+            <!-- Column 01: Business Branding -->
+            <div class="footer-column footer-brand-column">
+              <a
+                class="footer-brand"
+                href="index.html"
+                aria-label="AuraSpace Interiors homepage"
+              >
+                <img
+                  class="brand-icon"
+                  src="assets/images/logo/favicon.svg"
+                  alt=""
+                  loading="lazy"
+                />
+
+                <span class="footer-brand-divider" aria-hidden="true"></span>
+
+                <img
+                  class="brand-wordmark"
+                  src="assets/images/logo/business-logo.svg"
+                  alt=""
+                  loading="lazy"
+                />
+              </a>
+
+              <p class="footer-tagline">Designing Spaces, Inspiring Living.</p>
+
+
+<p class="footer-description">
+  Creative and functional interior design solutions for
+  residential and commercial spaces, thoughtfully crafted to
+  enhance comfort, style, functionality and everyday living
+  with timeless elegance.
+</p>
+
+            </div>
+
+            <!-- Column 02: Quick Links -->
+            <nav class="footer-column" aria-label="Footer quick links">
+              <h2 class="footer-heading">Quick Links</h2>
+
+              <ul class="footer-links">
+                <li><a href="index.html#about">About Us</a></li>
+                <li><a href="index.html#services">Services</a></li>
+                <li><a href="index.html#projects">Projects</a></li>
+                <li><a href="index.html#why-choose-us">Why Choose Us</a></li>
+                <li><a href="index.html#process">Our Process</a></li>
+                <li><a href="index.html#inspirations">Inspirations</a></li>
+              </ul>
+            </nav>
+
+            <!-- Column 03: Services -->
+            <div class="footer-column">
+              <h2 class="footer-heading">Services</h2>
+
+<ul class="footer-links">
+  <li>
+    <a href="services.html#space-planning">Space Planning</a>
+  </li>
+  <li>
+    <a href="modular-kitchens.html">Modular Kitchen Design</a>
+  </li>
+  <li>
+    <a href="residential-interiors.html#living-room">Living Room Interiors</a>
+  </li>
+  <li>
+    <a href="residential-interiors.html#bedroom">Bedroom Interiors</a>
+  </li>
+  <li>
+    <a href="office-interiors.html">Office Interiors</a>
+  </li>
+  <li>
+    <a href="customized-decor.html">Customized Décor Solutions</a>
+  </li>
+</ul>
+            </div>
+
+            <!-- Column 04: Contact Information -->
+            <div class="footer-column">
+              <h2 class="footer-heading">Contact Us</h2>
+
+              <address class="footer-contact">
+                <!-- Address -->
+                <div class="footer-contact-item">
+                  <span class="footer-contact-icon">
+                    <svg
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.7"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"
+                      />
+                      <circle cx="12" cy="10" r="3" />
+                    </svg>
+                  </span>
+
+                  <div>
+                    <span class="footer-contact-label">
+                      Address (Demonstration)
+                    </span>
+
+<p>123 Design Avenue, Andheri, Mumbai – 400053</p>
+                  </div>
+                </div>
+
+                <!-- Phone -->
+                <div class="footer-contact-item">
+                  <span class="footer-contact-icon">
+                    <svg
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.7"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="M22 16.92v3a2 2 0 0 1-2.18 2A19.79 19.79 0 0 1 11.19 18.83A19.5 19.5 0 0 1 5.19 12.83A19.79 19.79 0 0 1 2.1 4.18A2 2 0 0 1 4.09 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.69 2.81a2 2 0 0 1-.45 2.11L8.06 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.33 1.85.56 2.81.69A2 2 0 0 1 22 16.92Z"
+                      />
+                    </svg>
+                  </span>
+
+                  <div>
+                    <span class="footer-contact-label">
+                      Phone (Demonstration)
+                    </span>
+
+                    <p>+91 90000 12345</p>
+                  </div>
+                </div>
+
+                <!-- Email -->
+                <div class="footer-contact-item">
+                  <span class="footer-contact-icon">
+                    <svg
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.7"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <rect x="3" y="5" width="18" height="14" rx="2" />
+                      <path d="m3 7 9 6 9-6" />
+                    </svg>
+                  </span>
+
+                  <div>
+                    <span class="footer-contact-label">
+                      Email (Demonstration)
+                    </span>
+
+                    <p>hello@auraspace-interiors.example</p>
+                  </div>
+                </div>
+              </address>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Footer Copyright and Supporting Page Navigation -->
+      <div class="footer-bottom">
+        <div class="container footer-bottom-container">
+          <p class="footer-copyright">
+            &copy; 2026 AuraSpace Interiors. All Rights Reserved.
+            <span class="footer-demo-notice"> (Demonstration Website) </span>
+          </p>
+
+          <nav class="footer-legal-nav" aria-label="Supporting pages">
+            <ul class="footer-legal-links">
+              <li>
+                <a href="privacy-policy.html">Privacy Policy</a>
+              </li>
+              <li>
+                <a href="terms-and-conditions.html">Terms &amp; Conditions</a>
+              </li>
+              <li>
+                <a href="sitemap.html">Sitemap</a>
+              </li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </footer>

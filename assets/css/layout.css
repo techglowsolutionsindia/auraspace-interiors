@@ -1,0 +1,205 @@
+/* =================================================
+   01. GLOBAL PAGE LAYOUT STARTED
+================================================== */
+
+body {
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1 0 auto;
+  min-width: 0;
+}
+
+.site-header,
+.site-footer {
+  flex-shrink: 0;
+}
+
+/* =================================================
+   01. GLOBAL PAGE LAYOUT ENDED
+================================================== */
+
+/* =================================================
+   02. SHARED CONTENT CONTAINER STARTED
+================================================== */
+
+.container {
+  width: 100%;
+  max-width: var(--container-max-width);
+  margin-inline: auto;
+  padding-inline: var(--container-gutter);
+  min-width: 0;
+}
+
+/* =================================================
+   02. SHARED CONTENT CONTAINER ENDED
+================================================== */
+
+/* =================================================
+   03. GLOBAL SECTION FOUNDATION STARTED
+================================================== */
+
+.section {
+  position: relative;
+  width: 100%;
+  min-width: 0;
+  margin: 0;
+  padding-block: var(--section-padding-y);
+}
+
+.section > .container {
+  min-width: 0;
+}
+
+/* Desktop Viewport-Conscious Section Layout */
+@media (min-width: 1024px) {
+  .section {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-height: var(--section-min-height);
+  }
+}
+
+/* =================================================
+   03. GLOBAL SECTION FOUNDATION ENDED
+================================================== */
+
+/* =================================================
+   04. REUSABLE GRID LAYOUTS STARTED
+================================================== */
+
+.grid {
+  display: grid;
+  gap: var(--section-content-gap);
+  min-width: 0;
+}
+
+.grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--section-content-gap);
+}
+
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--section-content-gap);
+}
+
+.grid-4 {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--section-content-gap);
+}
+
+.grid > *,
+.grid-2 > *,
+.grid-3 > *,
+.grid-4 > * {
+  min-width: 0;
+}
+
+/* =================================================
+   04. REUSABLE GRID LAYOUTS ENDED
+================================================== */
+
+/* =================================================
+   05. REUSABLE FLEX LAYOUTS STARTED
+================================================== */
+
+.flex {
+  display: flex;
+  min-width: 0;
+}
+
+.flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.flex-between {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.flex-wrap {
+  flex-wrap: wrap;
+}
+
+.flex-column {
+  flex-direction: column;
+}
+
+.flex > *,
+.flex-center > *,
+.flex-between > * {
+  min-width: 0;
+}
+
+/* =================================================
+   05. REUSABLE FLEX LAYOUTS ENDED
+================================================== */
+
+/* =================================================
+   06. REUSABLE CONTENT SPACING STARTED
+================================================== */
+
+.stack {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  min-width: 0;
+}
+
+.stack-sm {
+  gap: var(--space-2);
+}
+
+.stack-lg {
+  gap: var(--space-8);
+}
+
+.text-center {
+  text-align: center;
+}
+
+.text-left {
+  text-align: left;
+}
+
+/* =================================================
+   06. REUSABLE CONTENT SPACING ENDED
+================================================== */
+
+/* =================================================
+   07. GLOBAL SCROLL ALIGNMENT CONTRACT STARTED
+================================================== */
+
+/*
+  The authoritative anchor offset is defined in base.css:
+
+  html {
+    scroll-padding-top: var(--header-height);
+  }
+
+  The sticky Navbar remains in normal document flow.
+
+  Individual sections must not introduce additional
+  header-based scroll-margin-top values or JavaScript
+  scrolling offsets.
+
+  Responsive header-height values will be coordinated
+  in responsive.css.
+
+  The actual rendered header height will be synchronized
+  through main.js where necessary.
+*/
+
+/* =================================================
+   07. GLOBAL SCROLL ALIGNMENT CONTRACT ENDED
+================================================== */

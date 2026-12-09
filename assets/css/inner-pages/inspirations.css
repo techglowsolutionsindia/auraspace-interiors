@@ -1,0 +1,1738 @@
+/* =================================================
+   SECTION 01 — INSPIRATIONS HERO — STARTED
+================================================== */
+
+.inspirations-hero-section {
+  box-sizing: border-box;
+  min-height: var(--section-min-height);
+  display: flex;
+  align-items: center;
+  padding-block: 32px;
+}
+
+.inspirations-hero-grid {
+  display: grid;
+  grid-template-columns: 0.92fr 1.08fr;
+  align-items: center;
+  gap: clamp(28px, 4vw, 64px);
+}
+
+.inspirations-hero-content {
+  min-width: 0;
+}
+
+/* Eyebrow */
+
+.inspirations-hero-eyebrow {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: fit-content;
+  margin: 0 auto 18px;
+  gap: 10px;
+}
+
+.inspirations-hero-eyebrow span {
+  display: block;
+  width: 44px;
+  height: 3px;
+  border-radius: 3px;
+  background: #c99b52;
+}
+
+.inspirations-hero-eyebrow p {
+  margin: 0;
+  color: var(--color-primary-dark);
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+}
+
+/* Heading and Description */
+
+.inspirations-hero-content h1 {
+  margin: 0 0 22px;
+  font-family: var(--font-heading);
+  font-size: clamp(36px, 4vw, 62px);
+  font-weight: 700;
+  line-height: 1.12;
+  color: var(--color-primary-dark);
+}
+
+.inspirations-hero-description {
+  margin: 0 0 28px;
+  font-size: clamp(16px, 1.4vw, 19px);
+  line-height: 1.7;
+  color: var(--color-text-muted);
+}
+
+/* Hero Highlights */
+
+.inspirations-hero-highlights {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  margin-bottom: 28px;
+  text-align: left;
+}
+
+.inspirations-hero-highlight {
+  border-left: 3px solid #c99b52;
+  padding-left: 14px;
+}
+
+.inspirations-hero-highlight h2 {
+  margin: 0 0 6px;
+  font-family: var(--font-heading);
+  font-size: 18px;
+  line-height: 1.3;
+  color: var(--color-primary-dark);
+}
+
+.inspirations-hero-highlight p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--color-text-muted);
+}
+
+@media (width < 576px) {
+  .inspirations-hero-highlights {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+}
+
+/* Hero CTA */
+
+.inspirations-hero-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  max-width: 100%;
+  min-height: 52px;
+  box-sizing: border-box;
+  padding: 13px 26px;
+  border: 2px solid #c99b52;
+  border-radius: 50px;
+  background: var(--color-primary-dark);
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.4;
+  text-decoration: none;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  transition: background 0.25s ease,
+              transform 0.25s ease;
+}
+
+.inspirations-hero-button svg {
+  width: 23px;
+  height: 23px;
+  flex-shrink: 0;
+}
+
+.inspirations-hero-button:hover {
+  background: #30483f;
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+.inspirations-hero-button:focus-visible {
+  outline: 3px solid #c99b52;
+  outline-offset: 4px;
+}
+
+/* Editorial Image Composition */
+
+.inspirations-hero-visual {
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  min-width: 0;
+aspect-ratio: 1.10;
+}
+
+.inspirations-hero-visual::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  top: 14%;
+  bottom: 14%;
+  left: 0;
+  width: 77%;
+  border: 2px solid #c99b52;
+  border-radius: 32px;
+  pointer-events: none;
+}
+
+.inspirations-hero-visual figure {
+  position: absolute;
+  margin: 0;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(48, 72, 63, 0.14);
+}
+
+.inspirations-hero-visual img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.inspirations-hero-main-image {
+  top: 6%;
+  bottom: 6%;
+  left: 4%;
+  width: 77%;
+  border-radius: 34px;
+}
+
+.inspirations-hero-dining-image,
+.inspirations-hero-bedroom-image {
+  box-sizing: border-box;
+  width: 34%;
+  aspect-ratio: 1;
+  border: 2px solid #f8f4eb;
+  border-radius: 24px;
+}
+
+.inspirations-hero-dining-image {
+  top: 0;
+  right: 0;
+  z-index: 2;
+}
+
+.inspirations-hero-bedroom-image {
+  bottom: 0;
+  right: 3%;
+  z-index: 3;
+}
+
+/* =================================================
+   SECTION 01 — INSPIRATIONS HERO — ENDED
+================================================== */
+
+
+/* =================================================
+   SECTION 01 — INSPIRATIONS HERO RESPONSIVE — STARTED
+================================================== */
+
+@media (width < 1024px) {
+  .inspirations-hero-section {
+    min-height: 0;
+    padding-block: 48px;
+  }
+
+  .inspirations-hero-grid {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+
+  .inspirations-hero-content {
+    text-align: center;
+  }
+
+  .inspirations-hero-description {
+    max-width: 640px;
+    margin-inline: auto;
+  }
+
+  .inspirations-hero-visual {
+    max-width: 700px;
+    margin-inline: auto;
+  }
+}
+
+@media (width < 576px) {
+  .inspirations-hero-section {
+    padding-block: 36px;
+  }
+
+  .inspirations-hero-grid {
+    gap: 28px;
+  }
+
+  .inspirations-hero-content h1 {
+    font-size: clamp(30px, 8vw, 40px);
+    margin-bottom: 16px;
+  }
+
+  .inspirations-hero-description {
+    font-size: 15px;
+    margin-bottom: 22px;
+  }
+
+  .inspirations-hero-eyebrow p {
+    font-size: 12px;
+    letter-spacing: 2px;
+  }
+
+  .inspirations-hero-button {
+    padding-inline: 18px;
+    font-size: 14px;
+    gap: 10px;
+  }
+
+  .inspirations-hero-main-image {
+    border-radius: 20px;
+  }
+
+  .inspirations-hero-dining-image,
+  .inspirations-hero-bedroom-image {
+    border-radius: 14px;
+  }
+
+  .inspirations-hero-visual::before {
+    border-radius: 20px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .inspirations-hero-button {
+    transition: none;
+  }
+
+  .inspirations-hero-button:hover {
+    transform: none;
+  }
+}
+
+/* =================================================
+   SECTION 01 — INSPIRATIONS HERO RESPONSIVE — ENDED
+================================================== */
+
+/* =================================================
+   SECTION 02 — LIVING ROOM INSPIRATIONS — STARTED
+================================================== */
+
+.living-inspirations-section {
+  box-sizing: border-box;
+  min-height: var(--section-min-height);
+  display: flex;
+  align-items: center;
+  padding-block: 32px;
+}
+
+/* Section Heading */
+
+.living-inspirations-header {
+  text-align: center;
+  margin-bottom: clamp(24px, 3vw, 40px);
+}
+
+.living-inspirations-eyebrow {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: fit-content;
+  margin: 0 auto 16px;
+  gap: 10px;
+}
+
+.living-inspirations-eyebrow span {
+  display: block;
+  width: 44px;
+  height: 3px;
+  border-radius: 3px;
+  background: #c99b52;
+}
+
+.living-inspirations-eyebrow p {
+  margin: 0;
+  color: var(--color-primary-dark);
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+}
+
+.living-inspirations-header h2 {
+  margin: 0 0 12px;
+  font-family: var(--font-heading);
+  font-size: clamp(32px, 3.6vw, 54px);
+  font-weight: 700;
+  line-height: 1.15;
+  color: var(--color-primary-dark);
+}
+
+.living-inspirations-description {
+  max-width: 720px;
+  margin: 0 auto;
+  font-size: clamp(15px, 1.3vw, 18px);
+  line-height: 1.65;
+  color: var(--color-text-muted);
+}
+
+/* Main Editorial Layout */
+
+.living-inspirations-grid {
+  display: grid;
+  grid-template-columns: 1.12fr 0.88fr;
+  align-items: center;
+  gap: clamp(28px, 3.5vw, 56px);
+}
+
+/* Editorial Images */
+
+.living-inspirations-images {
+  display: grid;
+  grid-template-columns: 1.06fr 0.94fr;
+  gap: 16px;
+  min-width: 0;
+}
+
+.living-inspirations-images figure {
+  min-width: 0;
+  margin: 0;
+  height: clamp(300px, 45vh, 460px);
+  overflow: hidden;
+  border-radius: 22px;
+}
+
+.living-inspirations-images img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* Design Highlights */
+
+.living-inspirations-features {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.living-inspirations-feature {
+  display: grid;
+  grid-template-columns: 76px minmax(0, 1fr);
+  align-items: center;
+  gap: 22px;
+  padding-block: 22px;
+}
+
+.living-inspirations-feature:first-child {
+  padding-top: 0;
+}
+
+.living-inspirations-feature:last-child {
+  padding-bottom: 0;
+}
+
+.living-inspirations-feature:not(:last-child) {
+  border-bottom: 1px solid rgba(48, 72, 63, 0.10);
+}
+
+/* Feature Icons */
+
+.living-inspirations-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 76px;
+  height: 76px;
+  border-radius: 16px;
+  background: rgba(201, 155, 82, 0.10);
+  color: #b48336;
+}
+
+.living-inspirations-icon svg {
+  width: 44px;
+  height: 44px;
+}
+
+/* Feature Content */
+
+.living-inspirations-feature-content {
+  border-left: 2px solid #c99b52;
+  padding-left: 22px;
+}
+
+.living-inspirations-feature-content h3 {
+  margin: 0 0 8px;
+  font-family: var(--font-heading);
+  font-size: clamp(23px, 2vw, 32px);
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--color-primary-dark);
+}
+
+.living-inspirations-feature-content p {
+  margin: 0;
+  font-size: clamp(14px, 1.15vw, 17px);
+  line-height: 1.6;
+  color: var(--color-text-muted);
+}
+
+/* =================================================
+   SECTION 02 — LIVING ROOM INSPIRATIONS — ENDED
+================================================== */
+
+
+/* =================================================
+   SECTION 02 — LIVING ROOM INSPIRATIONS RESPONSIVE — STARTED
+================================================== */
+
+@media (width < 1024px) {
+
+  .living-inspirations-section {
+    min-height: 0;
+    padding-block: 48px;
+  }
+
+  .living-inspirations-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .living-inspirations-images {
+    max-width: 760px;
+    width: 100%;
+    margin-inline: auto;
+  }
+
+  .living-inspirations-images figure {
+    height: auto;
+    aspect-ratio: 4 / 5;
+  }
+
+  .living-inspirations-features {
+    max-width: 760px;
+    width: 100%;
+    margin-inline: auto;
+  }
+
+}
+
+@media (width < 576px) {
+
+  .living-inspirations-section {
+    padding-block: 36px;
+  }
+
+  .living-inspirations-header {
+    margin-bottom: 24px;
+  }
+
+  .living-inspirations-eyebrow p {
+    font-size: 12px;
+    letter-spacing: 2px;
+  }
+
+  .living-inspirations-header h2 {
+    font-size: clamp(28px, 7vw, 36px);
+  }
+
+  .living-inspirations-images {
+    gap: 10px;
+  }
+
+  .living-inspirations-images figure {
+    border-radius: 14px;
+  }
+
+  .living-inspirations-grid {
+    gap: 28px;
+  }
+
+  .living-inspirations-feature {
+    grid-template-columns: 56px minmax(0, 1fr);
+    gap: 14px;
+    padding-block: 20px;
+  }
+
+  .living-inspirations-icon {
+    width: 56px;
+    height: 56px;
+    border-radius: 12px;
+  }
+
+  .living-inspirations-icon svg {
+    width: 32px;
+    height: 32px;
+  }
+
+  .living-inspirations-feature-content {
+    padding-left: 14px;
+  }
+
+  .living-inspirations-feature-content h3 {
+    font-size: 23px;
+  }
+
+  .living-inspirations-feature-content p {
+    font-size: 14px;
+  }
+
+}
+
+/* =================================================
+   SECTION 02 — LIVING ROOM INSPIRATIONS RESPONSIVE — ENDED
+================================================== */
+
+/* =================================================
+   SECTION 03 — KITCHEN INSPIRATIONS — STARTED
+================================================== */
+
+.kitchen-inspirations-section {
+  box-sizing: border-box;
+  min-height: var(--section-min-height);
+  display: flex;
+  align-items: center;
+  padding-block: 32px;
+}
+
+.kitchen-inspirations-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.88fr)
+                         minmax(0, 1.12fr);
+  align-items: center;
+  gap: clamp(28px, 3vw, 48px);
+}
+
+.kitchen-inspirations-content {
+  min-width: 0;
+}
+
+/* Eyebrow */
+
+.kitchen-inspirations-eyebrow {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: fit-content;
+  margin: 0 auto 18px;
+  gap: 10px;
+}
+
+.kitchen-inspirations-eyebrow span {
+  display: block;
+  width: 44px;
+  height: 3px;
+  border-radius: 3px;
+  background: #c99b52;
+}
+
+.kitchen-inspirations-eyebrow p {
+  margin: 0;
+  color: var(--color-primary-dark);
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+}
+
+/* Heading and Description */
+
+.kitchen-inspirations-content h2 {
+  margin: 0 0 18px;
+  font-family: var(--font-heading);
+  font-size: clamp(34px, 3.8vw, 58px);
+  font-weight: 700;
+  line-height: 1.08;
+  color: var(--color-primary-dark);
+}
+
+.kitchen-inspirations-content h2 span {
+  display: block;
+  margin-top: 8px;
+  font-size: 0.73em;
+  font-style: italic;
+  font-weight: 500;
+  color: #b48336;
+}
+
+.kitchen-inspirations-description {
+  margin: 0 0 24px;
+  font-size: clamp(15px, 1.3vw, 18px);
+  line-height: 1.65;
+  color: var(--color-text-muted);
+}
+
+/* Four Design Highlights */
+
+.kitchen-essentials-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 18px;
+  margin-bottom: 26px;
+}
+
+.kitchen-essential {
+  display: grid;
+  grid-template-columns: 48px minmax(0, 1fr);
+  align-items: start;
+  gap: 12px;
+  min-width: 0;
+  padding-block: 16px;
+}
+
+.kitchen-essential:nth-child(-n+2) {
+  border-bottom: 1px solid rgba(201, 155, 82, 0.3);
+}
+
+.kitchen-essential:nth-child(odd) {
+  border-right: 1px solid rgba(201, 155, 82, 0.3);
+  padding-right: 12px;
+}
+
+.kitchen-essential-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  background: rgba(201, 155, 82, 0.16);
+  color: #b48336;
+}
+
+.kitchen-essential-icon svg {
+  width: 32px;
+  height: 32px;
+}
+
+.kitchen-essential h3 {
+  margin: 0 0 5px;
+  font-family: var(--font-heading);
+  font-size: clamp(16px, 1.4vw, 21px);
+  line-height: 1.2;
+  color: var(--color-primary-dark);
+}
+
+.kitchen-essential p {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--color-text-muted);
+}
+
+/* Right Image Composition */
+
+.kitchen-inspirations-visual {
+  position: relative;
+  isolation: isolate;
+  min-width: 0;
+  padding: 28px 0 0 20px;
+}
+
+.kitchen-inspirations-image {
+  position: relative;
+  margin: 0;
+  overflow: hidden;
+  border-radius: 24% 10% 22% 10%;
+}
+
+.kitchen-inspirations-image img {
+  display: block;
+  width: 100%;
+  height: clamp(340px, 62svh, 600px);
+  object-fit: cover;
+  object-position: center;
+}
+
+.kitchen-decorative-frame {
+  position: absolute;
+  z-index: -1;
+  top: 10px;
+  left: 0;
+  right: 20px;
+  bottom: 22px;
+  border: 1.5px solid #c99b52;
+  border-radius: 24% 10% 22% 10%;
+  pointer-events: none;
+}
+
+.kitchen-decorative-shape {
+  position: absolute;
+  z-index: -2;
+  top: 0;
+  right: 0;
+  width: 32%;
+  height: 35%;
+  border-radius: 100% 0 0 0;
+  background: var(--color-primary-dark);
+  pointer-events: none;
+}
+
+/* =================================================
+   SECTION 03 — KITCHEN INSPIRATIONS — ENDED
+================================================== */
+
+
+/* =================================================
+   SECTION 03 — KITCHEN INSPIRATIONS RESPONSIVE — STARTED
+================================================== */
+
+@media (width < 1024px) {
+
+  .kitchen-inspirations-section {
+    min-height: 0;
+    padding-block: 48px;
+  }
+
+  .kitchen-inspirations-grid {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+
+  .kitchen-inspirations-content {
+    max-width: 720px;
+    margin-inline: auto;
+    text-align: center;
+  }
+
+  .kitchen-essentials-grid {
+    text-align: left;
+  }
+
+  .kitchen-inspirations-visual {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 720px;
+    margin-inline: auto;
+  }
+
+  .kitchen-inspirations-image img {
+    height: auto;
+    aspect-ratio: 5 / 4;
+  }
+
+}
+
+@media (width < 576px) {
+
+  .kitchen-inspirations-section {
+    padding-block: 36px;
+  }
+
+  .kitchen-inspirations-grid {
+    gap: 28px;
+  }
+
+  .kitchen-inspirations-eyebrow p {
+    font-size: 12px;
+    letter-spacing: 2px;
+  }
+
+  .kitchen-inspirations-content h2 {
+    font-size: clamp(30px, 8vw, 40px);
+  }
+
+  .kitchen-inspirations-description {
+    font-size: 15px;
+  }
+
+  .kitchen-essentials-grid {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .kitchen-essential:nth-child(n) {
+    border-right: 0;
+    padding: 14px 0;
+  }
+
+  .kitchen-essential:not(:last-child) {
+    border-bottom: 1px solid rgba(201, 155, 82, 0.3);
+  }
+
+  .kitchen-essential h3 {
+    font-size: 19px;
+  }
+
+  .kitchen-essential p {
+    font-size: 14px;
+  }
+
+  .kitchen-inspirations-visual {
+    padding: 18px 0 0 12px;
+  }
+
+  .kitchen-decorative-frame {
+    top: 6px;
+    right: 12px;
+    bottom: 14px;
+  }
+
+}
+
+/* =================================================
+   SECTION 03 — KITCHEN INSPIRATIONS RESPONSIVE — ENDED
+================================================== */
+
+/* =================================================
+   SECTION 04 — BEDROOM INSPIRATIONS — STARTED
+================================================== */
+
+.bedroom-inspirations-section {
+  box-sizing: border-box;
+  min-height: var(--section-min-height);
+  display: flex;
+  align-items: center;
+  padding-block: 32px;
+}
+
+.bedroom-inspirations-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.08fr)
+                         minmax(0, 0.92fr);
+  align-items: center;
+  gap: clamp(32px, 4vw, 64px);
+}
+
+/* Left Image Composition */
+
+.bedroom-inspirations-visual {
+  position: relative;
+  isolation: isolate;
+  min-width: 0;
+  padding: 18px 24px 18px 18px;
+}
+
+.bedroom-inspirations-image {
+  position: relative;
+  margin: 0;
+  overflow: hidden;
+  border-radius: 48% 48% 20px 20px / 35% 35% 20px 20px;
+}
+
+.bedroom-inspirations-image img {
+  display: block;
+  width: 100%;
+  height: clamp(360px, 70svh, 680px);
+  object-fit: cover;
+  object-position: center;
+}
+
+/* Decorative Gold Frame */
+
+.bedroom-decorative-frame {
+  position: absolute;
+  z-index: -1;
+  top: 0;
+  left: 0;
+  right: 42px;
+  bottom: 36px;
+  border: 1.5px solid #c99b52;
+  border-radius: 48% 48% 20px 20px / 35% 35% 20px 20px;
+  pointer-events: none;
+}
+
+/* Decorative Green Shape */
+
+.bedroom-decorative-shape {
+  position: absolute;
+  z-index: -2;
+  right: 0;
+  bottom: 0;
+  width: 48%;
+  height: 44%;
+  border-radius: 100% 0 20px 0;
+  background: var(--color-primary-dark);
+  pointer-events: none;
+}
+
+/* Right Content */
+
+.bedroom-inspirations-content {
+  min-width: 0;
+}
+
+/* Eyebrow */
+
+.bedroom-inspirations-eyebrow {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: fit-content;
+  margin: 0 auto 18px;
+  gap: 10px;
+}
+
+.bedroom-inspirations-eyebrow span {
+  display: block;
+  width: 44px;
+  height: 3px;
+  border-radius: 3px;
+  background: #c99b52;
+}
+
+.bedroom-inspirations-eyebrow p {
+  margin: 0;
+  color: var(--color-primary-dark);
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+}
+
+/* Heading and Description */
+
+.bedroom-inspirations-content h2 {
+  margin: 0 0 18px;
+  font-family: var(--font-heading);
+  font-size: clamp(36px, 4vw, 60px);
+  font-weight: 700;
+  line-height: 1.08;
+  color: var(--color-primary-dark);
+}
+
+.bedroom-inspirations-content h2 span {
+  display: block;
+  margin-top: 6px;
+  color: #b48336;
+  font-style: italic;
+  font-weight: 500;
+}
+
+.bedroom-inspirations-description {
+  margin: 0 0 20px;
+  font-size: clamp(15px, 1.3vw, 18px);
+  line-height: 1.65;
+  color: var(--color-text-muted);
+}
+
+/* Bedroom Design Highlights */
+
+.bedroom-inspirations-features {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 24px;
+}
+
+.bedroom-inspirations-feature {
+  display: grid;
+  grid-template-columns: 56px minmax(0, 1fr);
+  align-items: center;
+  gap: 18px;
+  padding-block: 14px;
+}
+
+.bedroom-inspirations-feature:not(:last-child) {
+  border-bottom: 1px solid rgba(201, 155, 82, 0.3);
+}
+
+.bedroom-inspirations-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  border: 1px solid rgba(201, 155, 82, 0.5);
+  border-radius: 50%;
+  background: rgba(201, 155, 82, 0.08);
+  color: #b48336;
+}
+
+.bedroom-inspirations-icon svg {
+  width: 34px;
+  height: 34px;
+}
+
+.bedroom-inspirations-feature h3 {
+  margin: 0 0 5px;
+  font-family: var(--font-heading);
+  font-size: clamp(19px, 1.7vw, 25px);
+  line-height: 1.2;
+  color: var(--color-primary-dark);
+}
+
+.bedroom-inspirations-feature p {
+  margin: 0;
+  font-size: clamp(13px, 1.1vw, 16px);
+  line-height: 1.5;
+  color: var(--color-text-muted);
+}
+
+/* =================================================
+   SECTION 04 — BEDROOM INSPIRATIONS — ENDED
+================================================== */
+
+
+/* =================================================
+   SECTION 04 — BEDROOM INSPIRATIONS RESPONSIVE — STARTED
+================================================== */
+
+@media (width < 1024px) {
+
+  .bedroom-inspirations-section {
+    min-height: 0;
+    padding-block: 48px;
+  }
+
+  .bedroom-inspirations-grid {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+
+  .bedroom-inspirations-visual {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 720px;
+    margin-inline: auto;
+  }
+
+  .bedroom-inspirations-image img {
+    height: auto;
+    aspect-ratio: 5 / 4;
+  }
+
+  .bedroom-inspirations-content {
+    width: 100%;
+    max-width: 680px;
+    margin-inline: auto;
+    text-align: center;
+  }
+
+  .bedroom-inspirations-description {
+    max-width: 640px;
+    margin-inline: auto;
+  }
+
+  .bedroom-inspirations-features {
+    text-align: left;
+  }
+
+}
+
+@media (width < 576px) {
+
+  .bedroom-inspirations-section {
+    padding-block: 36px;
+  }
+
+  .bedroom-inspirations-grid {
+    gap: 24px;
+  }
+
+  .bedroom-inspirations-visual {
+    padding: 32px 0 32px 16px;
+  }
+
+  .bedroom-decorative-frame {
+    top: 16px;
+    right: 12px;
+    bottom: 16px;
+    border-radius: 18px;
+  }
+
+  .bedroom-inspirations-eyebrow p {
+    font-size: 12px;
+    letter-spacing: 2px;
+  }
+
+  .bedroom-inspirations-content h2 {
+    font-size: clamp(30px, 8vw, 40px);
+    margin-bottom: 18px;
+  }
+
+  .bedroom-inspirations-description {
+    font-size: 15px;
+    margin-bottom: 24px;
+  }
+
+  .bedroom-inspirations-panel {
+    padding: 24px 20px;
+    border-radius: 18px;
+  }
+
+  .bedroom-inspirations-feature {
+    grid-template-columns: 40px minmax(0, 1fr);
+    gap: 16px;
+    padding-block: 22px;
+  }
+
+  .bedroom-inspirations-icon {
+    width: 46px;
+    height: 46px;
+  }
+
+  .bedroom-inspirations-icon svg {
+    width: 28px;
+    height: 28px;
+  }
+
+  .bedroom-inspirations-feature svg {
+    width: 38px;
+    height: 38px;
+  }
+
+  .bedroom-inspirations-feature h3 {
+    font-size: 22px;
+  }
+
+  .bedroom-inspirations-feature p {
+    font-size: 14px;
+  }
+
+  .bedroom-decorative-quarter {
+    bottom: 16px;
+    width: 40px;
+    height: 40px;
+  }
+
+}
+
+/* Bedroom Style Highlights */
+
+.bedroom-style-highlights {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 28px;
+}
+
+.bedroom-style-highlights span {
+  display: inline-flex;
+  align-items: center;
+  padding: 10px 16px;
+  border: 1px solid rgba(201, 155, 82, 0.45);
+  border-radius: 30px;
+  background: rgba(201, 155, 82, 0.08);
+  color: var(--color-primary-dark);
+  font-size: 14px;
+  font-weight: 500;
+}
+
+@media (width < 1024px) {
+  .bedroom-style-highlights {
+    justify-content: center;
+  }
+}
+
+/* =================================================
+   SECTION 04 — BEDROOM INSPIRATIONS RESPONSIVE — ENDED
+================================================== */
+
+
+/* =================================================
+   SECTION 05 — OFFICE INSPIRATIONS — STARTED
+================================================== */
+
+.office-inspirations-section {
+  box-sizing: border-box;
+  min-height: var(--section-min-height);
+  display: flex;
+  align-items: center;
+  padding-block: 32px;
+}
+
+/* Main Layout */
+
+.office-inspirations-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.88fr)
+                         minmax(0, 1.12fr);
+  align-items: center;
+  gap: clamp(28px, 4vw, 60px);
+}
+
+.office-inspirations-content {
+  min-width: 0;
+}
+
+/* Eyebrow */
+
+.office-inspirations-eyebrow {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: fit-content;
+  margin: 0 auto 18px;
+  gap: 10px;
+}
+
+.office-inspirations-eyebrow span {
+  display: block;
+  width: 44px;
+  height: 3px;
+  border-radius: 3px;
+  background: #c99b52;
+}
+
+.office-inspirations-eyebrow p {
+  margin: 0;
+  color: var(--color-primary-dark);
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+}
+
+/* Heading and Description */
+
+.office-inspirations-content h2 {
+  margin: 0 0 18px;
+  font-family: var(--font-heading);
+  font-size: clamp(34px, 4vw, 60px);
+  font-weight: 700;
+  line-height: 1.08;
+  color: var(--color-primary-dark);
+}
+
+.office-inspirations-description {
+  margin: 0 0 24px;
+  font-size: clamp(15px, 1.3vw, 18px);
+  line-height: 1.65;
+  color: var(--color-text-muted);
+}
+
+/* Office Design Highlights */
+
+.office-inspirations-features {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.office-inspirations-feature {
+  display: grid;
+  grid-template-columns: 58px minmax(0, 1fr);
+  align-items: center;
+  gap: 18px;
+}
+
+/* Circular Icons */
+
+.office-inspirations-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  background: #414e29;
+  color: #ffffff;
+}
+
+.office-inspirations-icon svg {
+  display: block;
+  width: 30px;
+  height: 30px;
+}
+
+/* Feature Typography */
+
+.office-inspirations-feature h3 {
+  margin: 0 0 5px;
+  font-family: var(--font-heading);
+  font-size: clamp(19px, 1.7vw, 25px);
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--color-primary-dark);
+}
+
+.office-inspirations-feature p {
+  margin: 0;
+  font-size: clamp(13px, 1.1vw, 16px);
+  line-height: 1.5;
+  color: var(--color-text-muted);
+}
+
+/* Right Image Composition */
+
+.office-inspirations-visual {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  min-width: 0;
+}
+
+.office-inspirations-visual figure {
+  min-width: 0;
+  margin: 0;
+  overflow: hidden;
+  border-radius: 20px;
+}
+
+.office-inspirations-main-image {
+  grid-column: 1 / -1;
+  height: clamp(240px, 45svh, 480px);
+}
+
+.office-inspirations-small-image {
+  height: clamp(140px, 27svh, 300px);
+}
+
+.office-inspirations-visual img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* =================================================
+   SECTION 05 — OFFICE INSPIRATIONS — ENDED
+================================================== */
+
+
+/* =================================================
+   SECTION 05 — OFFICE INSPIRATIONS RESPONSIVE — STARTED
+================================================== */
+
+@media (width < 1024px) {
+
+  .office-inspirations-section {
+    min-height: 0;
+    padding-block: 48px;
+  }
+
+  .office-inspirations-grid {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+
+  .office-inspirations-content {
+    width: 100%;
+    max-width: 720px;
+    margin-inline: auto;
+    text-align: center;
+  }
+
+  .office-inspirations-features {
+    text-align: left;
+  }
+
+  .office-inspirations-visual {
+    width: 100%;
+    max-width: 760px;
+    margin-inline: auto;
+  }
+
+  .office-inspirations-main-image {
+    height: auto;
+    aspect-ratio: 8 / 5;
+  }
+
+  .office-inspirations-small-image {
+    height: auto;
+    aspect-ratio: 4 / 3;
+  }
+
+}
+
+@media (width < 576px) {
+
+  .office-inspirations-section {
+    padding-block: 36px;
+  }
+
+  .office-inspirations-grid {
+    gap: 28px;
+  }
+
+  .office-inspirations-eyebrow p {
+    font-size: 12px;
+    letter-spacing: 2px;
+  }
+
+  .office-inspirations-content h2 {
+    font-size: clamp(30px, 8vw, 40px);
+  }
+
+  .office-inspirations-description {
+    font-size: 15px;
+  }
+
+  .office-inspirations-features {
+    gap: 16px;
+  }
+
+  .office-inspirations-feature {
+    grid-template-columns: 46px minmax(0, 1fr);
+    gap: 14px;
+  }
+
+  .office-inspirations-icon {
+    width: 46px;
+    height: 46px;
+  }
+
+  .office-inspirations-icon svg {
+    width: 25px;
+    height: 25px;
+  }
+
+  .office-inspirations-feature h3 {
+    font-size: 20px;
+  }
+
+  .office-inspirations-feature p {
+    font-size: 14px;
+  }
+
+  .office-inspirations-visual {
+    gap: 10px;
+  }
+
+  .office-inspirations-visual figure {
+    border-radius: 12px;
+  }
+
+}
+
+/* =================================================
+   SECTION 05 — OFFICE INSPIRATIONS RESPONSIVE — ENDED
+================================================== */
+
+
+/* =================================================
+   SECTION 06 — CONSULTATION CTA — STARTED
+================================================== */
+
+.inspirations-cta-section {
+  box-sizing: border-box;
+  min-height: var(--section-min-height);
+  display: flex;
+  align-items: center;
+  padding-block: 32px;
+  background: #f8f4eb;
+}
+
+.inspirations-cta-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.95fr)
+                         minmax(0, 1.05fr);
+  align-items: center;
+  gap: clamp(32px, 5vw, 80px);
+}
+
+/* Left Content */
+
+.inspirations-cta-content {
+  min-width: 0;
+}
+
+/* Eyebrow */
+
+.inspirations-cta-eyebrow {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: fit-content;
+  margin: 0 auto 22px;
+  gap: 10px;
+}
+
+.inspirations-cta-eyebrow span {
+  display: block;
+  width: 44px;
+  height: 3px;
+  border-radius: 3px;
+  background: #c99b52;
+}
+
+.inspirations-cta-eyebrow p {
+  margin: 0;
+  color: var(--color-primary-dark);
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+}
+
+/* Heading */
+
+.inspirations-cta-content h2 {
+  margin: 0 0 24px;
+  font-family: var(--font-heading);
+  font-size: clamp(38px, 4.5vw, 68px);
+  font-weight: 700;
+  line-height: 1.1;
+  color: var(--color-primary-dark);
+}
+
+.inspirations-cta-content h2 span {
+  color: #b48336;
+}
+
+/* Description */
+
+.inspirations-cta-description {
+  max-width: 500px;
+  margin: 0 0 30px;
+  font-size: clamp(16px, 1.4vw, 19px);
+  line-height: 1.7;
+  color: var(--color-text-muted);
+}
+
+/* Right Image */
+
+.inspirations-cta-visual {
+  min-width: 0;
+  width: 100%;
+  margin: 0;
+  aspect-ratio: 4 / 5;
+  max-height: calc(var(--section-min-height) - 104px);
+  overflow: hidden;
+  border-radius: 140px 0 48px 0;
+}
+
+.inspirations-cta-visual img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* =================================================
+   SECTION 06 — CONSULTATION CTA — ENDED
+================================================== */
+
+
+/* =================================================
+   SECTION 06 — CONSULTATION CTA RESPONSIVE — STARTED
+================================================== */
+
+@media (width < 1024px) {
+
+  .inspirations-cta-section {
+    min-height: 0;
+    padding-block: 48px;
+  }
+
+  .inspirations-cta-grid {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+
+  .inspirations-cta-content {
+    text-align: center;
+  }
+
+  .inspirations-cta-description {
+    max-width: 640px;
+    margin-inline: auto;
+  }
+
+  .inspirations-cta-visual {
+    max-width: 560px;
+    max-height: none;
+    margin-inline: auto;
+    border-radius: 100px 0 36px 0;
+  }
+
+}
+
+@media (width < 576px) {
+
+  .inspirations-cta-section {
+    padding-block: 36px;
+  }
+
+  .inspirations-cta-grid {
+    gap: 28px;
+  }
+
+  .inspirations-cta-eyebrow p {
+    font-size: 12px;
+    letter-spacing: 2px;
+  }
+
+  .inspirations-cta-content h2 {
+    font-size: clamp(30px, 8vw, 40px);
+    margin-bottom: 18px;
+  }
+
+  .inspirations-cta-description {
+    font-size: 15px;
+    margin-bottom: 24px;
+  }
+
+  .inspirations-cta-visual {
+    border-radius: 70px 0 24px 0;
+  }
+
+}
+
+/* =================================================
+   SECTION 06 — REVERSE DESKTOP LAYOUT
+================================================== */
+
+@media (min-width: 1024px) {
+
+  .inspirations-cta-grid {
+    grid-template-columns: minmax(0, 1.05fr)
+                           minmax(0, 0.95fr);
+  }
+
+  .inspirations-cta-visual {
+    grid-column: 1;
+    grid-row: 1;
+    border-radius: 0 140px 0 48px;
+  }
+
+  .inspirations-cta-content {
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+}
+
+/* =================================================
+   SECTION 06 — CONSULTATION HIGHLIGHTS
+================================================== */
+
+.inspirations-cta-highlights {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  margin-bottom: 26px;
+  text-align: left;
+}
+
+.inspirations-cta-highlight {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.inspirations-cta-highlight span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: rgba(201, 155, 82, 0.14);
+  color: #b48336;
+  font-size: 19px;
+  font-weight: 600;
+}
+
+.inspirations-cta-highlight h3 {
+  margin: 0 0 5px;
+  font-family: var(--font-heading);
+  font-size: 19px;
+  line-height: 1.3;
+  color: var(--color-primary-dark);
+}
+
+.inspirations-cta-highlight p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--color-text-muted);
+}
+
+@media (max-width: 575px) {
+
+  .inspirations-cta-highlights {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+}
+
+/* =================================================
+   SECTION 06 — CONSULTATION CTA RESPONSIVE — ENDED
+================================================== */

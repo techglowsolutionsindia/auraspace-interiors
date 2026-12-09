@@ -1,0 +1,1409 @@
+/* 01. MODULAR KITCHENS HERO — STARTED */
+
+.modular-kitchens-hero-section {
+  position: relative;
+  display: flex;
+  align-items: stretch;
+min-height: calc(100svh - var(--header-height, 90px));
+margin-block: 0;
+  overflow: hidden;
+  background: #20382e;
+}
+
+.modular-kitchens-hero-section .service-hero-image {
+  position: absolute;
+  inset: 0 0 0 35%;
+}
+
+.modular-kitchens-hero-section .service-hero-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: right center;
+}
+
+.modular-kitchens-hero-section .service-hero-panel {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 46%;
+  padding: 48px 10% 48px 5.5%;
+  box-sizing: border-box;
+  isolation: isolate;
+}
+
+.modular-kitchens-hero-section .service-hero-panel::before,
+.modular-kitchens-hero-section .service-hero-panel::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  clip-path: polygon(
+    0 0, 100% 0, 80% 35%,
+    100% 77%, 88% 100%, 0 100%
+  );
+}
+
+.modular-kitchens-hero-section .service-hero-panel::before {
+  background: linear-gradient(135deg, #b89560, #e7c78e, #b89560);
+  z-index: -2;
+}
+
+.modular-kitchens-hero-section .service-hero-panel::after {
+  right: 12px;
+  background: linear-gradient(135deg, #20382e, #29473b);
+  z-index: -1;
+}
+
+.modular-kitchens-hero-section .service-hero-content {
+  position: relative;
+  color: #f7f4ed;
+}
+
+.modular-kitchens-hero-section .service-hero-eyebrow {
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  margin-bottom: 28px;
+margin-left: auto;
+margin-right: auto;
+width: max-content;
+text-align: left;
+}
+
+.modular-kitchens-hero-section .service-hero-eyebrow::before {
+  content: "";
+  display: block;
+  width: 90px;
+  height: 3px;
+  background: #c4a16d;
+  margin-bottom: 18px;
+}
+
+.modular-kitchens-hero-section h1 {
+  font-family: var(--font-heading, Georgia, serif);
+  font-size: clamp(42px, 5.2vw, 88px);
+  font-weight: 700;
+  line-height: 1.05;
+  color: #ffffff;
+  margin: 0 0 28px;
+}
+
+.modular-kitchens-hero-section h1 span {
+  display: block;
+  color: #f1e3ca;
+}
+
+.modular-kitchens-hero-section .service-hero-description {
+  font-size: clamp(16px, 1.3vw, 21px);
+  line-height: 1.7;
+  margin-bottom: 32px;
+}
+
+.modular-kitchens-hero-section .service-hero-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  padding: 16px 28px;
+  border: 2px solid #f7f4ed;
+  border-radius: 50px;
+  background: #f7f4ed;
+  color: #20382e;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background 0.25s, color 0.25s;
+}
+
+.modular-kitchens-hero-section .service-hero-cta:hover {
+  background: transparent;
+  color: #ffffff;
+}
+
+.modular-kitchens-hero-section .service-hero-cta:focus-visible {
+  outline: 3px solid #e7c78e;
+  outline-offset: 5px;
+}
+
+@media (max-width: 900px) {
+  .modular-kitchens-hero-section {
+    flex-direction: column;
+    min-height: auto;
+  }
+
+  .modular-kitchens-hero-section .service-hero-image {
+    position: relative;
+    inset: auto;
+    height: clamp(240px, 55vw, 450px);
+  }
+
+  .modular-kitchens-hero-section .service-hero-panel {
+    width: 100%;
+    padding: 40px 6%;
+    border-top: 5px solid #c4a16d;
+  }
+
+  .modular-kitchens-hero-section .service-hero-panel::before,
+  .modular-kitchens-hero-section .service-hero-panel::after {
+    clip-path: none;
+    inset: 0;
+  }
+}
+
+/* 01. MODULAR KITCHENS HERO — ENDED */
+
+/* ==================================================
+   SECTION 02 — MODULAR KITCHEN LAYOUTS — STARTED
+=================================================== */
+
+.modular-kitchens-page .kitchen-layouts-section {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: linear-gradient(
+    135deg,
+    #efe8dc 0%,
+    #f7f5ef 45%,
+    #f7f5ef 100%
+  );
+ min-height: calc(100svh - var(--header-height, 90px));
+box-sizing: border-box;
+display: flex;
+align-items: center;
+padding: 30px 0;
+}
+
+/* Decorative Bottom Accent */
+
+.kitchen-layouts-section::before,
+.kitchen-layouts-section::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  pointer-events: none;
+  z-index: -1;
+}
+
+.kitchen-layouts-section::before {
+  width: 48%;
+  height: 40px;
+  background: #b89a70;
+  clip-path: polygon(0 100%, 100% 0, 100% 100%);
+}
+
+.kitchen-layouts-section::after {
+  width: 40%;
+  height: 30px;
+  background: #20372e;
+  clip-path: polygon(0 100%, 100% 0, 100% 100%);
+}
+
+/* Section Container */
+
+.kitchen-layouts-container {
+  width: 88%;
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+/* Section Heading */
+
+.kitchen-layouts-heading {
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+/* Eyebrow Text and Mark */
+
+.kitchen-layouts-eyebrow {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: max-content;
+  margin: 0 auto 12px;
+  gap: 12px;
+  color: #20372e;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+.kitchen-layouts-eyebrow::before {
+  content: "";
+  display: block;
+  width: 82px;
+  height: 3px;
+  background: #b89a70;
+}
+
+/* Section Title */
+
+.kitchen-layouts-heading h2 {
+  margin: 0 0 10px;
+  color: #20372e;
+  font-size: clamp(32px, 3.5vw, 58px);
+  line-height: 1.1;
+}
+
+/* Section Description */
+
+.kitchen-layouts-description {
+  max-width: 760px;
+  margin: 0 auto;
+  color: #20372e;
+  font-size: 17px;
+  line-height: 1.5;
+}
+
+/* Decorative Divider */
+
+.kitchen-layouts-divider {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 14px;
+  margin-top: 12px;
+  color: #b89a70;
+}
+
+.kitchen-layouts-divider span {
+  width: 65px;
+  height: 1px;
+  background: currentColor;
+}
+
+.kitchen-layouts-divider svg {
+  width: 30px;
+  height: 30px;
+}
+
+/* Kitchen Layout Grid */
+
+.kitchen-layouts-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px 24px;
+}
+
+/* Individual Kitchen Layout Card */
+
+.kitchen-layout-card {
+  overflow: hidden;
+  margin: 0;
+  border: 1px solid #b89a70;
+  border-radius: 16px;
+  background: #20372e;
+  box-shadow: 0 5px 16px rgba(32, 55, 46, 0.08);
+}
+
+/* Kitchen Layout Image */
+
+.kitchen-layout-card img {
+  display: block;
+  width: 100%;
+  height: clamp(110px, 15vh, 170px);
+  object-fit: cover;
+  object-position: center;
+}
+
+/* Kitchen Layout Card Title */
+
+.kitchen-layout-card h3 {
+  margin: 0;
+  padding: 10px 12px;
+  background: linear-gradient(
+    135deg,
+    #20372e,
+    #30483f
+  );
+  color: #f7f5ef;
+  text-align: center;
+  font-size: clamp(18px, 1.5vw, 24px);
+  line-height: 1.25;
+}
+
+/* Tablet Responsive Layout */
+
+@media (max-width: 1024px) {
+
+  .modular-kitchens-page .kitchen-layouts-section {
+    padding: 40px 0;
+  }
+
+  .kitchen-layouts-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .kitchen-layout-card img {
+    height: auto;
+    aspect-ratio: 16 / 9;
+  }
+
+}
+
+/* Mobile Responsive Layout */
+
+@media (max-width: 600px) {
+
+  .modular-kitchens-page .kitchen-layouts-section {
+    padding: 32px 0;
+  }
+
+  .kitchen-layouts-container {
+    width: 90%;
+  }
+
+  .kitchen-layouts-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .kitchen-layouts-description {
+    font-size: 15px;
+  }
+
+  .kitchen-layouts-heading h2 {
+    font-size: 32px;
+  }
+
+  .kitchen-layouts-heading {
+    margin-bottom: 24px;
+  }
+
+}
+
+/* ==================================================
+   SECTION 02 — MODULAR KITCHEN LAYOUTS — ENDED
+=================================================== */
+
+/* =================================================
+   03. MATERIALS & FINISHES — STARTED
+================================================== */
+
+.modular-kitchens-page .kitchen-materials-section {
+  position: relative;
+  display: grid;
+  grid-template-columns: 50% 50%;
+  align-items: stretch;
+min-height: calc(100svh - var(--header-height, 90px));
+box-sizing: border-box;
+  padding: 0;
+  overflow: hidden;
+  background: linear-gradient(
+    135deg,
+    #eee5d5,
+    #f7f4ed 75%
+  );
+}
+
+/* Main photograph and angular gold separator */
+
+.kitchen-materials-section .kitchen-materials-visual {
+  position: relative;
+  background: #b89a70;
+  clip-path: polygon(
+    0 0, 76% 0, 100% 54%, 80% 100%, 0 100%
+  );
+}
+
+.kitchen-materials-section .kitchen-materials-visual img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  clip-path: polygon(
+    0 0, 74% 0, 98% 54%, 78% 100%, 0 100%
+  );
+}
+
+/* Right-side content */
+
+.kitchen-materials-section .kitchen-materials-content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 36px 10% 36px 5%;
+}
+
+/* Eyebrow text and mark */
+
+.kitchen-materials-section .kitchen-materials-eyebrow {
+  width: max-content;
+  margin: 0 auto 18px;
+  color: #20382e;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-align: left;
+}
+
+.kitchen-materials-section .kitchen-materials-eyebrow::before {
+  content: "";
+  display: block;
+  width: 76px;
+  height: 3px;
+  margin-bottom: 14px;
+  background: #b89a70;
+}
+
+/* Section heading */
+
+.kitchen-materials-section h2 {
+  margin: 0 0 16px;
+  color: #20382e;
+  font-size: clamp(32px, 3.4vw, 56px);
+  line-height: 1.15;
+}
+
+.kitchen-materials-section .kitchen-materials-description {
+  margin: 0 0 24px;
+  color: #20382e;
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+/* Material categories */
+
+.kitchen-materials-section .kitchen-materials-list {
+  display: grid;
+  gap: 20px;
+}
+
+.kitchen-materials-section .kitchen-material-item {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.kitchen-materials-section .kitchen-material-item img {
+  flex-shrink: 0;
+  width: 90px;
+  height: 90px;
+  object-fit: cover;
+  border: 2px solid #b89a70;
+  border-radius: 50%;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.kitchen-materials-section .kitchen-material-item h3 {
+  margin: 0 0 6px;
+  color: #20382e;
+  font-size: 24px;
+  line-height: 1.2;
+}
+
+.kitchen-materials-section .kitchen-material-item p {
+  margin: 0;
+  color: #20382e;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+/* Bottom decorative accent */
+
+.kitchen-materials-section::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 50%;
+  height: 35px;
+  background: #b89a70;
+  clip-path: polygon(100% 0, 100% 100%, 0 100%);
+  pointer-events: none;
+}
+
+/* Responsive layout */
+
+@media (max-width: 900px) {
+
+  .modular-kitchens-page .kitchen-materials-section {
+    grid-template-columns: 1fr;
+    min-height: auto;
+  }
+
+  .kitchen-materials-section .kitchen-materials-visual {
+    height: clamp(260px, 65vw, 450px);
+    clip-path: none;
+    border-bottom: 5px solid #b89a70;
+  }
+
+  .kitchen-materials-section .kitchen-materials-visual img {
+    clip-path: none;
+  }
+
+  .kitchen-materials-section .kitchen-materials-content {
+    padding: 36px 6% 50px;
+  }
+
+  .kitchen-materials-section .kitchen-material-item {
+    gap: 16px;
+  }
+
+  .kitchen-materials-section .kitchen-material-item img {
+    width: 72px;
+    height: 72px;
+  }
+
+  .kitchen-materials-section .kitchen-material-item h3 {
+    font-size: 21px;
+  }
+
+}
+
+/* =================================================
+   03. MATERIALS & FINISHES — ENDED
+================================================== */
+
+/* =================================================
+   04. SMART STORAGE & FUNCTIONALITY — STARTED
+================================================== */
+
+.modular-kitchens-page .kitchen-storage-section {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-height: calc(100svh - var(--header-height, 90px));
+  box-sizing: border-box;
+  padding: 40px 0;
+  overflow: hidden;
+  background: linear-gradient(
+    135deg,
+    #f7f4ed,
+    #eee5d5
+  );
+}
+
+/* Main Layout */
+
+.kitchen-storage-section .kitchen-storage-container {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(30px, 4vw, 70px);
+  width: 88%;
+  max-width: 1440px;
+  margin-inline: auto;
+}
+
+/* Eyebrow Text and Mark */
+
+.kitchen-storage-section .kitchen-storage-eyebrow {
+  width: max-content;
+  margin: 0 auto 18px;
+  color: #20382e;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  text-align: left;
+}
+
+.kitchen-storage-section .kitchen-storage-eyebrow::before {
+  content: "";
+  display: block;
+  width: 76px;
+  height: 3px;
+  margin-bottom: 14px;
+  background: #b89a70;
+}
+
+/* Section Heading */
+
+.kitchen-storage-section h2 {
+  margin: 0 0 16px;
+  color: #20382e;
+  font-family: var(--font-heading, Georgia, serif);
+  font-size: clamp(32px, 3.4vw, 56px);
+  line-height: 1.12;
+}
+
+.kitchen-storage-section .kitchen-storage-description {
+  margin: 0 0 24px;
+  color: #20382e;
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+/* Storage Features Grid */
+
+.kitchen-storage-section .kitchen-storage-features {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 28px;
+}
+
+.kitchen-storage-section .kitchen-storage-feature {
+  padding: 16px;
+  border: 1px solid rgba(184, 154, 112, 0.5);
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.5);
+}
+
+.kitchen-storage-section .storage-feature-number {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  margin-bottom: 10px;
+  border-radius: 50%;
+  background: #20382e;
+  color: #f1e3ca;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.kitchen-storage-section .kitchen-storage-feature h3 {
+  margin: 0 0 6px;
+  color: #20382e;
+  font-size: clamp(18px, 1.5vw, 23px);
+  line-height: 1.2;
+}
+
+.kitchen-storage-section .kitchen-storage-feature p {
+  margin: 0;
+  color: #30483f;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+/* Consultation Button */
+
+.kitchen-storage-section .kitchen-storage-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  min-height: 48px;
+  padding: 12px 26px;
+  border: 2px solid #20382e;
+  border-radius: 50px;
+  background: #20382e;
+  color: #ffffff;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background 0.25s, color 0.25s;
+}
+
+.kitchen-storage-section .kitchen-storage-cta:hover {
+  background: transparent;
+  color: #20382e;
+}
+
+/* Carousel Layout */
+
+.kitchen-storage-section .kitchen-storage-carousel {
+  position: relative;
+  min-width: 0;
+}
+
+.kitchen-storage-section .storage-carousel-frame {
+  position: relative;
+  padding: 5px;
+  border-radius: 28px;
+  background: linear-gradient(
+    135deg,
+    #b89a70,
+    #e5c994,
+    #b89a70
+  );
+  box-shadow: 0 12px 30px rgba(32, 56, 46, 0.15);
+}
+
+.kitchen-storage-section .storage-carousel-slides {
+  position: relative;
+  overflow: hidden;
+  border-radius: 23px;
+}
+
+.kitchen-storage-section .storage-carousel-slide {
+  position: relative;
+  margin: 0;
+}
+
+.kitchen-storage-section .storage-carousel-slide[hidden] {
+  display: none;
+}
+
+.kitchen-storage-section .storage-carousel-slide img {
+  display: block;
+  width: 100%;
+  height: clamp(320px, 60vh, 620px);
+  object-fit: cover;
+  object-position: center;
+}
+
+/* Image Caption */
+
+.kitchen-storage-section .storage-carousel-slide figcaption {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  padding: 28px 20px 20px;
+  background: linear-gradient(
+    transparent,
+    rgba(20, 40, 30, 0.95)
+  );
+  color: #ffffff;
+  font-family: var(--font-heading, Georgia, serif);
+  font-size: clamp(20px, 2vw, 28px);
+  text-align: center;
+}
+
+/* Previous and Next Arrows */
+
+.kitchen-storage-section .storage-carousel-arrow {
+  position: absolute;
+  top: 50%;
+  z-index: 2;
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  padding: 0;
+  transform: translateY(-50%);
+  border: 1px solid #b89a70;
+  border-radius: 50%;
+  background: #f7f4ed;
+  color: #20382e;
+  font-size: 32px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.kitchen-storage-section .storage-carousel-prev {
+  left: 16px;
+}
+
+.kitchen-storage-section .storage-carousel-next {
+  right: 16px;
+}
+
+.kitchen-storage-section .storage-carousel-arrow:hover {
+  background: #20382e;
+  color: #ffffff;
+}
+
+/* Carousel Indicators */
+
+.kitchen-storage-section .storage-carousel-indicators {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 12px;
+}
+
+.kitchen-storage-section .storage-carousel-dot {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
+.kitchen-storage-section .storage-carousel-dot::before {
+  content: "";
+  width: 12px;
+  height: 12px;
+  border: 1px solid #30483f;
+  border-radius: 50%;
+  background: transparent;
+}
+
+.kitchen-storage-section .storage-carousel-dot.is-active::before {
+  background: #30483f;
+  box-shadow: 0 0 0 3px #d6c3a5;
+}
+
+.kitchen-storage-section button:disabled {
+  cursor: default;
+  opacity: 0.5;
+}
+
+/* Keyboard Accessibility */
+
+.kitchen-storage-section button:focus-visible,
+.kitchen-storage-section a:focus-visible {
+  outline: 3px solid #20382e;
+  outline-offset: 4px;
+}
+
+.kitchen-storage-section .storage-carousel-status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* Desktop — Optimized Section Height */
+
+@media (min-width: 1024px) {
+
+  .modular-kitchens-page .kitchen-storage-section {
+    min-height: var(--section-min-height);
+    padding-block: 20px;
+  }
+
+  .kitchen-storage-section .kitchen-storage-eyebrow {
+    margin-bottom: 12px;
+  }
+
+  .kitchen-storage-section .kitchen-storage-eyebrow::before {
+    margin-bottom: 8px;
+  }
+
+  .kitchen-storage-section h2 {
+    font-size: clamp(30px, 2.8vw, 44px);
+    line-height: 1.1;
+    margin-bottom: 12px;
+  }
+
+  .kitchen-storage-section .kitchen-storage-description {
+    font-size: 16px;
+    line-height: 1.5;
+    margin-bottom: 16px;
+  }
+
+  .kitchen-storage-section .kitchen-storage-features {
+    gap: 10px;
+    margin-bottom: 16px;
+  }
+
+  .kitchen-storage-section .kitchen-storage-feature {
+    padding: 10px 12px;
+  }
+
+  .kitchen-storage-section .storage-feature-number {
+    width: 30px;
+    height: 30px;
+    margin-bottom: 6px;
+  }
+
+  .kitchen-storage-section .kitchen-storage-feature h3 {
+    font-size: 20px;
+    margin-bottom: 4px;
+  }
+
+  .kitchen-storage-section .kitchen-storage-feature p {
+    font-size: 14px;
+    line-height: 1.4;
+  }
+
+  .kitchen-storage-section .kitchen-storage-cta {
+    padding: 10px 24px;
+    min-height: 44px;
+  }
+
+  .kitchen-storage-section .storage-carousel-slide img {
+    height: clamp(320px, 66vh, 620px);
+  }
+
+  .kitchen-storage-section .storage-carousel-indicators {
+    margin-top: 6px;
+  }
+
+}
+
+/* Tablet Responsive Layout */
+
+@media (width < 1024px) {
+
+  .modular-kitchens-page .kitchen-storage-section {
+    min-height: auto;
+    padding-block: 40px;
+  }
+
+  .kitchen-storage-section .kitchen-storage-container {
+    grid-template-columns: minmax(0, 1fr);
+    max-width: 760px;
+    gap: 32px;
+  }
+
+  .kitchen-storage-section .storage-carousel-slide img {
+    height: auto;
+    aspect-ratio: 4 / 3;
+  }
+
+}
+
+/* Mobile Responsive Layout */
+
+@media (width < 768px) {
+
+  .kitchen-storage-section .kitchen-storage-container {
+    width: 90%;
+  }
+
+  .kitchen-storage-section h2 {
+    font-size: 32px;
+  }
+
+  .kitchen-storage-section .kitchen-storage-description {
+    font-size: 15px;
+  }
+
+  .kitchen-storage-section .storage-carousel-frame {
+    border-radius: 20px;
+  }
+
+  .kitchen-storage-section .storage-carousel-slides {
+    border-radius: 15px;
+  }
+
+}
+
+/* Small Mobile */
+
+@media (width < 480px) {
+
+  .kitchen-storage-section .kitchen-storage-features {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .kitchen-storage-section .kitchen-storage-cta {
+    width: 100%;
+    text-align: center;
+  }
+
+  .kitchen-storage-section .storage-carousel-slide img {
+    aspect-ratio: 1 / 1;
+  }
+
+  .kitchen-storage-section .storage-carousel-prev {
+    left: 10px;
+  }
+
+  .kitchen-storage-section .storage-carousel-next {
+    right: 10px;
+  }
+
+}
+
+/* Reduced Motion */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .kitchen-storage-section .kitchen-storage-cta {
+    transition: none;
+  }
+
+}
+
+/* =================================================
+   04. SMART STORAGE & FUNCTIONALITY — ENDED
+================================================== */
+
+/* =================================================
+   SECTION 05 — CONSULTATION CTA — STARTED
+================================================== */
+
+.modular-kitchens-page .kitchen-consultation-section {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  min-height: var(--section-min-height);
+  padding-block: clamp(2rem, 4vh, 3rem);
+  background: radial-gradient(
+    ellipse at top left,
+    var(--color-secondary-light),
+    var(--color-background) 70%
+  );
+}
+
+.kitchen-consultation-section .kitchen-consultation-container {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: center;
+  gap: clamp(2rem, 4vw, 4rem);
+}
+
+/* Left Side: Consultation Content */
+
+.kitchen-consultation-section .kitchen-consultation-content {
+  min-width: 0;
+}
+
+/* Eyebrow Text and Mark */
+
+.kitchen-consultation-section .kitchen-consultation-eyebrow {
+  width: max-content;
+  margin: 0 auto 20px;
+  color: var(--color-primary-dark);
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-align: left;
+  text-transform: uppercase;
+}
+
+.kitchen-consultation-section .kitchen-consultation-eyebrow::before {
+  content: "";
+  display: block;
+  width: 76px;
+  height: 3px;
+  margin-bottom: 14px;
+  background: var(--color-secondary);
+}
+
+/* Section Heading */
+
+.kitchen-consultation-section .kitchen-consultation-title {
+  margin: 0 0 var(--space-6);
+  color: var(--color-primary-dark);
+  font-family: var(--font-heading);
+  font-size: clamp(2rem, 3.5vw, 3.25rem);
+  font-weight: var(--font-weight-bold);
+  line-height: 1.15;
+}
+
+.kitchen-consultation-section .kitchen-consultation-title span {
+  display: block;
+  color: var(--color-secondary-dark);
+}
+
+.kitchen-consultation-section .kitchen-consultation-description {
+  max-width: 560px;
+  margin: 0 0 var(--space-8);
+  color: var(--color-text);
+  font-size: var(--font-size-base);
+  line-height: 1.85;
+}
+
+/* Consultation Button */
+
+.kitchen-consultation-section .kitchen-consultation-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-5);
+  max-width: 100%;
+  min-height: 54px;
+  padding: 0.9rem 1.75rem;
+  border-radius: var(--radius-full);
+  background: linear-gradient(
+    135deg,
+    var(--color-primary),
+    var(--color-primary-dark)
+  );
+  color: var(--color-white);
+  font-size: var(--font-size-base);
+  font-weight: var(--font-weight-semibold);
+  text-decoration: none;
+  box-shadow: var(--shadow-md);
+  transition:
+    background-color var(--transition-normal),
+    color var(--transition-normal);
+}
+
+.kitchen-consultation-section .kitchen-consultation-button svg {
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+}
+
+.kitchen-consultation-section .kitchen-consultation-button:hover {
+  background: var(--color-secondary);
+  color: var(--color-primary-dark);
+}
+
+.kitchen-consultation-section .kitchen-consultation-button:focus-visible {
+  outline: 3px solid var(--color-primary);
+  outline-offset: 4px;
+}
+
+/* Consultation Benefits */
+
+.kitchen-consultation-section .kitchen-consultation-benefits {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: center;
+  margin: var(--space-10) 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.kitchen-consultation-section .kitchen-consultation-benefit {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+  padding-inline: 12px;
+  color: var(--color-primary-dark);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+  line-height: 1.5;
+}
+
+.kitchen-consultation-section .kitchen-consultation-benefit:first-child {
+  padding-left: 0;
+}
+
+.kitchen-consultation-section .kitchen-consultation-benefit:last-child {
+  padding-right: 0;
+}
+
+.kitchen-consultation-section .kitchen-consultation-benefit:not(:last-child) {
+  border-right: 1px solid var(--color-secondary);
+}
+
+.kitchen-consultation-section .kitchen-consultation-benefit svg {
+  width: clamp(26px, 2.5vw, 38px);
+  height: auto;
+  flex-shrink: 0;
+  color: var(--color-secondary-dark);
+}
+
+/* Right Side: Kitchen Photograph */
+
+.kitchen-consultation-section .kitchen-consultation-visual {
+  position: relative;
+  isolation: isolate;
+  min-width: 0;
+  width: 100%;
+  max-width: 560px;
+  margin-inline: auto;
+  padding: 24px;
+}
+
+/* Forest Green Decorative Backing */
+
+.kitchen-consultation-section .kitchen-consultation-visual::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  top: 0;
+  right: 0;
+  width: 55%;
+  height: 40%;
+  border-radius: 32px;
+  background-color: var(--color-primary-dark);
+  pointer-events: none;
+}
+
+/* Champagne Gold Decorative Outline */
+
+.kitchen-consultation-section .kitchen-consultation-visual::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  bottom: 0;
+  left: 0;
+  width: 52%;
+  height: 42%;
+  border: 2px solid var(--color-secondary);
+  border-radius: 32px;
+  pointer-events: none;
+}
+
+/* Kitchen Image Frame */
+
+.kitchen-consultation-section .kitchen-consultation-image-frame {
+  overflow: hidden;
+  aspect-ratio: 1 / 1;
+  border: 2px solid var(--color-secondary);
+  border-radius: 48px;
+  box-shadow: var(--shadow-lg);
+}
+
+.kitchen-consultation-section .kitchen-consultation-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* Decorative Botanical Illustration */
+
+.kitchen-consultation-section .kitchen-consultation-botanical {
+  position: absolute;
+  z-index: -1;
+  top: 0;
+  left: 0;
+  width: clamp(140px, 20vw, 300px);
+  height: auto;
+  color: var(--color-primary);
+  opacity: 0.08;
+  transform: rotate(180deg);
+  pointer-events: none;
+}
+
+/* Decorative Bottom Wave */
+
+.kitchen-consultation-section .kitchen-consultation-wave {
+  position: absolute;
+  z-index: -1;
+  right: 0;
+  bottom: 0;
+  display: block;
+  width: 100%;
+  height: clamp(35px, 7vh, 85px);
+  pointer-events: none;
+}
+
+.kitchen-consultation-section .kitchen-consultation-wave-gold {
+  fill: var(--color-secondary);
+}
+
+.kitchen-consultation-section .kitchen-consultation-wave-green {
+  fill: var(--color-primary-dark);
+}
+
+/* Desktop — Optimized Section Height */
+
+@media (min-width: 1024px) {
+
+  .kitchen-consultation-section .kitchen-consultation-visual {
+    max-width: min(560px, 65vh);
+  }
+
+  .kitchen-consultation-section .kitchen-consultation-benefits {
+    margin-top: var(--space-8);
+  }
+
+}
+
+/* Tablet Responsive Layout */
+
+@media (width < 1024px) {
+
+  .modular-kitchens-page .kitchen-consultation-section {
+    min-height: auto;
+    padding-block: var(--space-12);
+  }
+
+  .kitchen-consultation-section .kitchen-consultation-container {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-10);
+  }
+
+  .kitchen-consultation-section .kitchen-consultation-content {
+    max-width: 680px;
+    margin-inline: auto;
+    text-align: center;
+  }
+
+  .kitchen-consultation-section .kitchen-consultation-description {
+    margin-inline: auto;
+  }
+
+  .kitchen-consultation-section .kitchen-consultation-benefits {
+    max-width: 600px;
+    margin-inline: auto;
+  }
+
+  .kitchen-consultation-section .kitchen-consultation-benefit {
+    justify-content: center;
+    text-align: left;
+  }
+
+  .kitchen-consultation-section .kitchen-consultation-visual {
+    max-width: 500px;
+  }
+
+}
+
+/* Mobile Responsive Layout */
+
+@media (width < 768px) {
+
+  .modular-kitchens-page .kitchen-consultation-section {
+    padding-block: var(--space-10);
+  }
+
+  .kitchen-consultation-section .kitchen-consultation-title {
+    font-size: clamp(1.875rem, 6vw, 2.75rem);
+  }
+
+  .kitchen-consultation-section .kitchen-consultation-visual {
+    padding: 16px;
+  }
+
+  .kitchen-consultation-section .kitchen-consultation-image-frame {
+    border-radius: 32px;
+  }
+
+  .kitchen-consultation-section .kitchen-consultation-botanical {
+    width: 140px;
+  }
+
+  .kitchen-consultation-section .kitchen-consultation-wave {
+    height: 30px;
+  }
+
+}
+
+/* Small Mobile */
+
+@media (width < 480px) {
+
+  .kitchen-consultation-section .kitchen-consultation-button {
+    width: 100%;
+    padding-inline: var(--space-4);
+    font-size: var(--font-size-sm);
+  }
+
+  .kitchen-consultation-section .kitchen-consultation-benefits {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-4);
+  }
+
+  .kitchen-consultation-section .kitchen-consultation-benefit {
+    justify-content: flex-start;
+    width: 100%;
+    max-width: 210px;
+    margin-inline: auto;
+    padding: 0;
+  }
+
+  .kitchen-consultation-section .kitchen-consultation-benefit:not(:last-child) {
+    border-right: none;
+  }
+
+  .kitchen-consultation-section .kitchen-consultation-benefit span br {
+    display: none;
+  }
+
+  .kitchen-consultation-section .kitchen-consultation-benefit span {
+    word-spacing: 2px;
+  }
+
+  .kitchen-consultation-section .kitchen-consultation-image-frame {
+    border-radius: 24px;
+  }
+
+}
+
+/* Reduced Motion */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .kitchen-consultation-section .kitchen-consultation-button {
+    transition: none;
+  }
+
+}
+
+/* =================================================
+   SECTION 05 — CONSULTATION CTA — ENDED
+================================================== */

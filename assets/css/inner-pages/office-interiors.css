@@ -1,0 +1,1153 @@
+/* ==================================================
+   AURASPACE INTERIORS
+   OFFICE INTERIORS PAGE
+=================================================== */
+
+
+/* ==================================================
+   SECTION 01 — OFFICE INTERIORS HERO — STARTED
+=================================================== */
+
+.office-interiors-page .office-hero-section {
+  position: relative;
+  min-height: calc(
+    100svh - var(--header-height, 90px)
+  );
+padding: clamp(24px, 3vh, 40px) 0
+         clamp(160px, 30vh, 280px);
+  box-sizing: border-box;
+  margin: 0;
+  background-color: #f5f1e8;
+  background-image: url("../../images/inner-pages/office-interiors/office-hero.webp");
+  background-position: center bottom;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.office-hero-container {
+  position: relative;
+  z-index: 1;
+}
+
+.office-hero-content {
+  max-width: 100%;
+  margin-inline: auto;
+  text-align: center;
+}
+
+/* Eyebrow */
+
+.office-hero-eyebrow {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: fit-content;
+  margin: 0 auto 20px;
+  gap: 14px;
+  color: #20382e;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+.office-hero-eyebrow-mark {
+  display: block;
+  width: 65px;
+  height: 3px;
+  background: #c59b55;
+}
+
+/* Main Heading */
+
+.office-hero-content h1 {
+  margin: 0 0 20px;
+  color: #20382e;
+  font-family: var(--font-heading, Georgia, serif);
+  font-size: clamp(36px, 3.6vw, 64px);
+  font-weight: 700;
+  line-height: 1.12;
+}
+
+/* Description */
+
+.office-hero-description {
+  max-width: 850px;
+  margin: 0 auto 28px;
+  color: #30483f;
+  font-size: clamp(16px, 1.35vw, 22px);
+  line-height: 1.65;
+}
+
+/* Hero CTA */
+
+.office-hero-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 22px;
+  padding: 17px 32px;
+  border: 1px solid #c59b55;
+  border-radius: 50px;
+  background: #20382e;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 600;
+  text-decoration: none;
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease;
+}
+
+.office-hero-cta:hover {
+  background-color: #30483f;
+  color: #ffffff;
+}
+
+.office-hero-cta:focus-visible {
+  outline: 3px solid #c59b55;
+  outline-offset: 4px;
+}
+
+/* Tablet */
+
+@media (max-width: 1023px) {
+  .office-interiors-page .office-hero-section {
+    min-height: auto;
+    padding: 45px 0 340px;
+    background-size: auto 100%;
+  }
+
+  .office-hero-content h1 {
+    font-size: clamp(36px, 5.5vw, 58px);
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 767px) {
+  .office-interiors-page .office-hero-section {
+    padding: 40px 0 260px;
+    background-size: auto 300px;
+    background-position: center bottom;
+  }
+
+  .office-hero-eyebrow {
+    font-size: 12px;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+  }
+
+  .office-hero-eyebrow-mark {
+    width: 50px;
+  }
+
+  .office-hero-content h1 {
+    font-size: clamp(32px, 7vw, 44px);
+  }
+
+  .office-hero-description {
+    font-size: 16px;
+    margin-bottom: 24px;
+  }
+
+  .office-hero-cta {
+    padding: 14px 24px;
+    font-size: 14px;
+  }
+}
+
+/* ==================================================
+   SECTION 01 — OFFICE INTERIORS HERO — ENDED
+=================================================== */
+
+/* ==================================================
+   SECTION 02 — WORKSPACE PLANNING — STARTED
+=================================================== */
+
+.office-interiors-page .workspace-planning-section {
+  display: flex;
+  align-items: center;
+  min-height: calc(
+    100svh - var(--header-height, 90px)
+  );
+  padding: clamp(36px, 5vh, 60px) 0;
+  margin: 0;
+  box-sizing: border-box;
+  background: #f5f1e8;
+}
+
+/* Section Layout */
+
+.workspace-planning-container {
+  display: grid;
+  grid-template-columns: 1.08fr 0.92fr;
+  align-items: center;
+  gap: clamp(40px, 6vw, 100px);
+}
+
+/* Image Composition */
+
+.workspace-planning-visual {
+  position: relative;
+  min-width: 0;
+  padding: 0 24px 18px 0;
+}
+
+.workspace-planning-image {
+  display: block;
+  width: 100%;
+  height: clamp(320px, 74vh, 660px);
+  object-fit: cover;
+  object-position: center;
+  border-radius: 20px;
+}
+
+.workspace-planning-inset {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  display: block;
+  width: clamp(130px, 14vw, 225px);
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  object-position: center;
+  border: 6px solid #ffffff;
+  border-radius: 50%;
+  box-sizing: border-box;
+  box-shadow: 0 10px 28px rgba(32, 56, 46, 0.16);
+}
+
+/* Section Content */
+
+.workspace-planning-content {
+  min-width: 0;
+}
+
+/* Eyebrow */
+
+.workspace-planning-eyebrow {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: fit-content;
+  margin: 0 auto 20px;
+  gap: 14px;
+  color: #20382e;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+.workspace-planning-eyebrow-mark {
+  display: block;
+  width: 65px;
+  height: 3px;
+  background: #c59b55;
+}
+
+/* Section Heading */
+
+.workspace-planning-content h2 {
+  margin: 0 0 20px;
+  color: #20382e;
+  font-family: var(--font-heading, Georgia, serif);
+  font-size: clamp(36px, 4vw, 64px);
+  font-weight: 700;
+  line-height: 1.12;
+}
+
+/* Description */
+
+.workspace-planning-description {
+  margin: 0 0 26px;
+  color: #30483f;
+  font-size: clamp(16px, 1.2vw, 20px);
+  line-height: 1.65;
+}
+
+/* Feature List */
+
+.workspace-planning-features {
+  display: grid;
+  gap: 30px;
+}
+
+.workspace-planning-feature {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+/* Feature Icons */
+
+.workspace-planning-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 62px;
+  height: 62px;
+  border-radius: 50%;
+  background: #20382e;
+  color: #d9b674;
+}
+
+.workspace-planning-icon svg {
+  display: block;
+  width: 30px;
+  height: 30px;
+}
+
+/* Feature Typography */
+
+.workspace-planning-feature h3 {
+  margin: 0 0 5px;
+  color: #20382e;
+  font-family: inherit;
+  font-size: clamp(18px, 1.4vw, 23px);
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.workspace-planning-feature p {
+  margin: 0;
+  color: #30483f;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+/* Tablet */
+
+@media (max-width: 1023px) {
+
+  .office-interiors-page .workspace-planning-section {
+    min-height: auto;
+    padding: 60px 0;
+  }
+
+  .workspace-planning-container {
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+  }
+
+  .workspace-planning-image {
+    height: 450px;
+  }
+
+  .workspace-planning-inset {
+    width: 150px;
+  }
+
+  .workspace-planning-content h2 {
+    font-size: clamp(32px, 4.5vw, 46px);
+  }
+
+  .workspace-planning-icon {
+    width: 52px;
+    height: 52px;
+  }
+
+  .workspace-planning-icon svg {
+    width: 26px;
+    height: 26px;
+  }
+
+  .workspace-planning-feature {
+    gap: 12px;
+  }
+
+}
+
+/* Mobile */
+
+@media (max-width: 767px) {
+
+  .office-interiors-page .workspace-planning-section {
+    padding: 40px 0;
+  }
+
+  .workspace-planning-container {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .workspace-planning-visual {
+    padding: 0 12px 12px 0;
+  }
+
+  .workspace-planning-image {
+    height: auto;
+    aspect-ratio: 4 / 4.2;
+    border-radius: 16px;
+  }
+
+  .workspace-planning-inset {
+    width: 125px;
+    border-width: 4px;
+  }
+
+  .workspace-planning-eyebrow {
+    font-size: 12px;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+  }
+
+  .workspace-planning-eyebrow-mark {
+    width: 50px;
+  }
+
+  .workspace-planning-content h2 {
+    font-size: clamp(32px, 7vw, 44px);
+  }
+
+  .workspace-planning-description {
+    font-size: 16px;
+    margin-bottom: 24px;
+  }
+
+  .workspace-planning-features {
+    gap: 18px;
+  }
+
+  .workspace-planning-feature h3 {
+    font-size: 18px;
+  }
+
+  .workspace-planning-feature p {
+    font-size: 15px;
+  }
+
+}
+
+/* ==================================================
+   SECTION 02 — WORKSPACE PLANNING — ENDED
+=================================================== */
+
+/* ==================================================
+   SECTION 03 — EXECUTIVE CABINS & MEETING ROOMS — STARTED
+=================================================== */
+
+.office-interiors-page .executive-cabins-section {
+  display: flex;
+  align-items: center;
+  min-height: calc(
+    100svh - var(--header-height, 90px)
+  );
+  padding: clamp(24px, 4vh, 48px) 0;
+  margin: 0;
+  box-sizing: border-box;
+  background: #f7f4ed;
+}
+
+/* Section Layout */
+
+.executive-cabins-container {
+  display: grid;
+  grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+  align-items: center;
+  gap: clamp(32px, 4vw, 64px);
+}
+
+/* Section Content */
+
+.executive-cabins-content {
+  min-width: 0;
+}
+
+/* Section Heading */
+
+.executive-cabins-content h2 {
+  margin: 0 0 20px;
+  color: #20382e;
+  font-family: var(--font-heading, Georgia, serif);
+  font-size: clamp(34px, 3.4vw, 56px);
+  font-weight: 700;
+  line-height: 1.12;
+}
+
+/* Feature List Spacing */
+
+.executive-cabins-content .workspace-planning-features {
+  gap: clamp(36px, 5vh, 48px);
+}
+
+/* Section Image */
+
+.executive-cabins-visual {
+  min-width: 0;
+}
+
+.executive-cabins-image {
+  display: block;
+  width: 100%;
+  height: clamp(320px, 74vh, 660px);
+  max-height: calc(
+    100svh - var(--header-height, 90px) - 96px
+  );
+  object-fit: cover;
+  object-position: center;
+  border-radius: 20px;
+}
+
+/* Tablet */
+
+@media (max-width: 1023px) {
+
+  .office-interiors-page .executive-cabins-section {
+    min-height: auto;
+    padding: 60px 0;
+  }
+
+  .executive-cabins-container {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 32px;
+  }
+
+  .executive-cabins-content h2 {
+    font-size: clamp(30px, 4vw, 44px);
+  }
+
+ .executive-cabins-image {
+  height: auto;
+  max-height: none;
+  aspect-ratio: 4 / 5;
+}
+
+}
+
+/* Mobile */
+
+@media (max-width: 767px) {
+
+  .office-interiors-page .executive-cabins-section {
+    padding: 40px 0;
+  }
+
+  .executive-cabins-container {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 32px;
+  }
+
+  .executive-cabins-content h2 {
+    font-size: clamp(32px, 7vw, 44px);
+  }
+
+  .executive-cabins-content .workspace-planning-features {
+    gap: 18px;
+  }
+
+.executive-cabins-image {
+  height: auto;
+  aspect-ratio: 5 / 4.5;
+  border-radius: 16px;
+}
+
+}
+
+/* ==================================================
+   SECTION 03 — EXECUTIVE CABINS & MEETING ROOMS — ENDED
+=================================================== */
+
+/* ==================================================
+   SECTION 04 — ERGONOMIC FURNITURE & STORAGE — STARTED
+=================================================== */
+
+.office-interiors-page .office-furniture-section {
+  display: flex;
+  align-items: center;
+  min-height: calc(
+    100svh - var(--header-height, 90px)
+  );
+ padding: clamp(20px, 3vh, 32px) 0;
+  margin: 0;
+  box-sizing: border-box;
+  background: #f7f4ed;
+}
+
+/* Section Header */
+
+.office-furniture-header {
+  margin: 0 auto clamp(18px, 2.5vh, 26px);
+  text-align: center;
+}
+
+.office-furniture-header .workspace-planning-eyebrow {
+  margin-bottom: 16px;
+}
+
+.office-furniture-header h2 {
+  margin: 0 0 14px;
+  color: #20382e;
+  font-family: var(--font-heading, Georgia, serif);
+  font-size: clamp(30px, 3.1vw, 52px);
+  font-weight: 700;
+  line-height: 1.15;
+}
+
+.office-furniture-description {
+  max-width: 900px;
+  margin: 0 auto;
+  color: #30483f;
+  font-size: clamp(16px, 1.25vw, 20px);
+  line-height: 1.6;
+}
+
+/* Bento Grid */
+
+.office-furniture-grid {
+  display: grid;
+  grid-template-columns:
+    minmax(0, 0.92fr)
+    minmax(0, 1.04fr)
+    minmax(0, 1.04fr);
+  grid-template-rows: repeat(2, minmax(0, 1fr));
+  gap: clamp(12px, 1.2vw, 20px);
+}
+
+/* Shared Card Styling */
+
+.office-furniture-card {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-width: 0;
+min-height: clamp(150px, 18vh, 190px);
+padding: clamp(16px, 1.2vw, 22px);
+  border-radius: 20px;
+  box-sizing: border-box;
+  overflow: hidden;
+  color: #20382e;
+}
+
+.office-furniture-card h3 {
+  margin: 0 0 10px;
+  color: inherit;
+  font-family: var(--font-heading, Georgia, serif);
+  font-size: clamp(18px, 1.4vw, 24px);
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.office-furniture-card p {
+  margin: 0;
+  color: inherit;
+  font-size: clamp(15px, 1.1vw, 18px);
+  line-height: 1.5;
+}
+
+/* Feature Icons */
+
+.furniture-card-icon {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: clamp(52px, 6vw, 94px);
+  aspect-ratio: 1;
+  color: #20382e;
+}
+
+.furniture-card-icon::before {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 78%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: rgba(197, 155, 85, 0.17);
+  content: "";
+}
+
+.furniture-card-icon svg {
+  position: relative;
+  display: block;
+  width: 88%;
+  height: 88%;
+}
+
+/* Card Content and Gold Divider */
+
+.furniture-card-content {
+  position: relative;
+  min-width: 0;
+  margin-left: clamp(12px, 1.3vw, 22px);
+  padding-left: clamp(12px, 1.3vw, 22px);
+  border-left: 1px solid #c59b55;
+  overflow-wrap: break-word;
+}
+
+/* Main Feature Card */
+
+.furniture-card-main {
+  grid-column: 1;
+  grid-row: 1 / 3;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  padding: clamp(20px, 2vw, 32px);
+  background: linear-gradient(
+    145deg,
+    #254b39,
+    #15382b
+  );
+  color: #ffffff;
+}
+
+.furniture-card-main > :not(.furniture-card-waves) {
+  position: relative;
+  z-index: 1;
+}
+
+.furniture-card-main .furniture-card-icon {
+width: clamp(65px, 6vw, 90px);
+margin-bottom: 14px;
+  border-radius: 50%;
+  background: rgba(217, 182, 116, 0.08);
+  color: #d9b674;
+}
+
+.furniture-card-main .furniture-card-icon::before {
+  display: none;
+}
+
+.furniture-card-main .furniture-card-icon svg {
+  width: 68%;
+  height: 68%;
+}
+
+.furniture-card-main h3 {
+  margin-bottom: 18px;
+  font-size: clamp(28px, 2.5vw, 40px);
+  line-height: 1.08;
+}
+
+.furniture-card-mark {
+  display: block;
+  width: 60px;
+  height: 3px;
+  margin-bottom: 18px;
+  background: #d9b674;
+}
+
+.furniture-card-main p {
+  color: #f7f4ed;
+  font-size: clamp(16px, 1.2vw, 19px);
+  line-height: 1.55;
+}
+
+/* Decorative Gold Curve */
+
+.furniture-card-main::after {
+  position: absolute;
+  top: -110px;
+  right: -130px;
+  width: 320px;
+  height: 320px;
+  border: 2px solid #c59b55;
+  border-radius: 50%;
+  pointer-events: none;
+  content: "";
+}
+
+/* Decorative Gold Waves */
+
+.furniture-card-waves {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 85px;
+  color: #d9b674;
+  opacity: 0.4;
+  pointer-events: none;
+}
+
+/* Individual Card Colours */
+
+.furniture-card-workstations {
+  background: #f2eadc;
+}
+
+.furniture-card-storage {
+  background: #ebece0;
+}
+
+.furniture-card-comfort {
+  background: #ebece0;
+}
+
+.furniture-card-custom {
+  background: linear-gradient(
+    135deg,
+    #254b39,
+    #15382b
+  );
+  color: #ffffff;
+}
+
+.furniture-card-custom .furniture-card-icon {
+  color: #f7f4ed;
+}
+
+.furniture-card-custom .furniture-card-icon::before {
+  display: none;
+}
+
+.furniture-card-custom .furniture-card-content {
+  position: relative;
+  z-index: 1;
+}
+
+.furniture-card-custom::after {
+  position: absolute;
+  right: -110px;
+  bottom: -130px;
+  width: 280px;
+  height: 280px;
+  border: 2px solid #c59b55;
+  border-radius: 50%;
+  pointer-events: none;
+  content: "";
+}
+
+/* ==================================================
+   SECTION 04 — ERGONOMIC FURNITURE & STORAGE RESPONSIVE — STARTED
+=================================================== */
+
+/* Tablet */
+
+@media (max-width: 1023px) {
+
+  .office-interiors-page .office-furniture-section {
+    min-height: auto;
+    padding: 60px 0;
+  }
+
+  .office-furniture-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-rows: auto;
+    gap: 16px;
+  }
+
+  .furniture-card-main {
+    grid-column: 1 / -1;
+    grid-row: auto;
+    min-height: 300px;
+  }
+
+  .furniture-card-main h3 br {
+    display: none;
+  }
+
+  .furniture-card-main p {
+    max-width: 580px;
+  }
+
+  .office-furniture-card {
+    padding: 24px;
+  }
+
+  .furniture-card-icon {
+    width: 68px;
+  }
+
+  .office-furniture-header h2 {
+    font-size: clamp(30px, 4vw, 44px);
+  }
+
+}
+
+/* Mobile */
+
+@media (max-width: 767px) {
+
+  .office-interiors-page .office-furniture-section {
+    padding: 40px 0;
+  }
+
+  .office-furniture-header {
+    margin-bottom: 28px;
+  }
+
+  .office-furniture-header h2 {
+    font-size: clamp(28px, 7vw, 38px);
+  }
+
+  .office-furniture-description {
+    font-size: 16px;
+  }
+
+  .office-furniture-header .workspace-planning-eyebrow {
+    max-width: 100%;
+    text-align: left;
+    letter-spacing: 1.5px;
+  }
+
+  .office-furniture-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+  }
+
+  .furniture-card-main {
+    grid-column: auto;
+    min-height: 320px;
+  }
+
+  .office-furniture-card {
+    min-height: 160px;
+    padding: 22px;
+    border-radius: 16px;
+  }
+
+  .office-furniture-card.furniture-card-main {
+    min-height: 320px;
+    padding: 28px;
+  }
+
+  .furniture-card-icon {
+    width: 58px;
+  }
+
+  .furniture-card-content {
+    margin-left: 14px;
+    padding-left: 14px;
+  }
+
+  .office-furniture-card h3 {
+    font-size: 22px;
+  }
+
+  .furniture-card-main h3 {
+    font-size: 34px;
+  }
+
+  .office-furniture-card p {
+    font-size: 15px;
+  }
+
+  .furniture-card-waves {
+    height: 65px;
+  }
+
+}
+
+/* ==================================================
+   SECTION 04 — ERGONOMIC FURNITURE & STORAGE RESPONSIVE — ENDED
+=================================================== */
+
+/* ==================================================
+   SECTION 04 — ERGONOMIC FURNITURE & STORAGE — ENDED
+=================================================== */
+
+
+/* ==================================================
+   SECTION 05 — CONSULTATION CTA — STARTED
+=================================================== */
+
+.office-interiors-page .office-consultation-section {
+  display: flex;
+  align-items: center;
+  min-height: calc(
+    100svh - var(--header-height, 90px)
+  );
+  padding: clamp(24px, 4vh, 48px) 0;
+  margin: 0;
+  box-sizing: border-box;
+  background: linear-gradient(
+    110deg,
+    #f2eadc,
+    #f7f4ed 65%,
+    #f5f1e8
+  );
+}
+
+/* Section Layout */
+
+.office-consultation-container {
+  display: grid;
+  grid-template-columns:
+    minmax(0, 1fr)
+    minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(40px, 5vw, 80px);
+}
+
+/* Consultation Image */
+
+.office-consultation-visual {
+  position: relative;
+  min-width: 0;
+}
+
+.office-consultation-image {
+  display: block;
+  width: 100%;
+  height: clamp(320px, 74vh, 660px);
+  max-height: calc(
+    100svh - var(--header-height, 90px) - 96px
+  );
+  object-fit: cover;
+  object-position: center;
+  border-radius: 20px 48% 20px 20px;
+}
+
+/* Consultation Content */
+
+.office-consultation-content {
+  min-width: 0;
+}
+
+/* Section Heading */
+
+.office-consultation-content h2 {
+  margin: 0 0 26px;
+  color: #20382e;
+  font-family: var(--font-heading, Georgia, serif);
+  font-size: clamp(36px, 4vw, 64px);
+  font-weight: 700;
+  line-height: 1.15;
+}
+
+.office-consultation-content h2 span {
+  display: block;
+  color: #92652f;
+}
+
+/* Description */
+
+.office-consultation-description {
+  max-width: 580px;
+  margin: 0 0 32px;
+  color: #30483f;
+  font-size: clamp(16px, 1.3vw, 21px);
+  line-height: 1.75;
+}
+
+/* Consultation CTA */
+
+.office-consultation-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 28px;
+  padding: 17px 30px;
+  border: 1px solid #20382e;
+  border-radius: 8px;
+  background: #20382e;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 600;
+  text-decoration: none;
+  transition:
+    background-color 0.3s ease,
+    border-color 0.3s ease,
+    color 0.3s ease;
+}
+
+.office-consultation-cta span {
+  font-size: 24px;
+  line-height: 1;
+}
+
+.office-consultation-cta:hover {
+  background: #30483f;
+  border-color: #30483f;
+  color: #ffffff;
+}
+
+.office-consultation-cta:focus-visible {
+  outline: 3px solid #c59b55;
+  outline-offset: 4px;
+}
+
+/* ==================================================
+   SECTION 05 — CONSULTATION CTA RESPONSIVE — STARTED
+=================================================== */
+
+/* Tablet */
+
+@media (max-width: 1023px) {
+
+  .office-interiors-page .office-consultation-section {
+    min-height: auto;
+    padding: 60px 0;
+  }
+
+  .office-consultation-container {
+    gap: 32px;
+  }
+
+  .office-consultation-image {
+    height: auto;
+    max-height: none;
+    aspect-ratio: 4 / 5;
+  }
+
+  .office-consultation-content h2 {
+    font-size: clamp(30px, 4vw, 46px);
+  }
+
+  .office-consultation-description {
+    font-size: 16px;
+  }
+
+}
+
+/* Mobile */
+
+@media (max-width: 767px) {
+
+  .office-interiors-page .office-consultation-section {
+    padding: 40px 0;
+  }
+
+  .office-consultation-container {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 32px;
+  }
+
+  .office-consultation-image {
+    aspect-ratio: 5 / 4.5;
+    border-radius: 16px 45% 16px 16px;
+  }
+
+  .office-consultation-content {
+    text-align: center;
+  }
+
+  .office-consultation-content h2 {
+    margin-bottom: 20px;
+    font-size: clamp(32px, 7vw, 44px);
+  }
+
+  .office-consultation-description {
+    margin: 0 auto 24px;
+    font-size: 16px;
+  }
+
+  .office-consultation-cta {
+    padding: 14px 24px;
+    font-size: 14px;
+  }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  .office-consultation-cta {
+    transition: none;
+  }
+
+}
+
+/* ==================================================
+   SECTION 05 — CONSULTATION CTA RESPONSIVE — ENDED
+=================================================== */
+
+/* ==================================================
+   SECTION 05 — CONSULTATION CTA — ENDED
+=================================================== */

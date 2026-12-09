@@ -1,0 +1,2008 @@
+/* =================================================
+   SECTION 01 — OUR PROJECTS HERO — STARTED
+================================================== */
+
+.projects-page .projects-hero-section {
+  position: relative;
+  isolation: isolate;
+  box-sizing: border-box;
+  min-height: var(--section-min-height);
+  display: flex;
+  align-items: center;
+  background: #f8f5ef;
+}
+
+.projects-hero-container {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  padding-block: clamp(40px, 5vw, 80px);
+}
+
+.projects-hero-content {
+  width: 46%;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+/* Eyebrow */
+
+.projects-hero-eyebrow {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: center;
+  gap: 12px;
+  margin-bottom: clamp(20px, 2.5vw, 36px);
+  color: var(--color-primary-dark);
+  font-size: clamp(13px, 1.15vw, 17px);
+  font-weight: 700;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+}
+
+.projects-hero-eyebrow-mark {
+  display: block;
+  width: 58px;
+  height: 4px;
+  background: #b89b72;
+}
+
+/* Heading */
+
+.projects-hero-content h1 {
+  margin: 0 0 24px;
+  color: var(--color-primary-dark);
+  font-family: var(--font-heading);
+  font-size: clamp(36px, 4.1vw, 68px);
+  font-weight: 700;
+  line-height: 1.12;
+  letter-spacing: -1.4px;
+}
+
+.projects-hero-content h1 span {
+  color: #a67c36;
+}
+
+/* Description */
+
+.projects-hero-description {
+  max-width: 540px;
+  margin: 0 0 32px;
+  font-size: clamp(15px, 1.2vw, 19px);
+  line-height: 1.75;
+}
+
+/* CTA */
+
+.projects-hero-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  min-height: 54px;
+  padding: 15px 30px;
+  border: 1px solid transparent;
+  border-radius: 50px;
+  background: var(--color-primary-dark);
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.4;
+  text-decoration: none;
+  transition:
+    background-color 0.25s ease,
+    color 0.25s ease;
+}
+
+.projects-hero-button:hover {
+  background: #a67c36;
+  color: #ffffff;
+}
+
+.projects-hero-button:focus-visible {
+  outline: 3px solid #b89b72;
+  outline-offset: 5px;
+}
+
+.projects-hero-button svg {
+  flex-shrink: 0;
+}
+
+/* Curved image composition */
+
+.projects-hero-visual {
+  position: absolute;
+  z-index: 1;
+  inset: 0 0 0 auto;
+  width: 49%;
+  background: var(--color-primary-dark);
+  border-radius: 38% 0 0 38% / 58% 0 0 42%;
+}
+
+.projects-hero-visual::before {
+  position: absolute;
+  content: "";
+  inset: 0 0 0 14px;
+  border-radius: inherit;
+  background: #b89b72;
+}
+
+.projects-hero-image {
+  position: absolute;
+  inset: 0 0 0 23px;
+  border-radius: inherit;
+  overflow: hidden;
+}
+
+.projects-hero-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* Decorative botanical accent */
+
+.projects-hero-decoration {
+  position: absolute;
+  z-index: 0;
+  bottom: 0;
+  left: 0;
+  width: clamp(100px, 16vw, 250px);
+  height: auto;
+  color: #b89b72;
+  opacity: 0.20;
+  pointer-events: none;
+}
+
+/* =================================================
+   SECTION 01 — OUR PROJECTS HERO — ENDED
+================================================== */
+
+
+/* =================================================
+   SECTION 01 — OUR PROJECTS HERO RESPONSIVE — STARTED
+================================================== */
+
+@media (width < 1280px) {
+
+  .projects-hero-content h1 {
+    font-size: clamp(36px, 4vw, 52px);
+  }
+
+  .projects-hero-description {
+    margin-bottom: 26px;
+  }
+
+}
+
+@media (min-width: 1024px) and (max-height: 800px) {
+
+  .projects-hero-container {
+    padding-block: 32px;
+  }
+
+  .projects-hero-eyebrow {
+    margin-bottom: 22px;
+  }
+
+  .projects-hero-content h1 {
+    margin-bottom: 18px;
+  }
+
+  .projects-hero-description {
+    margin-bottom: 24px;
+  }
+
+}
+
+@media (width < 1024px) {
+
+  .projects-page .projects-hero-section {
+    min-height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    padding-block: 48px 0;
+  }
+
+  .projects-hero-container {
+    order: 1;
+    padding-block: 0 36px;
+  }
+
+  .projects-hero-content {
+    width: 100%;
+    align-items: center;
+    text-align: center;
+  }
+
+  .projects-hero-content h1 {
+    font-size: clamp(38px, 6vw, 58px);
+  }
+
+  .projects-hero-description {
+    max-width: 620px;
+  }
+
+  .projects-hero-visual {
+    position: relative;
+    order: 2;
+    inset: auto;
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    border-radius: 40% 0 0 0 / 25% 0 0 0;
+  }
+
+  .projects-hero-visual::before {
+    inset: 9px 0 0 0;
+  }
+
+  .projects-hero-image {
+    inset: 15px 0 0 0;
+  }
+
+  .projects-hero-decoration {
+    top: 150px;
+    bottom: auto;
+    width: 150px;
+    opacity: 0.12;
+  }
+
+}
+
+@media (width < 768px) {
+
+  .projects-page .projects-hero-section {
+    padding-top: 36px;
+  }
+
+  .projects-hero-container {
+    padding-bottom: 30px;
+  }
+
+  .projects-hero-eyebrow {
+    margin-bottom: 20px;
+    gap: 9px;
+  }
+
+  .projects-hero-content h1 {
+    font-size: clamp(32px, 7.5vw, 46px);
+    letter-spacing: -0.6px;
+    margin-bottom: 18px;
+  }
+
+  .projects-hero-description {
+    font-size: 15px;
+    line-height: 1.7;
+    margin-bottom: 24px;
+  }
+
+  .projects-hero-button {
+    min-height: 50px;
+    padding: 13px 24px;
+    font-size: 14px;
+  }
+
+  .projects-hero-visual {
+    aspect-ratio: 5 / 4;
+  }
+
+}
+
+@media (width < 480px) {
+
+  .projects-hero-eyebrow {
+    font-size: 12px;
+    letter-spacing: 2px;
+  }
+
+  .projects-hero-eyebrow-mark {
+    width: 44px;
+    height: 3px;
+  }
+
+  .projects-hero-visual {
+    aspect-ratio: 1 / 1;
+  }
+
+  .projects-hero-decoration {
+    width: 100px;
+  }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  .projects-hero-button {
+    transition: none;
+  }
+
+}
+
+/* =================================================
+   SECTION 01 — OUR PROJECTS HERO RESPONSIVE — ENDED
+================================================== */
+
+/* =================================================
+   SECTION 02 — THE GREENVIEW RESIDENCE — STARTED
+================================================== */
+
+.projects-page .greenview-residence-section {
+  position: relative;
+  isolation: isolate;
+  box-sizing: border-box;
+  min-height: var(--section-min-height);
+  display: flex;
+  align-items: center;
+  background: #f8f5ef;
+}
+
+.greenview-container {
+  position: relative;
+  z-index: 1;
+  padding-block: 32px;
+  min-width: 0;
+}
+
+/* Section heading */
+
+.greenview-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  margin-bottom: clamp(20px, 2vw, 28px);
+}
+
+.greenview-eyebrow {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 9px;
+  margin-bottom: 14px;
+  color: var(--color-primary-dark);
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+}
+
+.greenview-eyebrow-mark {
+  display: block;
+  width: 48px;
+  height: 3px;
+  background: #b89b72;
+}
+
+.greenview-header h2 {
+  margin: 0 0 10px;
+  color: var(--color-primary-dark);
+  font-family: var(--font-heading);
+  font-size: clamp(30px, 3.4vw, 52px);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.8px;
+}
+
+.greenview-header p {
+  margin: 0;
+  font-size: clamp(15px, 1.2vw, 18px);
+  line-height: 1.6;
+}
+
+/* Main editorial layout */
+
+.greenview-layout {
+  display: grid;
+  grid-template-columns: 55fr 45fr;
+  align-items: center;
+  gap: clamp(30px, 4vw, 64px);
+}
+
+.greenview-layout > * {
+  min-width: 0;
+}
+
+/* Image and green background accent */
+
+.greenview-visual {
+  position: relative;
+  isolation: isolate;
+  margin: 0;
+  padding-right: clamp(24px, 3vw, 48px);
+}
+
+.greenview-visual::before {
+  position: absolute;
+  z-index: -1;
+  content: "";
+  inset: 5% 0 3% 15%;
+  background: #3d5036;
+}
+
+.greenview-visual img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1.42 / 1;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 26% 0 0 0;
+}
+
+/* Project information */
+
+.greenview-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.greenview-content h3 {
+  margin: 0 0 18px;
+  color: var(--color-primary-dark);
+  font-family: var(--font-heading);
+  font-size: clamp(28px, 2.9vw, 46px);
+  font-weight: 700;
+  line-height: 1.18;
+  letter-spacing: -0.7px;
+}
+
+.greenview-content-mark {
+  display: block;
+  width: 58px;
+  height: 3px;
+  margin-bottom: 20px;
+  background: #b89b72;
+}
+
+.greenview-description {
+  margin: 0 0 26px;
+  font-size: clamp(15px, 1.15vw, 18px);
+  line-height: 1.75;
+}
+
+/* Project details */
+
+.greenview-details {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  width: 100%;
+  margin: 0 0 28px;
+}
+
+.greenview-detail {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  padding-inline: 12px;
+  border-right: 1px solid rgba(184, 155, 114, 0.45);
+}
+
+.greenview-detail:first-child {
+  padding-left: 0;
+}
+
+.greenview-detail:last-child {
+  padding-right: 0;
+  border-right: 0;
+}
+
+.greenview-detail svg {
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+  color: #a67c36;
+}
+
+.greenview-detail dt {
+  margin: 0 0 5px;
+  color: var(--color-primary-dark);
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.greenview-detail dd {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+/* CTA */
+
+.greenview-button {
+  max-width: 100%;
+  background: #3d5036;
+}
+
+/* Decorative botanical accent */
+
+.greenview-decoration {
+  position: absolute;
+  z-index: 0;
+  top: 50%;
+  right: 0;
+  width: clamp(100px, 16vw, 250px);
+  height: auto;
+  transform: translateY(-50%);
+  color: #b89b72;
+  opacity: 0.18;
+  pointer-events: none;
+}
+
+/* =================================================
+   SECTION 02 — THE GREENVIEW RESIDENCE — ENDED
+================================================== */
+
+
+/* =================================================
+   SECTION 02 — THE GREENVIEW RESIDENCE RESPONSIVE — STARTED
+================================================== */
+
+@media (min-width: 1024px) and (max-height: 800px) {
+
+  .greenview-header {
+    margin-bottom: 24px;
+  }
+
+  .greenview-eyebrow {
+    margin-bottom: 10px;
+  }
+
+  .greenview-header h2 {
+    font-size: clamp(30px, 3vw, 44px);
+  }
+
+  .greenview-visual img {
+    max-height: 48svh;
+  }
+
+  .greenview-content h3 {
+    font-size: clamp(28px, 2.6vw, 38px);
+    margin-bottom: 14px;
+  }
+
+  .greenview-content-mark {
+    margin-bottom: 16px;
+  }
+
+  .greenview-description {
+    margin-bottom: 20px;
+    line-height: 1.65;
+  }
+
+  .greenview-details {
+    margin-bottom: 22px;
+  }
+
+}
+
+@media (width < 1024px) {
+
+  .projects-page .greenview-residence-section {
+    min-height: auto;
+  }
+
+  .greenview-container {
+    padding-block: 48px;
+  }
+
+  .greenview-layout {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+
+  .greenview-visual {
+    width: 100%;
+    max-width: 720px;
+    justify-self: center;
+  }
+
+  .greenview-content {
+    align-items: center;
+    text-align: center;
+  }
+
+  .greenview-description {
+    max-width: 650px;
+  }
+
+  .greenview-details {
+    max-width: 560px;
+  }
+
+  .greenview-detail {
+    justify-content: center;
+    text-align: left;
+  }
+
+  .greenview-decoration {
+    top: 70%;
+    width: 150px;
+    opacity: 0.12;
+  }
+
+}
+
+@media (width < 768px) {
+
+  .greenview-container {
+    padding-block: 36px;
+  }
+
+  .greenview-header {
+    margin-bottom: 26px;
+  }
+
+  .greenview-header h2 {
+    font-size: clamp(28px, 6vw, 40px);
+  }
+
+  .greenview-layout {
+    gap: 28px;
+  }
+
+  .greenview-content h3 {
+    font-size: clamp(26px, 5.5vw, 36px);
+  }
+
+  .greenview-description {
+    font-size: 15px;
+    line-height: 1.7;
+  }
+
+  .greenview-visual {
+    padding-right: 22px;
+  }
+
+  .greenview-detail {
+    padding-inline: 8px;
+    gap: 6px;
+  }
+
+  .greenview-detail svg {
+    width: 20px;
+    height: 20px;
+  }
+
+  .greenview-button {
+    min-height: 50px;
+    padding: 13px 24px;
+    font-size: 14px;
+  }
+
+}
+
+@media (width < 480px) {
+
+  .greenview-eyebrow {
+    font-size: 12px;
+    letter-spacing: 2px;
+  }
+
+  .greenview-eyebrow-mark {
+    width: 40px;
+  }
+
+  .greenview-detail {
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    text-align: center;
+  }
+
+  .greenview-detail dt {
+    font-size: 12px;
+  }
+
+  .greenview-detail dd {
+    font-size: 11px;
+  }
+
+  .greenview-decoration {
+    width: 100px;
+  }
+
+}
+
+/* =================================================
+   SECTION 02 — THE GREENVIEW RESIDENCE RESPONSIVE — ENDED
+================================================== */
+
+/* =================================================
+   SECTION 03 — THE MAPLE BEDROOM — STARTED
+================================================== */
+
+.projects-page .maple-bedroom-section {
+  position: relative;
+  isolation: isolate;
+  box-sizing: border-box;
+  min-height: var(--section-min-height);
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  background: radial-gradient(
+    ellipse at center,
+    #203e30 0%,
+    #102c22 75%
+  );
+  color: #f8f3e8;
+}
+
+/* Decorative curved corners */
+
+.maple-bedroom-section::before,
+.maple-bedroom-section::after {
+  position: absolute;
+  z-index: -1;
+  content: "";
+  width: clamp(280px, 35vw, 580px);
+  aspect-ratio: 1;
+  border: 3px solid #d6b478;
+  border-radius: 50%;
+  background: rgba(184, 155, 114, 0.07);
+  pointer-events: none;
+}
+
+.maple-bedroom-section::before {
+  top: 0;
+  left: 0;
+  transform: translate(-68%, -68%);
+}
+
+.maple-bedroom-section::after {
+  right: 0;
+  bottom: 0;
+  transform: translate(68%, 68%);
+}
+
+/* Botanical decorations */
+
+.maple-botanical {
+  position: absolute;
+  z-index: -1;
+  width: clamp(100px, 18vw, 280px);
+  height: auto;
+  color: #a5bd9b;
+  opacity: 0.09;
+  pointer-events: none;
+}
+
+.maple-botanical-top {
+  top: 0;
+  right: 0;
+  transform: rotate(180deg);
+}
+
+.maple-botanical-bottom {
+  bottom: 0;
+  left: 0;
+}
+
+/* Main container */
+
+.maple-container {
+  position: relative;
+  min-width: 0;
+  padding-block: 34px;
+}
+
+/* Section heading */
+
+.maple-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.maple-eyebrow {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+  margin-bottom: clamp(18px, 2vw, 28px);
+  color: #f8f3e8;
+  font-size: clamp(12px, 1.1vw, 16px);
+  font-weight: 700;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+}
+
+.maple-eyebrow-mark {
+  display: block;
+  width: 54px;
+  height: 4px;
+  border-radius: 4px;
+  background: #d6b478;
+}
+
+.maple-header h2 {
+  margin: 0 0 20px;
+  color: #f8f3e8;
+  font-family: var(--font-heading);
+  font-size: clamp(36px, 5vw, 76px);
+  font-weight: 700;
+  line-height: 1.12;
+  letter-spacing: -1px;
+}
+
+.maple-header h2 span {
+  color: #d6b478;
+}
+
+.maple-header p {
+  max-width: 850px;
+  margin: 0;
+  color: #f8f3e8;
+  font-size: clamp(16px, 1.4vw, 21px);
+  line-height: 1.65;
+}
+
+/* Decorative divider */
+
+.maple-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 22px;
+  width: min(72%, 850px);
+  margin: clamp(26px, 3vw, 44px) auto;
+  color: #d6b478;
+}
+
+.maple-divider span {
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    #d6b478
+  );
+}
+
+.maple-divider span:last-child {
+  transform: rotate(180deg);
+}
+
+.maple-divider svg {
+  width: 52px;
+  height: 44px;
+  flex-shrink: 0;
+}
+
+/* Bedroom features */
+
+.maple-features {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  align-items: stretch;
+}
+
+.maple-feature {
+  min-width: 0;
+  padding-inline: clamp(14px, 2vw, 32px);
+  border-right: 1px solid rgba(214, 180, 120, 0.35);
+  text-align: center;
+}
+
+.maple-feature:first-child {
+  padding-left: 0;
+}
+
+.maple-feature:last-child {
+  padding-right: 0;
+  border-right: 0;
+}
+
+.maple-feature svg {
+  display: block;
+  width: clamp(46px, 4.5vw, 68px);
+  height: auto;
+  margin: 0 auto 18px;
+  color: #d6b478;
+}
+
+.maple-feature h3 {
+  margin: 0 0 12px;
+  color: #f8f3e8;
+  font-family: var(--font-heading);
+  font-size: clamp(20px, 2vw, 30px);
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.maple-feature p {
+  max-width: 270px;
+  margin: 0 auto;
+  color: #f8f3e8;
+  font-size: clamp(14px, 1.15vw, 18px);
+  line-height: 1.6;
+}
+
+/* =================================================
+   SECTION 03 — THE MAPLE BEDROOM — ENDED
+================================================== */
+
+
+/* =================================================
+   SECTION 03 — THE MAPLE BEDROOM RESPONSIVE — STARTED
+================================================== */
+
+@media (min-width: 1024px) and (max-height: 800px) {
+
+  .maple-container {
+    padding-block: 32px;
+  }
+
+  .maple-eyebrow {
+    margin-bottom: 18px;
+  }
+
+  .maple-header h2 {
+    font-size: clamp(36px, 4.5vw, 64px);
+    margin-bottom: 16px;
+  }
+
+  .maple-divider {
+    margin-block: 28px;
+  }
+
+  .maple-feature svg {
+    width: 54px;
+    margin-bottom: 14px;
+  }
+
+  .maple-feature h3 {
+    margin-bottom: 10px;
+  }
+
+}
+
+@media (width < 1024px) {
+
+  .projects-page .maple-bedroom-section {
+    min-height: auto;
+  }
+
+  .maple-container {
+    padding-block: 48px;
+  }
+
+  .maple-features {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    row-gap: 36px;
+  }
+
+  .maple-feature {
+    padding-inline: 24px;
+  }
+
+  .maple-feature:nth-child(2n) {
+    border-right: 0;
+  }
+
+  .maple-feature:first-child,
+  .maple-feature:last-child {
+    padding-inline: 24px;
+  }
+
+}
+
+@media (width < 768px) {
+
+  .maple-container {
+    padding-block: 36px;
+  }
+
+  .maple-header h2 {
+    font-size: clamp(32px, 7vw, 48px);
+    letter-spacing: -0.5px;
+  }
+
+  .maple-header p {
+    font-size: 15px;
+  }
+
+  .maple-eyebrow {
+    font-size: 12px;
+    letter-spacing: 2px;
+  }
+
+  .maple-divider {
+    width: 85%;
+    gap: 14px;
+    margin-block: 28px;
+  }
+
+  .maple-divider svg {
+    width: 42px;
+    height: 36px;
+  }
+
+  .maple-feature {
+    padding-inline: 14px;
+  }
+
+  .maple-feature:first-child,
+  .maple-feature:last-child {
+    padding-inline: 14px;
+  }
+
+  .maple-feature h3 {
+    font-size: 21px;
+  }
+
+  .maple-feature p {
+    font-size: 14px;
+  }
+
+}
+
+@media (width < 480px) {
+
+  .maple-features {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .maple-feature {
+    padding: 0 12px 24px;
+    border-right: 0;
+    border-bottom: 1px solid rgba(214, 180, 120, 0.25);
+  }
+
+  .maple-feature:first-child {
+    padding: 0 12px 24px;
+  }
+
+  .maple-feature:last-child {
+    padding: 0 12px;
+    border-bottom: 0;
+  }
+
+  .maple-feature svg {
+    width: 46px;
+    margin-bottom: 12px;
+  }
+
+  .maple-botanical {
+    width: 110px;
+  }
+
+}
+
+/* =================================================
+   SECTION 03 — THE MAPLE BEDROOM RESPONSIVE — ENDED
+================================================== */
+
+/* =================================================
+   SECTION 04 — NEXORA OFFICE SPACE — STARTED
+================================================== */
+
+.projects-page .nexora-office-section {
+  position: relative;
+  isolation: isolate;
+  box-sizing: border-box;
+  min-height: var(--section-min-height);
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  background: #f6f3ed;
+}
+
+/* Botanical decoration */
+
+.nexora-botanical {
+  position: absolute;
+  z-index: -1;
+  bottom: 0;
+  left: 0;
+  width: clamp(120px, 15vw, 260px);
+  height: auto;
+  color: #b89b72;
+  opacity: 0.18;
+  pointer-events: none;
+}
+
+/* Main layout */
+
+.nexora-container {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+  align-items: center;
+  gap: clamp(28px, 4vw, 64px);
+  padding-block: 34px;
+}
+
+.nexora-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  min-width: 0;
+}
+
+/* Eyebrow */
+
+.nexora-eyebrow {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: center;
+  gap: 10px;
+  margin-bottom: 22px;
+  color: #20372d;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+}
+
+.nexora-eyebrow-mark {
+  display: block;
+  width: 54px;
+  height: 3px;
+  border-radius: 3px;
+  background: #b88a42;
+}
+
+/* Heading and description */
+
+.nexora-content h2 {
+  margin: 0 0 20px;
+  color: #20372d;
+  font-family: var(--font-heading);
+  font-size: clamp(34px, 3.5vw, 60px);
+  font-weight: 700;
+  line-height: 1.12;
+  letter-spacing: -0.8px;
+}
+
+.nexora-description {
+  max-width: 590px;
+  margin: 0;
+  color: #454b46;
+  font-size: clamp(15px, 1.25vw, 19px);
+  line-height: 1.7;
+}
+
+/* Feature grid */
+
+.nexora-features {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  width: 100%;
+  margin: clamp(22px, 3vw, 38px) 0;
+  padding: 0;
+  list-style: none;
+}
+
+.nexora-feature {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  min-width: 0;
+  padding: 20px 12px;
+}
+
+.nexora-feature:nth-child(odd) {
+  padding-left: 0;
+  border-right: 1px solid rgba(184, 155, 114, 0.35);
+}
+
+.nexora-feature:nth-child(even) {
+  padding-left: 22px;
+}
+
+.nexora-feature:nth-child(-n + 2) {
+  border-bottom: 1px solid rgba(184, 155, 114, 0.25);
+}
+
+.nexora-feature svg {
+  flex-shrink: 0;
+  width: clamp(32px, 3vw, 44px);
+  height: auto;
+  color: #b88a42;
+}
+
+.nexora-feature span {
+  color: #20372d;
+  font-size: clamp(14px, 1.2vw, 18px);
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+/* CTA */
+
+.nexora-button {
+  align-self: flex-start;
+}
+
+.nexora-button svg {
+  color: #d6b478;
+}
+
+/* Curved office photograph */
+
+.nexora-visual {
+  position: relative;
+  min-width: 0;
+  margin: 0;
+  padding-left: 10px;
+  background: #17392c;
+  border-radius: 48% 0 0 48% / 50% 0 0 50%;
+  overflow: hidden;
+}
+
+.nexora-visual img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 5 / 4;
+  max-height: calc(var(--section-min-height) - 68px);
+  object-fit: cover;
+  object-position: center;
+  border-left: 5px solid #d6b478;
+  border-radius: inherit;
+}
+
+/* =================================================
+   SECTION 04 — NEXORA OFFICE SPACE — ENDED
+================================================== */
+
+/* =================================================
+   SECTION 04 — RESPONSIVE STYLES — STARTED
+================================================== */
+
+/* Tablet */
+
+@media (width < 1024px) {
+
+  .projects-page .nexora-office-section {
+    min-height: auto;
+  }
+
+  .nexora-container {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 36px;
+    padding-block: 48px;
+  }
+
+  .nexora-content {
+    align-items: center;
+    text-align: center;
+  }
+
+  .nexora-content h2 {
+    font-size: clamp(34px, 6vw, 52px);
+  }
+
+  .nexora-description {
+    max-width: 620px;
+  }
+
+  .nexora-features {
+    max-width: 560px;
+    text-align: left;
+  }
+
+  .nexora-button {
+    align-self: center;
+  }
+
+  .nexora-visual {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 720px;
+    justify-self: center;
+  }
+
+  .nexora-visual img {
+    box-sizing: border-box;
+    height: auto;
+    max-height: none;
+  }
+
+}
+
+/* Mobile */
+
+@media (width < 768px) {
+
+  .nexora-container {
+    gap: 28px;
+    padding-block: 36px;
+  }
+
+  .nexora-eyebrow {
+    font-size: 12px;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+  }
+
+  .nexora-content h2 {
+    font-size: clamp(30px, 7vw, 42px);
+    margin-bottom: 16px;
+  }
+
+  .nexora-description {
+    font-size: 15px;
+  }
+
+  .nexora-features {
+    margin-block: 24px;
+  }
+
+  .nexora-feature {
+    gap: 10px;
+    padding: 16px 10px;
+  }
+
+  .nexora-feature:nth-child(even) {
+    padding-left: 12px;
+  }
+
+  .nexora-feature svg {
+    width: 28px;
+  }
+
+  .nexora-feature span {
+    font-size: 13px;
+  }
+
+  .nexora-visual {
+    padding-left: 6px;
+  }
+
+  .nexora-visual img {
+    border-left-width: 3px;
+  }
+
+  .nexora-botanical {
+    width: 110px;
+    opacity: 0.12;
+  }
+
+}
+
+/* =================================================
+   SECTION 04 — RESPONSIVE STYLES — ENDED
+================================================== */
+
+/* =================================================
+   SECTION 05 — DESIGN EXCELLENCE ACROSS EVERY SPACE — STARTED
+================================================== */
+
+.projects-page .project-design-excellence-section {
+  box-sizing: border-box;
+  min-height: var(--section-min-height);
+  display: flex;
+  align-items: center;
+  background: #f8f5ef;
+}
+
+.excellence-container {
+  min-width: 0;
+  padding-block: 32px;
+}
+
+/* Section heading */
+
+.excellence-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  margin-bottom: clamp(24px, 3vw, 42px);
+}
+
+.excellence-eyebrow {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+  margin-bottom: 14px;
+  color: var(--color-primary-dark);
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+}
+
+.excellence-eyebrow-mark {
+  display: block;
+  width: 54px;
+  height: 3px;
+  border-radius: 3px;
+  background: #b89b72;
+}
+
+.excellence-header h2 {
+  margin: 0 0 14px;
+  color: var(--color-primary-dark);
+  font-family: var(--font-heading);
+  font-size: clamp(30px, 3.5vw, 54px);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.8px;
+}
+
+.excellence-header p {
+  max-width: 900px;
+  margin: 0;
+  font-size: clamp(15px, 1.25vw, 19px);
+  line-height: 1.65;
+}
+
+/* Main layout */
+
+.excellence-layout {
+  display: grid;
+  grid-template-columns: 52fr 48fr;
+  align-items: center;
+  gap: clamp(30px, 4vw, 64px);
+}
+
+.excellence-layout > * {
+  min-width: 0;
+}
+
+/* Curved kitchen image */
+
+.excellence-visual {
+  margin: 0;
+  width: 100%;
+}
+
+.excellence-visual img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1.4 / 1;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 28% 6px 12% 6px;
+}
+
+/* Design features */
+
+.excellence-features {
+  display: grid;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.excellence-feature {
+  display: grid;
+  grid-template-columns: clamp(65px, 7vw, 100px) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(18px, 2vw, 30px);
+  padding-block: clamp(15px, 1.5vw, 24px);
+  border-bottom: 1px solid rgba(184, 155, 114, 0.35);
+}
+
+.excellence-feature:first-child {
+  padding-top: 0;
+}
+
+.excellence-feature:last-child {
+  padding-bottom: 0;
+  border-bottom: 0;
+}
+
+/* Gold feature icons */
+
+.excellence-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 64px;
+  padding-right: 20px;
+  border-right: 1px solid #b89b72;
+  color: #a67c36;
+}
+
+.excellence-icon svg {
+  display: block;
+  width: clamp(36px, 4vw, 56px);
+  height: auto;
+}
+
+/* Feature content */
+
+.excellence-feature-content h3 {
+  margin: 0 0 6px;
+  color: var(--color-primary-dark);
+  font-family: var(--font-heading);
+  font-size: clamp(20px, 2vw, 30px);
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.excellence-feature-content p {
+  margin: 0;
+  font-size: clamp(14px, 1.15vw, 17px);
+  line-height: 1.55;
+}
+
+/* =================================================
+   SECTION 05 — DESIGN EXCELLENCE ACROSS EVERY SPACE — ENDED
+================================================== */
+
+
+/* =================================================
+   SECTION 05 — RESPONSIVE STYLES — STARTED
+================================================== */
+
+@media (min-width: 1024px) and (max-height: 800px) {
+
+  .excellence-container {
+    padding-block: 32px;
+  }
+
+  .excellence-header {
+    margin-bottom: 24px;
+  }
+
+  .excellence-eyebrow {
+    margin-bottom: 10px;
+  }
+
+  .excellence-header h2 {
+    font-size: clamp(30px, 3.2vw, 46px);
+    margin-bottom: 10px;
+  }
+
+  .excellence-visual img {
+    max-height: 48svh;
+  }
+
+  .excellence-feature {
+    padding-block: 13px;
+  }
+
+  .excellence-feature-content h3 {
+    font-size: clamp(20px, 1.8vw, 26px);
+  }
+
+  .excellence-icon {
+    min-height: 52px;
+  }
+
+  .excellence-icon svg {
+    width: 44px;
+  }
+
+}
+
+@media (width < 1024px) {
+
+  .projects-page .project-design-excellence-section {
+    min-height: auto;
+  }
+
+  .excellence-container {
+    padding-block: 48px;
+  }
+
+  .excellence-layout {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .excellence-visual,
+  .excellence-features {
+    width: 100%;
+    max-width: 720px;
+    justify-self: center;
+  }
+
+  .excellence-feature {
+    grid-template-columns: 80px minmax(0, 1fr);
+    padding-block: 20px;
+  }
+
+}
+
+@media (width < 768px) {
+
+  .excellence-container {
+    padding-block: 36px;
+  }
+
+  .excellence-header {
+    margin-bottom: 28px;
+  }
+
+  .excellence-header h2 {
+    font-size: clamp(28px, 6vw, 40px);
+    letter-spacing: -0.5px;
+  }
+
+  .excellence-header p {
+    font-size: 15px;
+  }
+
+  .excellence-layout {
+    gap: 28px;
+  }
+
+  .excellence-feature {
+    grid-template-columns: 60px minmax(0, 1fr);
+    gap: 16px;
+    padding-block: 18px;
+  }
+
+  .excellence-icon {
+    min-height: 50px;
+    padding-right: 12px;
+  }
+
+  .excellence-icon svg {
+    width: 36px;
+  }
+
+  .excellence-feature-content h3 {
+    font-size: 22px;
+  }
+
+  .excellence-feature-content p {
+    font-size: 14px;
+  }
+
+}
+
+@media (width < 480px) {
+
+  .excellence-eyebrow {
+    font-size: 12px;
+    letter-spacing: 2px;
+  }
+
+  .excellence-eyebrow-mark {
+    width: 42px;
+  }
+
+  .excellence-feature {
+    grid-template-columns: 48px minmax(0, 1fr);
+    gap: 12px;
+  }
+
+  .excellence-icon svg {
+    width: 30px;
+  }
+
+  .excellence-feature-content h3 {
+    font-size: 20px;
+  }
+
+}
+
+/* =================================================
+   SECTION 05 — DESKTOP HEIGHT OPTIMIZATION
+================================================== */
+
+@media (min-width: 1024px) {
+
+  .excellence-container {
+    padding-block: 32px;
+  }
+
+  .excellence-header {
+  margin-bottom: 28px;
+  }
+
+  .excellence-eyebrow {
+    gap: 8px;
+    margin-bottom: 10px;
+  }
+
+  .excellence-header h2 {
+    font-size: clamp(30px, 3vw, 46px);
+    margin-bottom: 10px;
+  }
+
+  .excellence-header p {
+    font-size: 16px;
+    line-height: 1.5;
+  }
+
+  .excellence-visual img {
+    max-height: 45svh;
+    object-fit: cover;
+  }
+
+  .excellence-feature {
+    padding-block: 15px;
+  }
+
+  .excellence-feature:first-child {
+    padding-top: 0;
+  }
+
+  .excellence-feature:last-child {
+    padding-bottom: 0;
+  }
+
+  .excellence-feature-content h3 {
+    font-size: clamp(20px, 1.7vw, 26px);
+    margin-bottom: 5px;
+  }
+
+  .excellence-feature-content p {
+    font-size: 15px;
+    line-height: 1.5;
+  }
+
+  .excellence-icon {
+    min-height: 48px;
+  }
+
+  .excellence-icon svg {
+    width: 42px;
+  }
+
+}
+
+/* =================================================
+   SECTION 05 — RESPONSIVE STYLES — ENDED
+================================================== */
+
+/* =================================================
+   SECTION 06 — PROJECT CONSULTATION CTA — STARTED
+================================================== */
+
+.projects-page .projects-cta-section {
+  position: relative;
+  isolation: isolate;
+  box-sizing: border-box;
+  min-height: var(--section-min-height);
+  display: flex;
+  align-items: center;
+  background: #f8f5ef;
+  overflow: hidden;
+}
+
+/* Main layout */
+
+.projects-cta-container {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: 44fr 56fr;
+  align-items: center;
+  gap: clamp(30px, 4vw, 64px);
+  padding-block: 32px;
+}
+
+.projects-cta-container > * {
+  min-width: 0;
+}
+
+/* Content */
+
+.projects-cta-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+/* Eyebrow */
+
+.projects-cta-eyebrow {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: center;
+  gap: 12px;
+  margin-bottom: 28px;
+  color: var(--color-primary-dark);
+  font-size: clamp(12px, 1.15vw, 16px);
+  font-weight: 700;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+}
+
+.projects-cta-eyebrow-mark {
+  display: block;
+  width: 58px;
+  height: 4px;
+  background: #b89b72;
+  border-radius: 2px;
+}
+
+/* Heading */
+
+.projects-cta-content h2 {
+  margin: 0 0 24px;
+  color: var(--color-primary-dark);
+  font-family: var(--font-heading);
+  font-size: clamp(34px, 4vw, 64px);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -1px;
+}
+
+/* Description */
+
+.projects-cta-description {
+  max-width: 540px;
+  margin: 0 0 30px;
+  font-size: clamp(15px, 1.25vw, 19px);
+  line-height: 1.7;
+}
+
+/* CTA button */
+
+.projects-cta-button {
+  max-width: 100%;
+}
+
+/* Framed image */
+
+.projects-cta-visual {
+  width: 100%;
+  margin: 0;
+  padding: 5px;
+  border: 2px solid #a67c36;
+  box-sizing: border-box;
+}
+
+.projects-cta-visual img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1.42 / 1;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* Decorative botanical accent */
+
+.projects-cta-botanical {
+  position: absolute;
+  z-index: 0;
+  bottom: 0;
+  left: 0;
+  width: clamp(120px, 18vw, 280px);
+  height: auto;
+  color: #b89b72;
+  opacity: 0.18;
+  pointer-events: none;
+}
+
+/* =================================================
+   SECTION 06 — PROJECT CONSULTATION CTA — ENDED
+================================================== */
+
+
+/* =================================================
+   SECTION 06 — RESPONSIVE STYLES — STARTED
+================================================== */
+
+/* Desktop height optimization */
+
+@media (min-width: 1024px) {
+
+  .projects-cta-visual img {
+    max-height: 65svh;
+  }
+
+}
+
+@media (min-width: 1024px) and (max-height: 800px) {
+
+  .projects-cta-eyebrow {
+    gap: 9px;
+    margin-bottom: 22px;
+  }
+
+  .projects-cta-content h2 {
+    font-size: clamp(34px, 3.8vw, 56px);
+    margin-bottom: 20px;
+  }
+
+  .projects-cta-description {
+    margin-bottom: 24px;
+  }
+
+}
+
+/* Tablet */
+
+@media (width < 1024px) {
+
+  .projects-page .projects-cta-section {
+    min-height: auto;
+  }
+
+  .projects-cta-container {
+    grid-template-columns: 1fr;
+    gap: 36px;
+    padding-block: 48px;
+  }
+
+  .projects-cta-content {
+    align-items: center;
+    text-align: center;
+  }
+
+  .projects-cta-content h2 {
+    font-size: clamp(36px, 6vw, 58px);
+  }
+
+  .projects-cta-description {
+    max-width: 620px;
+  }
+
+  .projects-cta-visual {
+    max-width: 760px;
+    justify-self: center;
+  }
+
+  .projects-cta-botanical {
+    width: 160px;
+    opacity: 0.12;
+  }
+
+}
+
+/* Mobile */
+
+@media (width < 768px) {
+
+  .projects-cta-container {
+    gap: 28px;
+    padding-block: 36px;
+  }
+
+  .projects-cta-eyebrow {
+    gap: 9px;
+    margin-bottom: 20px;
+    font-size: 12px;
+    letter-spacing: 2px;
+  }
+
+  .projects-cta-eyebrow-mark {
+    width: 44px;
+    height: 3px;
+  }
+
+  .projects-cta-content h2 {
+    font-size: clamp(30px, 7vw, 46px);
+    margin-bottom: 18px;
+    letter-spacing: -0.5px;
+  }
+
+  .projects-cta-description {
+    font-size: 15px;
+    margin-bottom: 24px;
+  }
+
+  .projects-cta-button {
+    min-height: 50px;
+    padding: 13px 24px;
+    font-size: 14px;
+  }
+
+  .projects-cta-visual {
+    padding: 4px;
+  }
+
+  .projects-cta-botanical {
+    width: 110px;
+  }
+
+}
+
+/* =================================================
+   SECTION 06 — RESPONSIVE STYLES — ENDED
+================================================== */

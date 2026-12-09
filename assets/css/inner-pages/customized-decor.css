@@ -1,0 +1,2322 @@
+/* ==================================================
+   SECTION 01 — CUSTOMIZED DÉCOR HERO — STARTED
+=================================================== */
+
+.customized-decor-page .decor-hero-section {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  align-items: center;
+  min-height: var(--section-min-height);
+  margin: 0;
+  padding-block: 32px;
+  background: linear-gradient(
+    135deg,
+    #f8f3e9,
+    #f4eadc
+  );
+  box-sizing: border-box;
+}
+
+.decor-hero-layout {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+
+.decor-hero-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: clamp(16px, 2.5vh, 28px);
+  width: 43%;
+  padding-block: 24px;
+}
+
+/* Eyebrow */
+
+.decor-hero-eyebrow {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: center;
+  gap: 12px;
+  margin: 0;
+  color: var(--color-primary-dark);
+  font-family: var(--font-heading);
+  font-size: clamp(1.1rem, 1.7vw, 1.65rem);
+  font-weight: 500;
+}
+
+.decor-hero-eyebrow::before {
+  content: "";
+  display: block;
+  width: 76px;
+  height: 5px;
+  border-radius: var(--radius-full);
+  background: var(--color-secondary);
+}
+
+/* Main Heading */
+
+.decor-hero-title {
+  margin: 0;
+  color: var(--color-primary-dark);
+  font-family: var(--font-heading);
+  font-size: clamp(2.8rem, 5.1vw, 5.8rem);
+  font-weight: 700;
+  line-height: 1.04;
+  letter-spacing: -0.045em;
+}
+
+/* Description */
+
+.decor-hero-description {
+  max-width: 540px;
+  margin: 0;
+  color: var(--color-text);
+  font-size: clamp(1rem, 1.4vw, 1.3rem);
+  line-height: 1.65;
+}
+
+/* Primary CTA */
+
+.decor-hero-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  min-height: 54px;
+  padding: 14px 26px;
+  border: 1px solid transparent;
+  border-radius: var(--radius-lg);
+  background: var(--color-primary-dark);
+  color: var(--color-white);
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-semibold);
+  text-decoration: none;
+  transition:
+    background-color var(--transition-normal),
+    color var(--transition-normal),
+    border-color var(--transition-normal);
+}
+
+.decor-hero-btn svg {
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+}
+
+.decor-hero-btn:hover {
+  border-color: var(--color-secondary);
+  background: var(--color-primary);
+  color: var(--color-white);
+}
+
+.decor-hero-btn:focus-visible {
+  outline: 3px solid var(--color-secondary-dark);
+  outline-offset: 4px;
+}
+
+/* Golden Curved Image Composition */
+
+.decor-hero-visual {
+  position: absolute;
+  z-index: 1;
+  inset-block: 0;
+  right: 0;
+  width: 57%;
+  background: linear-gradient(
+    160deg,
+    #f3dfad 0%,
+    #b88b40 35%,
+    #f7e5b5 65%,
+    #b88b40 100%
+  );
+
+  clip-path: polygon(
+    12% 0%,
+    9% 5%,
+    6.5% 10%,
+    4.5% 15%,
+    3% 20%,
+    2% 25%,
+    1.5% 30%,
+    1.7% 35%,
+    2.5% 40%,
+    3.8% 45%,
+    5.2% 50%,
+    6.5% 55%,
+    7.4% 60%,
+    7.8% 65%,
+    7.6% 70%,
+    6.8% 75%,
+    5.6% 80%,
+    4% 85%,
+    2% 90%,
+    0% 95%,
+    0% 100%,
+    100% 100%,
+    100% 0%
+  );
+}
+
+.decor-hero-visual img {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+
+  clip-path: polygon(
+    14% 0%,
+    11% 5%,
+    8.5% 10%,
+    6.5% 15%,
+    5% 20%,
+    4% 25%,
+    3.5% 30%,
+    3.7% 35%,
+    4.5% 40%,
+    5.8% 45%,
+    7.2% 50%,
+    8.5% 55%,
+    9.4% 60%,
+    9.8% 65%,
+    9.6% 70%,
+    8.8% 75%,
+    7.6% 80%,
+    6% 85%,
+    4% 90%,
+    2% 95%,
+    0% 100%,
+    100% 100%,
+    100% 0%
+  );
+}
+
+/* Compact Desktop Viewport */
+
+@media (min-width: 1024px) and (max-height: 800px) {
+  .customized-decor-page .decor-hero-section {
+    padding-block: 20px;
+  }
+
+  .decor-hero-content {
+    gap: 20px;
+    padding-block: 16px;
+  }
+
+  .decor-hero-title {
+    font-size: clamp(2.8rem, 4.8vw, 4.8rem);
+  }
+
+  .decor-hero-description {
+    font-size: var(--font-size-lg);
+    line-height: 1.55;
+  }
+}
+
+/* Tablet */
+
+@media (max-width: 1023px) {
+  .customized-decor-page .decor-hero-section {
+    flex-direction: column;
+    min-height: auto;
+    gap: 32px;
+    padding-block: 40px;
+  }
+
+  .decor-hero-layout {
+    justify-content: center;
+  }
+
+  .decor-hero-content {
+    align-items: center;
+    width: 100%;
+    max-width: 680px;
+    padding: 0;
+    text-align: center;
+  }
+
+  .decor-hero-title {
+    font-size: clamp(2.75rem, 6vw, 4.5rem);
+  }
+
+  .decor-hero-title br {
+    display: none;
+  }
+
+  .decor-hero-visual {
+    position: relative;
+    inset: auto;
+    width: calc(100% - var(--container-gutter) * 2);
+    max-width: 760px;
+    aspect-ratio: 16 / 10;
+    padding: 5px;
+    border-radius: 32px 100px 32px 32px;
+    clip-path: none;
+    box-sizing: border-box;
+  }
+
+  .decor-hero-visual img {
+    position: relative;
+    border-radius: 27px 95px 27px 27px;
+    clip-path: none;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 767px) {
+  .customized-decor-page .decor-hero-section {
+    gap: 24px;
+    padding-block: 32px;
+  }
+
+  .decor-hero-content {
+    gap: 18px;
+  }
+
+  .decor-hero-eyebrow {
+    font-size: 1rem;
+  }
+
+  .decor-hero-eyebrow::before {
+    width: 52px;
+    height: 4px;
+  }
+
+  .decor-hero-title {
+    font-size: clamp(2rem, 8vw, 3rem);
+  }
+
+  .decor-hero-description {
+    font-size: var(--font-size-base);
+  }
+
+  .decor-hero-btn {
+    min-height: 48px;
+    padding: 12px 20px;
+    font-size: var(--font-size-base);
+  }
+
+  .decor-hero-visual {
+    aspect-ratio: 4 / 3;
+    border-radius: 20px 60px 20px 20px;
+  }
+
+  .decor-hero-visual img {
+    border-radius: 15px 55px 15px 15px;
+  }
+}
+
+/* Small Mobile */
+
+@media (max-width: 479px) {
+  .decor-hero-btn {
+    width: 100%;
+  }
+}
+
+/* Reduced Motion */
+
+@media (prefers-reduced-motion: reduce) {
+  .decor-hero-btn {
+    transition: none;
+  }
+}
+
+/* ==================================================
+   SECTION 01 — CUSTOMIZED DÉCOR HERO — ENDED
+=================================================== */
+
+/* ==================================================
+   SECTION 02 — BESPOKE FURNITURE — STARTED
+=================================================== */
+
+.customized-decor-page .bespoke-furniture-section {
+  display: flex;
+  align-items: center;
+  min-height: var(
+    --section-min-height,
+    calc(100svh - var(--header-height, 90px))
+  );
+  margin: 0;
+  padding-block: 40px;
+  background: linear-gradient(
+    135deg,
+    #faf7f0,
+    #f5eee3
+  );
+  box-sizing: border-box;
+}
+
+/* Main Layout */
+
+.bespoke-furniture-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+  align-items: center;
+  gap: clamp(32px, 4vw, 64px);
+}
+
+/* Left Side — Image Composition */
+
+.bespoke-furniture-visual {
+  position: relative;
+  isolation: isolate;
+  padding: 18px 12px 18px 24px;
+  min-width: 0;
+}
+
+/* Decorative Golden Outline */
+
+.bespoke-furniture-visual::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  top: 0;
+  bottom: 0;
+  left: 12px;
+  width: 70%;
+  border: 3px solid #c5a15b;
+  border-radius: 40px 40px 65px 40px;
+  pointer-events: none;
+}
+
+/* Decorative Golden Background */
+
+.bespoke-furniture-visual::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  top: 14%;
+  bottom: 12%;
+  left: 0;
+  width: 58%;
+  border-radius: 30px 50px 50px 50px;
+  background: linear-gradient(
+    145deg,
+    #c49a48,
+    #f0dba5,
+    #c49a48
+  );
+  pointer-events: none;
+}
+
+/* Image Frame */
+
+.bespoke-furniture-frame {
+  position: relative;
+  width: 100%;
+  border: 3px solid #ffffff;
+  border-radius: 100px 42px 42px 42px;
+  overflow: hidden;
+  box-sizing: border-box;
+  box-shadow: 0 12px 32px rgba(48, 72, 63, 0.1);
+}
+
+.bespoke-furniture-frame img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 5;
+  max-height: 560px;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* Right Side — Content */
+
+.bespoke-furniture-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: clamp(18px, 2.6vh, 28px);
+  min-width: 0;
+}
+
+/* Eyebrow */
+
+.bespoke-furniture-eyebrow {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: center;
+  gap: 10px;
+  margin: 0;
+  color: var(--color-primary-dark);
+  font-size: clamp(0.85rem, 1.1vw, 1rem);
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.bespoke-furniture-eyebrow::before {
+  content: "";
+  display: block;
+  width: 64px;
+  height: 4px;
+  border-radius: 20px;
+  background: var(--color-secondary);
+}
+
+/* Section Heading */
+
+.bespoke-furniture-title {
+  margin: 0;
+  color: var(--color-primary-dark);
+  font-family: var(--font-heading);
+  font-size: clamp(2.2rem, 3.5vw, 4rem);
+  font-weight: 700;
+  line-height: 1.12;
+  letter-spacing: -0.035em;
+}
+
+/* Description */
+
+.bespoke-furniture-description {
+  margin: 0;
+  color: var(--color-text);
+  font-size: clamp(1rem, 1.25vw, 1.15rem);
+  line-height: 1.65;
+}
+
+/* Furniture Features */
+
+.bespoke-furniture-features {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: stretch;
+  width: 100%;
+  margin-block: 4px;
+}
+
+.bespoke-furniture-feature {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding-inline: 12px;
+  text-align: center;
+}
+
+/* Vertical Feature Dividers */
+
+.bespoke-furniture-feature:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  top: 28%;
+  bottom: 8%;
+  right: 0;
+  width: 1px;
+  background: rgba(181, 148, 91, 0.55);
+}
+
+/* Feature Icons */
+
+.bespoke-furniture-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: #f4e8c9;
+  color: #a47b27;
+}
+
+.bespoke-furniture-icon svg {
+  width: 34px;
+  height: 34px;
+}
+
+/* Feature Headings */
+
+.bespoke-furniture-feature h3 {
+  margin: 0;
+  color: var(--color-primary-dark);
+  font-family: var(--font-body, Arial, sans-serif);
+  font-size: clamp(0.9rem, 1.1vw, 1.1rem);
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+/* Feature Descriptions */
+
+.bespoke-furniture-feature p {
+  margin: 0;
+  color: var(--color-text);
+  font-size: clamp(0.85rem, 1vw, 1rem);
+  line-height: 1.5;
+}
+
+/* Section CTA */
+
+.bespoke-furniture-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  min-height: 52px;
+  padding: 14px 24px;
+  border: 1px solid transparent;
+  border-radius: var(--radius-lg, 12px);
+  background: var(--color-primary-dark);
+  color: var(--color-white);
+  font-size: var(--font-size-base, 1rem);
+  font-weight: 600;
+  text-decoration: none;
+  transition:
+    background-color var(--transition-normal, 0.3s),
+    border-color var(--transition-normal, 0.3s);
+}
+
+.bespoke-furniture-btn svg {
+  flex-shrink: 0;
+  width: 22px;
+  height: 22px;
+}
+
+.bespoke-furniture-btn:hover {
+  background: var(--color-primary);
+  border-color: var(--color-secondary);
+  color: var(--color-white);
+}
+
+.bespoke-furniture-btn:focus-visible {
+  outline: 3px solid var(--color-secondary-dark, #a47b27);
+  outline-offset: 4px;
+}
+
+/* Compact Desktop Viewport */
+
+@media (min-width: 1024px) and (max-height: 800px) {
+  .customized-decor-page .bespoke-furniture-section {
+    padding-block: 24px;
+  }
+
+  .bespoke-furniture-frame img {
+    max-height: calc(
+      100svh - var(--header-height, 90px) - 100px
+    );
+  }
+
+  .bespoke-furniture-content {
+    gap: 18px;
+  }
+
+  .bespoke-furniture-title {
+    font-size: clamp(2.2rem, 3.3vw, 3.5rem);
+  }
+
+  .bespoke-furniture-icon {
+    width: 56px;
+    height: 56px;
+  }
+
+  .bespoke-furniture-icon svg {
+    width: 30px;
+    height: 30px;
+  }
+}
+
+/* Tablet */
+
+@media (max-width: 1023px) {
+  .customized-decor-page .bespoke-furniture-section {
+    min-height: auto;
+    padding-block: 48px;
+  }
+
+  .bespoke-furniture-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 32px;
+  }
+
+  .bespoke-furniture-visual {
+    width: 100%;
+    max-width: 480px;
+    margin-inline: auto;
+    box-sizing: border-box;
+  }
+
+  .bespoke-furniture-frame img {
+    max-height: none;
+  }
+
+  .bespoke-furniture-content {
+    align-items: center;
+    text-align: center;
+    max-width: 720px;
+    margin-inline: auto;
+  }
+
+  .bespoke-furniture-title {
+    font-size: clamp(2rem, 5vw, 3.5rem);
+  }
+
+  .bespoke-furniture-features {
+    margin-block: 8px;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 767px) {
+  .customized-decor-page .bespoke-furniture-section {
+    padding-block: 32px;
+  }
+
+  .bespoke-furniture-layout {
+    gap: 24px;
+  }
+
+  .bespoke-furniture-visual {
+    max-width: 380px;
+    padding: 12px 8px 12px 16px;
+  }
+
+  .bespoke-furniture-frame {
+    border-radius: 65px 28px 28px 28px;
+  }
+
+  .bespoke-furniture-content {
+    gap: 18px;
+  }
+
+  .bespoke-furniture-title {
+    font-size: clamp(1.9rem, 7vw, 2.75rem);
+  }
+
+  .bespoke-furniture-features {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+  }
+
+  .bespoke-furniture-feature {
+    padding: 18px 12px;
+  }
+
+  .bespoke-furniture-feature:not(:last-child)::after {
+    top: auto;
+    right: 15%;
+    bottom: 0;
+    left: 15%;
+    width: 70%;
+    height: 1px;
+  }
+
+  .bespoke-furniture-feature h3 {
+    font-size: 1.05rem;
+  }
+
+  .bespoke-furniture-feature p {
+    font-size: 0.95rem;
+  }
+
+  .bespoke-furniture-btn {
+    max-width: 100%;
+    min-height: 48px;
+    padding: 12px 18px;
+    box-sizing: border-box;
+  }
+}
+
+/* Small Mobile */
+
+@media (max-width: 479px) {
+  .bespoke-furniture-btn {
+    width: 100%;
+  }
+}
+
+/* Reduced Motion */
+
+@media (prefers-reduced-motion: reduce) {
+  .bespoke-furniture-btn {
+    transition: none;
+  }
+}
+
+/* ==================================================
+   SECTION 02 — BESPOKE FURNITURE — ENDED
+=================================================== */
+
+/* ==================================================
+   SECTION 03 — DECORATIVE LIGHTING — STARTED
+=================================================== */
+
+.customized-decor-page .decorative-lighting-section {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  align-items: center;
+  min-height: var(
+    --section-min-height,
+    calc(100svh - var(--header-height, 90px))
+  );
+  margin: 0;
+  padding-block: 36px;
+  background: linear-gradient(
+    135deg,
+    #faf6ee,
+    #f4ebdd
+  );
+  box-sizing: border-box;
+}
+
+/* Main Layout */
+
+.decorative-lighting-layout {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+
+/* Left Side — Content */
+
+.decorative-lighting-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: clamp(18px, 2.5vh, 28px);
+  width: 47%;
+  min-width: 0;
+  padding-block: 20px;
+}
+
+/* Eyebrow */
+
+.decorative-lighting-eyebrow {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: center;
+  gap: 10px;
+  margin: 0;
+  color: var(--color-primary-dark);
+  font-size: clamp(0.85rem, 1.1vw, 1rem);
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.decorative-lighting-eyebrow::before {
+  content: "";
+  display: block;
+  width: 64px;
+  height: 4px;
+  border-radius: 20px;
+  background: var(--color-secondary);
+}
+
+/* Section Heading */
+
+.decorative-lighting-title {
+  margin: 0;
+  color: var(--color-primary-dark);
+  font-family: var(--font-heading);
+  font-size: clamp(2.5rem, 4.2vw, 4.8rem);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.04em;
+}
+
+/* Description */
+
+.decorative-lighting-description {
+  max-width: 540px;
+  margin: 0;
+  color: var(--color-text);
+  font-size: clamp(1rem, 1.25vw, 1.2rem);
+  line-height: 1.65;
+}
+
+/* Lighting Features */
+
+.decorative-lighting-features {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(16px, 2.4vh, 26px);
+  width: 100%;
+  margin: 4px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.decorative-lighting-feature {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+/* Circular Gold Icons */
+
+.decorative-lighting-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: linear-gradient(
+    135deg,
+    #f6e9c7,
+    #ecd29a
+  );
+  color: #956d24;
+}
+
+.decorative-lighting-icon svg {
+  width: 34px;
+  height: 34px;
+}
+
+/* Feature Content */
+
+.decorative-lighting-feature-text {
+  min-width: 0;
+  padding-left: 18px;
+  border-left: 1px solid rgba(181, 148, 91, 0.45);
+}
+
+.decorative-lighting-feature-text h3 {
+  margin: 0 0 5px;
+  color: var(--color-primary-dark);
+  font-family: var(--font-heading);
+  font-size: clamp(1.15rem, 1.6vw, 1.65rem);
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.decorative-lighting-feature-text p {
+  margin: 0;
+  color: var(--color-text);
+  font-size: clamp(0.9rem, 1.05vw, 1.05rem);
+  line-height: 1.5;
+}
+
+/* Right Side — Golden Curved Image */
+
+.decorative-lighting-visual {
+  position: absolute;
+  z-index: 1;
+  inset-block: 0;
+  right: 0;
+  width: 50%;
+  background: linear-gradient(
+    160deg,
+    #f3dfad 0%,
+    #b88b40 35%,
+    #f7e5b5 65%,
+    #b88b40 100%
+  );
+
+  clip-path: polygon(
+    20% 0%,
+    15% 5%,
+    11% 10%,
+    8% 15%,
+    5.5% 20%,
+    3.5% 25%,
+    2% 30%,
+    1.5% 35%,
+    1.8% 40%,
+    3% 45%,
+    5% 50%,
+    7% 55%,
+    9% 60%,
+    10.5% 65%,
+    11% 70%,
+    10.5% 75%,
+    9% 80%,
+    7% 85%,
+    4.5% 90%,
+    2% 95%,
+    0% 100%,
+    100% 100%,
+    100% 0%
+  );
+}
+
+.decorative-lighting-visual img {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+
+  clip-path: polygon(
+    22.5% 0%,
+    17.5% 5%,
+    13.5% 10%,
+    10.5% 15%,
+    8% 20%,
+    6% 25%,
+    4.5% 30%,
+    4% 35%,
+    4.3% 40%,
+    5.5% 45%,
+    7.5% 50%,
+    9.5% 55%,
+    11.5% 60%,
+    13% 65%,
+    13.5% 70%,
+    13% 75%,
+    11.5% 80%,
+    9.5% 85%,
+    7% 90%,
+    4.5% 95%,
+    2.5% 100%,
+    100% 100%,
+    100% 0%
+  );
+}
+
+/* Compact Desktop Viewport */
+
+@media (min-width: 1024px) and (max-height: 800px) {
+  .customized-decor-page .decorative-lighting-section {
+    padding-block: 24px;
+  }
+
+  .decorative-lighting-content {
+    gap: 18px;
+    padding-block: 12px;
+  }
+
+  .decorative-lighting-title {
+    font-size: clamp(2.4rem, 3.8vw, 4rem);
+  }
+
+  .decorative-lighting-description {
+    line-height: 1.55;
+  }
+
+  .decorative-lighting-features {
+    gap: 16px;
+  }
+
+  .decorative-lighting-icon {
+    width: 54px;
+    height: 54px;
+  }
+
+  .decorative-lighting-icon svg {
+    width: 28px;
+    height: 28px;
+  }
+}
+
+/* Tablet */
+
+@media (max-width: 1023px) {
+  .customized-decor-page .decorative-lighting-section {
+    flex-direction: column;
+    min-height: auto;
+    gap: 32px;
+    padding-block: 48px;
+  }
+
+  .decorative-lighting-layout {
+    justify-content: center;
+  }
+
+  .decorative-lighting-content {
+    align-items: center;
+    width: 100%;
+    max-width: 680px;
+    padding: 0;
+    text-align: center;
+  }
+
+  .decorative-lighting-title {
+    font-size: clamp(2.5rem, 5vw, 4rem);
+  }
+
+  .decorative-lighting-features {
+    width: fit-content;
+    max-width: 100%;
+    margin-inline: auto;
+    text-align: left;
+  }
+
+  .decorative-lighting-visual {
+    position: relative;
+    inset: auto;
+    width: calc(100% - var(--container-gutter, 24px) * 2);
+    max-width: 600px;
+    aspect-ratio: 5 / 4;
+    padding: 5px;
+    border-radius: 100px 32px 32px 32px;
+    clip-path: none;
+    box-sizing: border-box;
+  }
+
+  .decorative-lighting-visual img {
+    position: relative;
+    border-radius: 95px 27px 27px 27px;
+    clip-path: none;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 767px) {
+  .customized-decor-page .decorative-lighting-section {
+    gap: 24px;
+    padding-block: 32px;
+  }
+
+  .decorative-lighting-content {
+    gap: 18px;
+  }
+
+  .decorative-lighting-title {
+    font-size: clamp(2rem, 8vw, 3rem);
+  }
+
+  .decorative-lighting-eyebrow::before {
+    width: 52px;
+  }
+
+  .decorative-lighting-feature {
+    gap: 12px;
+  }
+
+  .decorative-lighting-feature-text {
+    padding-left: 12px;
+  }
+
+  .decorative-lighting-icon {
+    width: 48px;
+    height: 48px;
+  }
+
+  .decorative-lighting-icon svg {
+    width: 26px;
+    height: 26px;
+  }
+
+  .decorative-lighting-feature-text h3 {
+    font-size: 1.2rem;
+  }
+
+  .decorative-lighting-feature-text p {
+    font-size: 0.9rem;
+  }
+
+  .decorative-lighting-visual {
+    aspect-ratio: 4 / 5;
+    border-radius: 65px 24px 24px 24px;
+  }
+
+  .decorative-lighting-visual img {
+    border-radius: 60px 19px 19px 19px;
+  }
+}
+
+/* ==================================================
+   SECTION 03 — DECORATIVE LIGHTING — ENDED
+=================================================== */
+
+/* ==================================================
+   SECTION 04 — WALL ART & INTERIOR ACCESSORIES — STARTED
+=================================================== */
+
+.customized-decor-page .wall-art-accessories-section {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  align-items: center;
+  min-height: var(
+    --section-min-height,
+    calc(100svh - var(--header-height, 90px))
+  );
+  margin: 0;
+  padding-block: 32px;
+  background: linear-gradient(
+    135deg,
+    #faf6ee,
+    #f7eee1
+  );
+  box-sizing: border-box;
+}
+
+/* Decorative Golden Curved Background */
+
+.wall-art-accessories-section::before,
+.wall-art-accessories-section::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset-block: 0;
+  left: 0;
+  pointer-events: none;
+}
+
+.wall-art-accessories-section::before {
+  width: 46%;
+  background: linear-gradient(
+    145deg,
+    #b88b40,
+    #f5dfa6,
+    #c39a4d
+  );
+  clip-path: ellipse(100% 82% at 0% 43%);
+}
+
+.wall-art-accessories-section::after {
+  width: 44.5%;
+  background: linear-gradient(
+    145deg,
+    #30483f,
+    #19372c
+  );
+  clip-path: ellipse(100% 82% at 0% 43%);
+}
+
+/* Main Layout */
+
+.wall-art-layout {
+  display: grid;
+  grid-template-columns:
+    minmax(0, 1fr)
+    minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(32px, 4vw, 64px);
+  width: 100%;
+}
+
+/* Left Side — Image Composition */
+
+.wall-art-visual {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  max-height: min(
+    560px,
+    calc(100svh - var(--header-height, 90px) - 80px)
+  );
+  min-width: 0;
+}
+
+/* Shared Image Frames */
+
+.wall-art-image {
+  position: absolute;
+  overflow: hidden;
+  border: 4px solid #ffffff;
+  box-sizing: border-box;
+  box-shadow: 0 10px 24px rgba(32, 56, 46, 0.14);
+}
+
+.wall-art-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* Main Wall Art Image */
+
+.wall-art-image-main {
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 73%;
+  border-radius: 55px;
+}
+
+/* Statement Accessories Image */
+
+.wall-art-image-top {
+  z-index: 2;
+  top: 12%;
+  right: 0;
+  width: 38%;
+  height: 44%;
+  border-radius: 36px;
+}
+
+/* Refined Accents Image */
+
+.wall-art-image-bottom {
+  z-index: 2;
+  right: 4%;
+  bottom: 2%;
+  width: 34%;
+  height: 38%;
+  border-radius: 36px;
+}
+
+/* Right Side — Content */
+
+.wall-art-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: clamp(20px, 3vh, 32px);
+  min-width: 0;
+}
+
+/* Eyebrow */
+
+.wall-art-eyebrow {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: center;
+  gap: 10px;
+  margin: 0;
+  color: var(--color-primary-dark);
+  font-size: clamp(0.8rem, 1.05vw, 1rem);
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.wall-art-eyebrow::before {
+  content: "";
+  display: block;
+  width: 64px;
+  height: 4px;
+  border-radius: 20px;
+  background: var(--color-secondary);
+}
+
+/* Section Heading */
+
+.wall-art-title {
+  margin: 0;
+  color: var(--color-primary-dark);
+  font-family: var(--font-heading);
+  font-size: clamp(2.4rem, 4vw, 4.5rem);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.04em;
+}
+
+/* Description */
+
+.wall-art-description {
+  margin: 0;
+  color: var(--color-text);
+  font-size: clamp(1rem, 1.25vw, 1.2rem);
+  line-height: 1.65;
+}
+
+/* Artistic Features */
+
+.wall-art-features {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: stretch;
+  width: 100%;
+  margin-block: 8px;
+}
+
+.wall-art-feature {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding-inline: 10px;
+  text-align: center;
+}
+
+/* Vertical Golden Dividers */
+
+.wall-art-feature:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  top: 18%;
+  bottom: 4%;
+  right: 0;
+  width: 1px;
+  background: rgba(181, 148, 91, 0.65);
+}
+
+/* Circular Gold Icons */
+
+.wall-art-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background: linear-gradient(
+    135deg,
+    #fff0ca,
+    #f3e3b9
+  );
+  color: #a47b27;
+}
+
+.wall-art-icon svg {
+  width: 38px;
+  height: 38px;
+}
+
+/* Feature Headings */
+
+.wall-art-feature h3 {
+  margin: 0;
+  color: var(--color-primary-dark);
+  font-family: var(--font-heading);
+  font-size: clamp(1rem, 1.45vw, 1.5rem);
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+/* Section CTA */
+
+.wall-art-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  min-height: 52px;
+  padding: 14px 24px;
+  border: 1px solid transparent;
+  border-radius: var(--radius-lg, 12px);
+  background: var(--color-primary-dark);
+  color: var(--color-white);
+  font-size: var(--font-size-base, 1rem);
+  font-weight: 600;
+  text-decoration: none;
+  box-sizing: border-box;
+  transition:
+    background-color var(--transition-normal, 0.3s),
+    border-color var(--transition-normal, 0.3s);
+}
+
+.wall-art-btn svg {
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+}
+
+.wall-art-btn:hover {
+  background: var(--color-primary);
+  border-color: var(--color-secondary);
+  color: var(--color-white);
+}
+
+.wall-art-btn:focus-visible {
+  outline: 3px solid var(--color-secondary-dark, #a47b27);
+  outline-offset: 4px;
+}
+
+/* Compact Desktop Viewport */
+
+@media (min-width: 1024px) and (max-height: 800px) {
+
+  .customized-decor-page .wall-art-accessories-section {
+    padding-block: 24px;
+  }
+
+  .wall-art-content {
+    gap: 20px;
+  }
+
+  .wall-art-title {
+    font-size: clamp(2.3rem, 3.7vw, 3.8rem);
+  }
+
+  .wall-art-icon {
+    width: 60px;
+    height: 60px;
+  }
+
+  .wall-art-icon svg {
+    width: 32px;
+    height: 32px;
+  }
+
+  .wall-art-features {
+    margin-block: 4px;
+  }
+
+}
+
+/* Tablet */
+
+@media (max-width: 1023px) {
+
+  .customized-decor-page .wall-art-accessories-section {
+    min-height: auto;
+    padding-block: 48px;
+  }
+
+  .wall-art-accessories-section::before,
+  .wall-art-accessories-section::after {
+    display: none;
+  }
+
+  .wall-art-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 36px;
+  }
+
+  .wall-art-visual {
+    max-width: 560px;
+    max-height: none;
+    margin-inline: auto;
+  }
+
+  .wall-art-content {
+    align-items: center;
+    max-width: 720px;
+    margin-inline: auto;
+    text-align: center;
+  }
+
+  .wall-art-title {
+    font-size: clamp(2.5rem, 5vw, 4rem);
+  }
+
+}
+
+/* Mobile */
+
+@media (max-width: 767px) {
+
+  .customized-decor-page .wall-art-accessories-section {
+    padding-block: 32px;
+  }
+
+  .wall-art-layout {
+    gap: 28px;
+  }
+
+  .wall-art-visual {
+    max-width: 420px;
+  }
+
+  .wall-art-image {
+    border-width: 3px;
+  }
+
+  .wall-art-image-main {
+    border-radius: 32px;
+  }
+
+  .wall-art-image-top,
+  .wall-art-image-bottom {
+    border-radius: 22px;
+  }
+
+  .wall-art-content {
+    gap: 18px;
+  }
+
+  .wall-art-eyebrow {
+    font-size: 0.75rem;
+    letter-spacing: 0.1em;
+  }
+
+  .wall-art-eyebrow::before {
+    width: 52px;
+  }
+
+  .wall-art-title {
+    font-size: clamp(2rem, 7vw, 3rem);
+  }
+
+  .wall-art-feature {
+    gap: 10px;
+    padding-inline: 5px;
+  }
+
+  .wall-art-icon {
+    width: 48px;
+    height: 48px;
+  }
+
+  .wall-art-icon svg {
+    width: 26px;
+    height: 26px;
+  }
+
+  .wall-art-feature h3 {
+    font-size: 0.95rem;
+    overflow-wrap: anywhere;
+  }
+
+  .wall-art-btn {
+    min-height: 48px;
+    max-width: 100%;
+    padding: 12px 18px;
+  }
+
+}
+
+/* Small Mobile */
+
+@media (max-width: 479px) {
+
+  .wall-art-btn {
+    width: 100%;
+  }
+
+}
+
+/* Reduced Motion */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .wall-art-btn {
+    transition: none;
+  }
+
+}
+
+/* ==================================================
+   SECTION 04 — WALL ART & INTERIOR ACCESSORIES — ENDED
+=================================================== */
+
+/* ==================================================
+   SECTION 05 — LUXURY FABRICS & SOFT FURNISHINGS — STARTED
+=================================================== */
+
+.customized-decor-page .luxury-furnishings-section {
+  display: flex;
+  align-items: center;
+  min-height: var(
+    --section-min-height,
+    calc(100svh - var(--header-height, 90px))
+  );
+  margin: 0;
+  padding-block: 36px;
+  background: linear-gradient(
+    135deg,
+    #faf7f0,
+    #f7f0e5
+  );
+  box-sizing: border-box;
+}
+
+/* Main Layout */
+
+.luxury-furnishings-layout {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: clamp(28px, 4vh, 48px);
+  width: 100%;
+}
+
+/* Eyebrow */
+
+.luxury-furnishings-eyebrow {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: center;
+  gap: 10px;
+  max-width: 100%;
+  margin: 0;
+  color: var(--color-primary-dark);
+  font-size: clamp(0.8rem, 1.1vw, 1rem);
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  line-height: 1.6;
+  text-transform: uppercase;
+}
+
+.luxury-furnishings-eyebrow::before {
+  content: "";
+  display: block;
+  width: 64px;
+  height: 4px;
+  border-radius: 20px;
+  background: var(--color-secondary);
+}
+
+/* Two-Column Layout */
+
+.luxury-furnishings-grid {
+  display: grid;
+  grid-template-columns:
+    minmax(0, 0.95fr)
+    minmax(0, 1.05fr);
+  align-items: center;
+  gap: clamp(28px, 4vw, 64px);
+  width: 100%;
+}
+
+/* Left Side — Section Content */
+
+.luxury-furnishings-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: clamp(22px, 3vh, 36px);
+  min-width: 0;
+}
+
+/* Section Heading */
+
+.luxury-furnishings-title {
+  margin: 0;
+  color: var(--color-primary-dark);
+  font-family: var(--font-heading);
+  font-size: clamp(2.4rem, 4.1vw, 4.8rem);
+  font-weight: 700;
+  line-height: 1.08;
+  letter-spacing: -0.045em;
+  overflow-wrap: anywhere;
+}
+
+/* Section Description */
+
+.luxury-furnishings-description {
+  max-width: 540px;
+  margin: 0;
+  color: var(--color-text);
+  font-size: clamp(1rem, 1.25vw, 1.2rem);
+  line-height: 1.7;
+}
+
+/* Decorative Gold Ornament */
+
+.luxury-furnishings-ornament {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  align-self: center;
+  gap: 12px;
+  width: 68%;
+  max-width: 340px;
+  margin-top: 4px;
+  color: var(--color-secondary);
+}
+
+.luxury-furnishings-ornament span {
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    #dfc99c,
+    #b88b40
+  );
+}
+
+.luxury-furnishings-ornament span:last-child {
+  background: linear-gradient(
+    90deg,
+    #b88b40,
+    #dfc99c
+  );
+}
+
+.luxury-furnishings-ornament svg {
+  flex-shrink: 0;
+  width: 22px;
+  height: 22px;
+}
+
+/* Right Side — Furnishing Features */
+
+.luxury-furnishings-features {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0;
+  min-width: 0;
+  margin: 0;
+  padding: 0 0 0 clamp(24px, 3vw, 48px);
+  border-left: 1px solid var(--color-secondary);
+  list-style: none;
+}
+
+/* Individual Feature */
+
+.luxury-furnishings-feature {
+  position: relative;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(16px, 2vw, 28px);
+  padding-block: clamp(16px, 2.5vh, 26px);
+}
+
+.luxury-furnishings-feature:first-child {
+  padding-top: 0;
+}
+
+.luxury-furnishings-feature:last-child {
+  padding-bottom: 0;
+}
+
+/* Rounded Square Gold Icons */
+
+.luxury-furnishings-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: clamp(70px, 6.2vw, 100px);
+  height: clamp(70px, 6.2vw, 100px);
+  border: 1.5px solid #d7b77c;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.18);
+  color: #a47b27;
+  box-sizing: border-box;
+}
+
+.luxury-furnishings-icon svg {
+  display: block;
+  width: 58%;
+  height: 58%;
+}
+
+/* Feature Content */
+
+.luxury-furnishings-feature-text {
+  min-width: 0;
+}
+
+.luxury-furnishings-feature-text h3 {
+  margin: 0 0 6px;
+  color: var(--color-primary-dark);
+  font-family: var(--font-heading);
+  font-size: clamp(1.5rem, 2.1vw, 2.4rem);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+}
+
+.luxury-furnishings-feature-text p {
+  margin: 0;
+  color: var(--color-text);
+  font-size: clamp(0.95rem, 1.15vw, 1.1rem);
+  line-height: 1.55;
+}
+
+/* Horizontal Feature Dividers */
+
+.luxury-furnishings-feature:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: calc(
+    clamp(70px, 6.2vw, 100px) +
+    clamp(16px, 2vw, 28px)
+  );
+  height: 1px;
+  background: rgba(181, 148, 91, 0.55);
+}
+
+/* ==================================================
+   SECTION 05 — LUXURY FABRICS & SOFT FURNISHINGS RESPONSIVE — STARTED
+=================================================== */
+
+/* Compact Desktop Viewport */
+
+@media (min-width: 1024px) and (max-height: 800px) {
+
+  .customized-decor-page .luxury-furnishings-section {
+    padding-block: 24px;
+  }
+
+  .luxury-furnishings-layout {
+    gap: 28px;
+  }
+
+  .luxury-furnishings-content {
+    gap: 24px;
+  }
+
+  .luxury-furnishings-title {
+    font-size: clamp(2.4rem, 3.9vw, 4.2rem);
+  }
+
+  .luxury-furnishings-feature {
+    gap: 20px;
+    padding-block: 16px;
+  }
+
+  .luxury-furnishings-icon {
+    width: 72px;
+    height: 72px;
+    border-radius: 16px;
+  }
+
+  .luxury-furnishings-feature-text h3 {
+    font-size: clamp(1.4rem, 1.9vw, 2rem);
+  }
+
+  .luxury-furnishings-feature-text p {
+    font-size: 1rem;
+    line-height: 1.5;
+  }
+
+  .luxury-furnishings-feature:not(:last-child)::after {
+    left: 92px;
+  }
+
+}
+
+/* Tablet */
+
+@media (max-width: 1023px) {
+
+  .customized-decor-page .luxury-furnishings-section {
+    min-height: auto;
+    padding-block: 48px;
+  }
+
+  .luxury-furnishings-layout {
+    gap: 32px;
+  }
+
+  .luxury-furnishings-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 32px;
+  }
+
+  .luxury-furnishings-content {
+    align-items: center;
+    max-width: 680px;
+    margin-inline: auto;
+    text-align: center;
+  }
+
+  .luxury-furnishings-title {
+    font-size: clamp(2.5rem, 5.5vw, 4rem);
+  }
+
+  .luxury-furnishings-title br {
+    display: none;
+  }
+
+  .luxury-furnishings-features {
+    width: 100%;
+    max-width: 720px;
+    margin-inline: auto;
+    padding: 28px 0 0;
+    border-left: 0;
+    border-top: 1px solid var(--color-secondary);
+    box-sizing: border-box;
+  }
+
+}
+
+/* Mobile */
+
+@media (max-width: 767px) {
+
+  .customized-decor-page .luxury-furnishings-section {
+    padding-block: 32px;
+  }
+
+  .luxury-furnishings-layout {
+    gap: 24px;
+  }
+
+  .luxury-furnishings-eyebrow {
+    font-size: 0.75rem;
+    letter-spacing: 0.12em;
+  }
+
+  .luxury-furnishings-eyebrow::before {
+    width: 52px;
+  }
+
+  .luxury-furnishings-grid {
+    gap: 24px;
+  }
+
+  .luxury-furnishings-content {
+    gap: 18px;
+  }
+
+  .luxury-furnishings-title {
+    font-size: clamp(2rem, 7.5vw, 3rem);
+  }
+
+  .luxury-furnishings-description {
+    font-size: 1rem;
+    line-height: 1.6;
+  }
+
+  .luxury-furnishings-ornament {
+    width: 75%;
+  }
+
+  .luxury-furnishings-ornament svg {
+    width: 18px;
+    height: 18px;
+  }
+
+  .luxury-furnishings-features {
+    padding-top: 24px;
+  }
+
+  .luxury-furnishings-feature {
+    gap: 16px;
+    padding-block: 18px;
+  }
+
+  .luxury-furnishings-icon {
+    width: 60px;
+    height: 60px;
+    border-radius: 14px;
+  }
+
+  .luxury-furnishings-feature-text h3 {
+    font-size: 1.4rem;
+  }
+
+  .luxury-furnishings-feature-text p {
+    font-size: 0.95rem;
+    line-height: 1.55;
+  }
+
+  .luxury-furnishings-feature:not(:last-child)::after {
+    left: 76px;
+  }
+
+}
+
+/* ==================================================
+   SECTION 05 — LUXURY FABRICS & SOFT FURNISHINGS RESPONSIVE — ENDED
+=================================================== */
+
+/* ==================================================
+   SECTION 05 — LUXURY FABRICS & SOFT FURNISHINGS — ENDED
+=================================================== */
+
+/* ==================================================
+   SECTION 06 — CONSULTATION CTA — STARTED
+=================================================== */
+
+.customized-decor-page .decor-consultation-section {
+  display: flex;
+  align-items: center;
+  min-height: var(
+    --section-min-height,
+    calc(100svh - var(--header-height, 90px))
+  );
+  margin: 0;
+  padding-block: 36px;
+  background: linear-gradient(
+    135deg,
+    #faf7f0,
+    #f7eee3
+  );
+  box-sizing: border-box;
+}
+
+/* Main Layout */
+
+.decor-consultation-layout {
+  display: grid;
+  grid-template-columns:
+    minmax(0, 0.95fr)
+    minmax(0, 1.05fr);
+  align-items: center;
+  gap: clamp(32px, 4vw, 64px);
+  width: 100%;
+}
+
+/* Left Side — Content */
+
+.decor-consultation-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: clamp(20px, 3vh, 32px);
+  min-width: 0;
+}
+
+/* Eyebrow */
+
+.decor-consultation-eyebrow {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: center;
+  gap: 12px;
+  margin: 0;
+  color: var(--color-primary-dark);
+  font-size: clamp(0.85rem, 1.2vw, 1.1rem);
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+.decor-consultation-eyebrow::before {
+  content: "";
+  display: block;
+  width: 76px;
+  height: 5px;
+  border-radius: 20px;
+  background: var(--color-secondary);
+}
+
+/* Section Heading */
+
+.decor-consultation-title {
+  margin: 0;
+  color: var(--color-primary-dark);
+  font-family: var(--font-heading);
+  font-size: clamp(2.5rem, 4.3vw, 4.8rem);
+  font-weight: 700;
+  line-height: 1.08;
+  letter-spacing: -0.045em;
+}
+
+/* Description */
+
+.decor-consultation-description {
+  max-width: 560px;
+  margin: 0;
+  color: var(--color-text);
+  font-size: clamp(1rem, 1.35vw, 1.25rem);
+  line-height: 1.65;
+}
+
+/* Consultation Button */
+
+.decor-consultation-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  min-height: 54px;
+  padding: 14px 26px;
+  border: 1px solid transparent;
+  border-radius: var(--radius-lg, 12px);
+  background: var(--color-primary-dark);
+  color: var(--color-white);
+  font-size: var(--font-size-lg, 1.125rem);
+  font-weight: 600;
+  text-decoration: none;
+  box-sizing: border-box;
+  transition:
+    background-color var(--transition-normal, 0.3s),
+    border-color var(--transition-normal, 0.3s);
+}
+
+.decor-consultation-btn svg {
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+}
+
+.decor-consultation-btn:hover {
+  background: var(--color-primary);
+  border-color: var(--color-secondary);
+  color: var(--color-white);
+}
+
+.decor-consultation-btn:focus-visible {
+  outline: 3px solid var(--color-secondary);
+  outline-offset: 4px;
+}
+
+/* Right Side — Image Composition */
+
+.decor-consultation-visual {
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  max-width: 560px;
+  min-width: 0;
+  margin-inline: auto;
+  padding: 16px 14px 16px 0;
+  box-sizing: border-box;
+}
+
+/* Decorative Golden Outline */
+
+.decor-consultation-visual::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  border: 2px solid #c9a04e;
+  border-radius: 42% 0 30% 0;
+  pointer-events: none;
+}
+
+/* Curved Image Frame */
+
+.decor-consultation-frame {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  border-radius: 42% 0 30% 0;
+  box-sizing: border-box;
+}
+
+.decor-consultation-frame img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  max-height: min(
+    540px,
+    calc(100svh - var(--header-height, 90px) - 112px)
+  );
+  object-fit: cover;
+  object-position: center;
+}
+
+/* Compact Desktop Viewport */
+
+@media (min-width: 1024px) and (max-height: 800px) {
+
+  .customized-decor-page .decor-consultation-section {
+    padding-block: 24px;
+  }
+
+  .decor-consultation-content {
+    gap: 22px;
+  }
+
+  .decor-consultation-title {
+    font-size: clamp(2.4rem, 4vw, 4.2rem);
+  }
+
+  .decor-consultation-description {
+    line-height: 1.55;
+  }
+
+  .decor-consultation-frame img {
+    max-height: calc(
+      100svh - var(--header-height, 90px) - 90px
+    );
+  }
+
+}
+
+/* Tablet */
+
+@media (max-width: 1023px) {
+
+  .customized-decor-page .decor-consultation-section {
+    min-height: auto;
+    padding-block: 48px;
+  }
+
+  .decor-consultation-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 36px;
+  }
+
+  .decor-consultation-content {
+    align-items: center;
+    max-width: 680px;
+    margin-inline: auto;
+    text-align: center;
+  }
+
+  .decor-consultation-title {
+    font-size: clamp(2.5rem, 5.5vw, 4rem);
+  }
+
+  .decor-consultation-visual {
+    max-width: 520px;
+  }
+
+  .decor-consultation-frame img {
+    max-height: none;
+  }
+
+}
+
+/* Mobile */
+
+@media (max-width: 767px) {
+
+  .customized-decor-page .decor-consultation-section {
+    padding-block: 32px;
+  }
+
+  .decor-consultation-layout {
+    gap: 28px;
+  }
+
+  .decor-consultation-content {
+    gap: 18px;
+  }
+
+  .decor-consultation-eyebrow {
+    font-size: 0.8rem;
+    letter-spacing: 0.15em;
+  }
+
+  .decor-consultation-eyebrow::before {
+    width: 52px;
+    height: 4px;
+  }
+
+  .decor-consultation-title {
+    font-size: clamp(2rem, 7.5vw, 3rem);
+  }
+
+  .decor-consultation-description {
+    font-size: 1rem;
+    line-height: 1.6;
+  }
+
+  .decor-consultation-visual {
+    max-width: 420px;
+    padding: 10px 10px 10px 0;
+  }
+
+  .decor-consultation-btn {
+    min-height: 48px;
+    max-width: 100%;
+    padding: 12px 20px;
+    font-size: 1rem;
+  }
+
+}
+
+/* Small Mobile */
+
+@media (max-width: 479px) {
+
+  .decor-consultation-btn {
+    width: 100%;
+  }
+
+}
+
+/* Reduced Motion */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .decor-consultation-btn {
+    transition: none;
+  }
+
+}
+
+/* ==================================================
+   SECTION 06 — CONSULTATION CTA — ENDED
+=================================================== */

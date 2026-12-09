@@ -1,0 +1,2258 @@
+/* =================================================
+   01. RESPONSIVE BREAKPOINT CONTRACT STARTED
+================================================== */
+
+/*
+  Large Desktop: 1280px and above
+  Small Desktop: 1024px - 1279px
+  Tablet: 768px - 1023px
+  Mobile: Below 768px
+  Small Mobile: Below 480px
+
+  Desktop navigation switches to mobile navigation
+  below 1280px to accommodate the approved menu links.
+
+  Desktop viewport-conscious section sizing begins
+  at 1024px as established in layout.css.
+
+  All responsive rules reuse the shared container.
+*/
+
+/* =================================================
+   01. RESPONSIVE BREAKPOINT CONTRACT ENDED
+================================================== */
+
+/* =================================================
+   02. SMALL DESKTOP AND BELOW STARTED
+================================================== */
+
+@media (width < 1280px) {
+  :root {
+    --header-min-height: var(--header-height-tablet);
+  }
+
+  .header-container {
+    gap: var(--space-3);
+  }
+
+  .nav-toggle {
+    display: inline-flex;
+  }
+
+  .primary-nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: flex-start;
+    gap: var(--space-3);
+    padding: var(--space-4) var(--container-gutter);
+    max-height: max(0px, calc(var(--viewport-height) - var(--header-height)));
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    background-color: var(--color-surface);
+    border-bottom: 1px solid var(--color-border);
+    box-shadow: var(--shadow-md);
+  }
+
+  .primary-nav.is-open {
+    display: flex;
+  }
+
+  .primary-nav .nav-list {
+    width: 100%;
+    flex-direction: column;
+    align-items: stretch;
+    gap: var(--space-1);
+  }
+
+  .primary-nav .nav-item {
+    width: 100%;
+  }
+
+  .primary-nav .nav-link {
+    display: flex;
+    width: 100%;
+    min-height: 44px;
+    padding: var(--space-3);
+    border-radius: var(--radius-sm);
+    white-space: normal;
+  }
+
+  .primary-nav .nav-link:hover {
+    background-color: var(--color-primary-light);
+  }
+
+  .primary-nav .header-cta {
+    width: 100%;
+  }
+
+  .grid-4 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+/* =================================================
+   02. SMALL DESKTOP AND BELOW ENDED
+================================================== */
+
+/* =================================================
+   03. TABLET RESPONSIVE FOUNDATION STARTED
+================================================== */
+
+@media (width < 1024px) {
+  :root {
+    --container-gutter: clamp(1rem, 3vw, 2rem);
+    --section-padding-y: var(--space-10);
+    --section-content-gap: var(--space-6);
+  }
+
+  .header-brand .brand-icon {
+    width: 42px;
+    height: 42px;
+  }
+
+  .header-brand .brand-wordmark {
+    width: 120px;
+    max-height: 44px;
+  }
+
+  .grid-3,
+  .grid-4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-8);
+  }
+
+  .footer-main {
+    padding-block: var(--space-10);
+  }
+
+  .section-heading {
+    margin-bottom: var(--space-6);
+  }
+}
+
+/* =================================================
+   03. TABLET RESPONSIVE FOUNDATION ENDED
+================================================== */
+
+/* =================================================
+   04. MOBILE RESPONSIVE FOUNDATION STARTED
+================================================== */
+
+@media (width < 768px) {
+  :root {
+    --header-min-height: var(--header-height-mobile);
+    --container-gutter: clamp(1rem, 4vw, 1.5rem);
+    --section-padding-y: var(--space-8);
+    --section-content-gap: var(--space-5);
+
+    --font-size-h1: clamp(2rem, 7vw, 2.75rem);
+    --font-size-h2: clamp(1.75rem, 6vw, 2.25rem);
+    --font-size-h3: clamp(1.25rem, 4vw, 1.5rem);
+  }
+
+  .header-container {
+    flex-wrap: wrap;
+    gap: var(--space-2);
+  }
+
+  .header-brand {
+    flex: 0 1 auto;
+    min-width: 0;
+    gap: var(--space-2);
+  }
+
+  .header-brand .brand-icon {
+    width: 38px;
+    height: 38px;
+  }
+
+  .header-brand .brand-wordmark {
+    width: 108px;
+    max-height: 40px;
+  }
+
+  .header-actions {
+    gap: var(--space-2);
+  }
+
+  .header-actions .header-cta {
+    padding-inline: var(--space-3);
+    font-size: var(--font-size-xs);
+  }
+
+  .grid-2,
+  .grid-3,
+  .grid-4 {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-6);
+  }
+
+  .footer-main {
+    padding-block: var(--space-8);
+  }
+
+  .footer-bottom-container {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+  }
+
+  .footer-legal-links {
+    justify-content: center;
+  }
+
+  .section-heading {
+    margin-bottom: var(--space-5);
+  }
+
+  .section-actions {
+    gap: var(--space-3);
+  }
+}
+
+/* =================================================
+   04. MOBILE RESPONSIVE FOUNDATION ENDED
+================================================== */
+
+/* =================================================
+   05. SMALL MOBILE FOUNDATION STARTED
+================================================== */
+
+@media (width < 480px) {
+  :root {
+    --container-gutter: var(--space-4);
+    --section-padding-y: var(--space-8);
+  }
+
+  .header-brand .brand-icon {
+    width: 34px;
+    height: 34px;
+  }
+
+  .header-brand .brand-wordmark {
+    width: 96px;
+    max-height: 36px;
+  }
+
+  .header-actions {
+    margin-inline-start: auto;
+  }
+
+  .footer-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .footer-brand .brand-icon {
+    width: 46px;
+    height: 46px;
+  }
+
+  .footer-brand .brand-wordmark {
+    width: 132px;
+  }
+
+  .section-actions {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .section-actions > a,
+  .section-actions > button {
+    width: 100%;
+    text-align: center;
+  }
+}
+
+/* =================================================
+   05. SMALL MOBILE FOUNDATION ENDED
+================================================== */
+
+/* =================================================
+   06. RESPONSIVE INTEGRATION CONTRACT STARTED
+================================================== */
+
+/*
+  This stylesheet must load last.
+
+  JavaScript must use the same navigation breakpoint:
+
+  matchMedia("(width < 1280px)")
+
+  The mobile menu is positioned outside normal
+  document flow so opening it does not increase
+  the occupied sticky-header height.
+
+  The actual rendered header height will be
+  synchronized in main.js.
+
+  The shared container remains authoritative.
+
+  No additional anchor offsets are introduced here.
+
+  Individual section media queries should remain
+  inside their respective section development blocks
+  unless a genuine global responsive rule is needed.
+
+  Browser integration testing is required after
+  Master Prompt 05 creates the HTML foundation.
+*/
+
+/* =================================================
+   06. RESPONSIVE INTEGRATION CONTRACT ENDED
+================================================== */
+
+/* =================================================
+   NAVBAR RESPONSIVE STARTED
+================================================== */
+
+/* Compact Desktop Navigation */
+
+@media (1280px <= width < 1440px) {
+  .primary-nav .nav-list {
+    gap: clamp(0.625rem, 1vw, 0.875rem);
+  }
+
+  .primary-nav .nav-link {
+    font-size: 0.875rem;
+  }
+}
+
+/* Small Desktop and Tablet Navigation */
+
+@media (width < 1280px) {
+  .header-container {
+    clip-path: none;
+    flex-wrap: wrap;
+    gap: var(--space-3);
+  }
+
+  .header-brand {
+    isolation: auto;
+    padding-inline-end: var(--space-3);
+    padding-block: var(--space-1);
+    border-radius: var(--radius-sm);
+    background-color: var(--color-background);
+  }
+
+  .header-brand::before,
+  .header-brand::after {
+    display: none;
+  }
+
+  .header-actions {
+    padding-inline-start: 0;
+    border-inline-start: 0;
+  }
+
+  .nav-toggle {
+    margin-inline-start: auto;
+  }
+
+  .primary-nav {
+    background-color: var(--color-primary-dark);
+    border-bottom: 1px solid var(--color-secondary);
+  }
+
+  .primary-nav .nav-link {
+    color: var(--color-white);
+    font-size: 1rem;
+  }
+
+  .primary-nav .nav-link::before,
+  .primary-nav .nav-link::after {
+    right: var(--space-3);
+    left: var(--space-3);
+  }
+
+  .primary-nav .nav-link:hover,
+  .primary-nav .nav-link:focus-visible,
+  .primary-nav .nav-link[aria-current="location"],
+  .primary-nav .nav-link[aria-current="page"] {
+    color: var(--color-secondary-light);
+    background-color: rgba(255, 255, 255, 0.08);
+  }
+}
+
+/* Tablet */
+
+@media (width < 1024px) {
+  .header-brand {
+    gap: var(--space-2);
+  }
+
+  .brand-divider {
+    height: 36px;
+  }
+
+  .brand-tagline {
+    font-size: 9px;
+  }
+}
+
+/* Mobile */
+
+@media (width < 768px) {
+  .header-container {
+    gap: var(--space-2);
+  }
+
+  .header-brand {
+    padding-inline: var(--space-2);
+  }
+
+  .brand-divider {
+    height: 30px;
+  }
+
+  .brand-tagline {
+    display: none;
+  }
+
+  .header-actions .header-cta {
+    padding-inline: var(--space-3);
+    font-size: var(--font-size-xs);
+  }
+}
+
+/* Small Mobile */
+
+@media (width < 480px) {
+  .header-brand {
+    gap: var(--space-1);
+  }
+
+  .brand-divider {
+    display: none;
+  }
+
+  .header-actions {
+    margin-inline-start: 0;
+  }
+
+  .header-actions .header-cta {
+    white-space: normal;
+  }
+}
+
+/* Narrow Mobile Screens */
+
+@media (width < 400px) {
+  .header-actions {
+    flex: 1 0 100%;
+  }
+
+  .header-actions .header-cta {
+    width: 100%;
+  }
+}
+
+/* =================================================
+   EXPLORE THIS PAGE RESPONSIVE STARTED
+================================================== */
+
+/* Compact Desktop Navigation */
+
+@media (1280px <= width < 1440px) {
+  .inner-page .primary-nav .nav-list {
+    gap: 0.625rem;
+  }
+
+  .inner-page .page-explore-toggle {
+    gap: 4px;
+    font-size: 0.875rem;
+  }
+}
+
+/* Small Desktop, Tablet and Mobile */
+
+@media (width < 1280px) {
+  .inner-page .page-explore-toggle {
+    width: 100%;
+    justify-content: space-between;
+    text-align: left;
+  }
+
+  .inner-page .page-explore-menu {
+    position: static;
+    width: 100%;
+    min-width: 0;
+    max-height: none;
+    margin-top: 4px;
+    padding: 6px;
+    overflow: visible;
+    box-shadow: none;
+  }
+
+  .inner-page .page-explore-menu .page-explore-link {
+    min-height: 44px;
+    padding: 10px 14px;
+    white-space: normal;
+  }
+}
+
+/* Reduced Motion */
+
+@media (prefers-reduced-motion: reduce) {
+  .page-explore-toggle svg {
+    transition: none;
+  }
+}
+
+/* =================================================
+   EXPLORE THIS PAGE RESPONSIVE ENDED
+================================================== */
+
+/* =================================================
+   NAVBAR RESPONSIVE ENDED
+================================================== */
+
+/* =================================================
+   01. HERO RESPONSIVE STARTED
+================================================== */
+
+/* Desktop: Compact Viewport Height */
+
+@media (min-width: 1024px) and (max-height: 800px) {
+  .hero-layout {
+    padding-block: var(--space-3);
+  }
+
+  .hero-image-frame {
+    max-width: 510px;
+    margin-inline: auto;
+  }
+
+  .hero-content {
+    gap: var(--space-4);
+    padding-block: var(--space-5);
+  }
+
+  .hero-title {
+    font-size: clamp(2rem, 3vw, 2.85rem);
+  }
+}
+
+/* Small Desktop */
+
+@media (width < 1280px) {
+  .hero-layout {
+    gap: var(--space-6);
+  }
+
+  .hero-content {
+    padding-inline-end: var(--space-6);
+  }
+
+  .hero-btn-primary,
+  .hero-btn-secondary {
+    font-size: var(--font-size-sm);
+  }
+
+  .hero-btn-primary {
+    padding-inline: var(--space-4);
+  }
+}
+
+/* Tablet */
+
+@media (width < 1024px) {
+  .hero-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-6);
+    padding: 0;
+  }
+
+  .hero-layout::before {
+    display: none;
+  }
+
+  .hero-visual {
+    width: 100%;
+    max-width: 620px;
+    margin-inline: auto;
+  }
+
+  .hero-content {
+    align-items: center;
+    padding: var(--space-10) var(--space-8);
+    background: linear-gradient(
+      135deg,
+      var(--color-primary),
+      var(--color-primary-dark)
+    );
+    border-radius: var(--radius-xl);
+    text-align: center;
+  }
+
+  .hero-eyebrow::before {
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  .hero-title {
+    max-width: 22ch;
+    font-size: clamp(2rem, 4.5vw, 3rem);
+  }
+
+  .hero-actions {
+    justify-content: center;
+  }
+}
+
+/* Mobile */
+
+@media (width < 768px) {
+  .hero-layout {
+    gap: var(--space-5);
+  }
+
+  .hero-visual {
+    padding: 12px 12px 12px 10px;
+  }
+
+  .hero-visual::after {
+    inset-block-start: 22px;
+    border-radius: 20px;
+  }
+
+  .hero-image-frame {
+    border-radius: 18px;
+  }
+
+  .hero-slide-caption {
+    right: 16px;
+    bottom: 52px;
+    left: 16px;
+    gap: 4px;
+    padding-left: 10px;
+  }
+
+  .hero-slide-category {
+    font-size: 0.6rem;
+    letter-spacing: 0.1em;
+  }
+
+  .hero-slide-title {
+    font-size: clamp(1rem, 4vw, 1.4rem);
+  }
+
+  .hero-slider-controls {
+    right: 10px;
+    bottom: 6px;
+    left: 10px;
+  }
+
+  .hero-slider-dot {
+    width: 28px;
+    height: 32px;
+  }
+
+  .hero-slider-dot.is-active::before {
+    width: 20px;
+  }
+
+  .hero-content {
+    gap: var(--space-4);
+    padding: var(--space-8) var(--space-5);
+  }
+
+  .hero-title {
+    font-size: clamp(1.85rem, 6vw, 2.5rem);
+  }
+
+  .hero-eyebrow {
+    font-size: var(--font-size-xs);
+    letter-spacing: 0.15em;
+  }
+
+  .hero-tagline {
+    font-size: 1.3rem;
+  }
+
+  .hero-description {
+    font-size: var(--font-size-base);
+  }
+
+  .hero-botanical {
+    width: 100px;
+    opacity: 0.09;
+  }
+}
+
+/* Small Mobile */
+
+@media (width < 480px) {
+  .hero-content {
+    padding: var(--space-6) var(--space-4);
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+    gap: var(--space-3);
+  }
+
+  .hero-btn-primary,
+  .hero-btn-secondary {
+    width: 100%;
+  }
+
+  .hero-btn-primary {
+    padding: 12px 14px;
+  }
+}
+
+/* =================================================
+   01. HERO RESPONSIVE ENDED
+================================================== */
+
+/* =================================================
+   02. ABOUT US RESPONSIVE STARTED
+================================================== */
+
+/* Desktop: Compact Viewport Height */
+
+/* Desktop: Move About Us Content Upwards */
+
+@media (min-width: 1024px) {
+  .about-section {
+    padding-bottom: calc(var(--section-padding-y) + 30px);
+  }
+}
+
+/* Desktop: Compact Viewport Height */
+
+@media (min-width: 1024px) and (max-height: 800px) {
+  .about-layout {
+    gap: var(--space-4);
+  }
+
+  .about-content {
+    gap: var(--space-3);
+    padding-block: var(--space-2);
+  }
+
+  .about-title {
+    font-size: clamp(1.85rem, 2.8vw, 2.75rem);
+  }
+
+  .about-description {
+    font-size: var(--font-size-base);
+    line-height: 1.6;
+  }
+
+  .about-card-workspace {
+    aspect-ratio: 2 / 1;
+  }
+
+  .about-card-residential,
+  .about-card-decor {
+    margin-top: var(--space-8);
+  }
+}
+
+/* Small Desktop */
+
+@media (width < 1280px) {
+  .about-layout {
+    gap: var(--space-4);
+  }
+
+  .about-card-label {
+    gap: var(--space-2);
+    padding: 10px 14px;
+    font-size: var(--font-size-sm);
+  }
+
+  .about-card-label svg {
+    width: 20px;
+    height: 20px;
+  }
+}
+
+/* Tablet */
+
+@media (width < 1024px) {
+  .about-layout {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-rows: auto auto auto;
+    grid-template-areas:
+      "content content"
+      "residential decor"
+      "workspace workspace";
+    gap: var(--space-5);
+  }
+
+  .about-content {
+    padding-block: 0 var(--space-4);
+  }
+
+  .about-title {
+    font-size: clamp(2rem, 4.5vw, 3rem);
+  }
+
+  .about-description {
+    max-width: 55ch;
+  }
+
+  .about-card-residential,
+  .about-card-decor {
+    margin-top: 0;
+    aspect-ratio: 4 / 5;
+  }
+
+  .about-card-workspace {
+    aspect-ratio: 20 / 11;
+  }
+}
+
+/* Mobile */
+
+@media (width < 768px) {
+  .about-layout {
+    gap: var(--space-4);
+  }
+
+  .about-content {
+    gap: var(--space-4);
+  }
+
+  .about-title {
+    font-size: clamp(1.85rem, 6vw, 2.5rem);
+  }
+
+  .about-eyebrow {
+    font-size: var(--font-size-xs);
+    letter-spacing: 0.18em;
+  }
+
+  .about-description {
+    font-size: var(--font-size-base);
+  }
+
+  .about-card {
+    border-radius: var(--radius-lg);
+  }
+
+  .about-card-label {
+    bottom: var(--space-3);
+    left: var(--space-3);
+    max-width: calc(100% - 1.5rem);
+    gap: var(--space-2);
+    padding: 8px 12px;
+    font-size: var(--font-size-xs);
+  }
+
+  .about-card-label svg {
+    width: 18px;
+    height: 18px;
+  }
+}
+
+/* Small Mobile */
+
+@media (width < 480px) {
+  .about-layout {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto;
+    grid-template-areas:
+      "content"
+      "residential"
+      "workspace"
+      "decor";
+  }
+
+  .about-card-residential,
+  .about-card-decor {
+    aspect-ratio: 4 / 5;
+  }
+
+  .about-card-workspace {
+    aspect-ratio: 4 / 3;
+  }
+
+  .about-btn {
+    padding-inline: var(--space-4);
+    font-size: var(--font-size-sm);
+  }
+
+  .about-card-label {
+    font-size: var(--font-size-sm);
+  }
+}
+
+/* Reduced Motion */
+
+@media (prefers-reduced-motion: reduce) {
+  .about-btn {
+    transition: none;
+  }
+}
+
+/* =================================================
+   02. ABOUT US RESPONSIVE ENDED
+================================================== */
+
+/* =================================================
+   03. OUR SERVICES RESPONSIVE STARTED
+================================================== */
+
+/* Desktop: Compact Viewport Height */
+
+@media (min-width: 1024px) and (max-height: 900px) {
+  .services-heading {
+    gap: var(--space-2);
+    margin-bottom: var(--space-5);
+  }
+
+  .services-content {
+    gap: var(--space-4);
+  }
+
+  .services-link {
+    padding-block: var(--space-3);
+  }
+
+  .services-image {
+    max-height: 510px;
+  }
+}
+
+/* Desktop: Smaller Viewport Height */
+
+@media (min-width: 1024px) and (max-height: 800px) {
+  .services-section {
+    padding-block: var(--space-5);
+  }
+
+  .services-title {
+    font-size: clamp(1.85rem, 2.8vw, 2.65rem);
+  }
+
+  .services-eyebrow {
+    padding-top: var(--space-3);
+  }
+
+  .services-heading {
+    margin-bottom: var(--space-4);
+  }
+
+  .services-link {
+    gap: var(--space-3);
+    padding-block: 10px;
+  }
+
+  .services-number {
+    width: 46px;
+    height: 46px;
+    font-size: 1.2rem;
+  }
+
+  .services-item-content h3 {
+    font-size: clamp(1.15rem, 1.6vw, 1.45rem);
+  }
+
+  .services-item-content p {
+    font-size: var(--font-size-sm);
+  }
+
+  .services-image {
+    max-height: 440px;
+  }
+
+  .services-btn {
+    min-height: 48px;
+    padding: 10px 24px;
+  }
+}
+
+/* Small Desktop */
+
+@media (width < 1280px) {
+  .services-layout {
+    gap: var(--space-6);
+  }
+
+  .services-link {
+    gap: var(--space-3);
+  }
+
+  .services-arrow {
+    width: 24px;
+    height: 24px;
+  }
+}
+
+/* Tablet */
+
+@media (width < 1024px) {
+  .services-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-8);
+  }
+
+  .services-heading {
+    margin-bottom: var(--space-8);
+  }
+
+  .services-content {
+    gap: var(--space-5);
+  }
+
+  .services-item-content h3 {
+    font-size: 1.5rem;
+  }
+
+  .services-link {
+    padding-block: var(--space-4);
+  }
+
+  .services-image {
+    aspect-ratio: 6 / 5;
+  }
+
+  .services-botanical {
+    opacity: 0.1;
+  }
+}
+
+/* Mobile */
+
+@media (width < 768px) {
+  .services-heading {
+    gap: var(--space-3);
+    margin-bottom: var(--space-6);
+  }
+
+  .services-eyebrow {
+    font-size: var(--font-size-xs);
+    letter-spacing: 0.18em;
+  }
+
+  .services-title {
+    font-size: clamp(1.85rem, 6vw, 2.5rem);
+  }
+
+  .services-description {
+    font-size: var(--font-size-base);
+  }
+
+  .services-layout {
+    gap: var(--space-6);
+  }
+
+  .services-link {
+    gap: var(--space-3);
+  }
+
+  .services-number {
+    width: 42px;
+    height: 42px;
+    font-size: 1.1rem;
+  }
+
+  .services-item-content h3 {
+    font-size: 1.25rem;
+  }
+
+  .services-item-content p {
+    font-size: var(--font-size-sm);
+    line-height: 1.6;
+  }
+
+  .services-arrow {
+    width: 20px;
+    height: 20px;
+  }
+
+  .services-visual {
+    padding-top: 12px;
+    padding-right: 10px;
+  }
+
+  .services-image-frame {
+    border-radius: var(--radius-lg);
+  }
+
+  .services-image-caption {
+    bottom: var(--space-3);
+    left: var(--space-3);
+    max-width: calc(100% - 1.5rem);
+  }
+
+  .services-image-label {
+    gap: var(--space-2);
+    padding: 10px 16px;
+    font-size: var(--font-size-sm);
+  }
+
+  .services-image-label svg {
+    width: 22px;
+    height: 22px;
+  }
+
+  .services-botanical {
+    display: none;
+  }
+}
+
+/* Small Mobile */
+
+@media (width < 480px) {
+  .services-link {
+    gap: var(--space-2);
+  }
+
+  .services-number {
+    width: 36px;
+    height: 36px;
+    font-size: 1rem;
+  }
+
+  .services-item-content h3 {
+    font-size: 1.15rem;
+  }
+
+  .services-btn {
+    width: 100%;
+    padding-inline: var(--space-4);
+    font-size: var(--font-size-base);
+  }
+}
+
+/* Reduced Motion */
+
+@media (prefers-reduced-motion: reduce) {
+  .services-btn,
+  .services-arrow,
+  .services-item-content h3,
+  .services-image-label {
+    transition: none;
+  }
+
+  .services-link:hover .services-arrow {
+    transform: none;
+  }
+}
+
+/* =================================================
+   03. OUR SERVICES RESPONSIVE ENDED
+================================================== */
+
+/* =================================================
+   04. FEATURED PROJECTS RESPONSIVE STARTED
+================================================== */
+
+/* Desktop - Optimized Section Height */
+
+@media (min-width: 1024px) {
+  .projects-section {
+    padding-block: 1.25rem;
+  }
+
+  .projects-container {
+    gap: 1.25rem;
+  }
+
+  .projects-heading-content h2 {
+    font-size: clamp(2rem, 3vw, 2.75rem);
+    margin-bottom: 0.5rem;
+  }
+
+  .projects-eyebrow {
+    gap: 0.5rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .projects-intro {
+    max-width: 720px;
+    line-height: 1.5;
+  }
+
+  .projects-card-image {
+    aspect-ratio: 16 / 10;
+  }
+
+  .projects-card-content {
+    padding: 1rem 1.25rem;
+    gap: 0.5rem;
+  }
+
+  .projects-card-content p {
+    line-height: 1.5;
+  }
+
+  .projects-demo-note {
+    line-height: 1.3;
+  }
+}
+
+/* Desktop - Smaller Viewport Height */
+
+@media (min-width: 1024px) and (max-height: 800px) {
+  .projects-section {
+    padding-block: 1rem;
+  }
+
+  .projects-container {
+    gap: 1rem;
+  }
+
+  .projects-card-image {
+    aspect-ratio: 16 / 9;
+  }
+
+  .projects-card-content {
+    padding: 0.875rem 1rem;
+  }
+}
+
+/* Small Desktop */
+
+@media (width < 1280px) {
+  .projects-header {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1rem;
+  }
+
+  .projects-heading-content {
+    grid-column: 1;
+  }
+
+  .projects-primary-cta {
+    grid-column: 1;
+    justify-self: center;
+  }
+}
+
+/* Tablet */
+
+@media (width < 1024px) {
+  .projects-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.25rem;
+  }
+
+  .projects-card-content {
+    padding: 1.25rem;
+  }
+
+  .projects-card-content h3 {
+    font-size: 1.4rem;
+  }
+}
+
+/* Mobile */
+
+@media (width < 768px) {
+  .projects-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.25rem;
+  }
+
+  .projects-container {
+    gap: 1.5rem;
+  }
+
+  .projects-heading-content h2 {
+    font-size: clamp(1.875rem, 6vw, 2.5rem);
+  }
+
+  .projects-intro {
+    font-size: 0.9375rem;
+  }
+
+  .projects-card-image {
+    aspect-ratio: 4 / 3;
+  }
+
+  .projects-card-content {
+    padding: 1.25rem;
+  }
+
+  .projects-section::before,
+  .projects-section::after {
+    width: 100px;
+    opacity: 0.12;
+  }
+}
+
+/* Small Mobile */
+
+@media (width < 480px) {
+  .projects-primary-cta {
+    width: 100%;
+  }
+
+  .projects-card-content {
+    padding: 1rem;
+  }
+
+  .projects-card-content h3 {
+    font-size: 1.35rem;
+  }
+
+  .projects-card-content p {
+    font-size: 0.875rem;
+  }
+
+  .projects-category {
+    font-size: 0.6875rem;
+  }
+
+  .projects-eyebrow {
+    font-size: 0.75rem;
+  }
+}
+
+/* Reduced Motion */
+
+@media (prefers-reduced-motion: reduce) {
+  .projects-card,
+  .projects-card-image img,
+  .projects-primary-cta,
+  .projects-card-link {
+    transition: none;
+  }
+
+  .projects-card:hover .projects-card-image img {
+    transform: none;
+  }
+}
+
+/* =================================================
+   04. FEATURED PROJECTS RESPONSIVE ENDED
+================================================== */
+
+/* =================================================
+   05. WHY CHOOSE US RESPONSIVE STARTED
+================================================== */
+
+/* Desktop: Compact Viewport Height */
+
+@media (min-width: 1024px) and (max-height: 800px) {
+  .why-layout {
+    gap: var(--space-6);
+  }
+
+  .why-visual {
+    max-width: 540px;
+    margin-inline: auto;
+    padding-top: 24px;
+  }
+
+  .why-content {
+    gap: var(--space-3);
+  }
+
+  .why-title {
+    font-size: clamp(1.85rem, 2.8vw, 2.75rem);
+  }
+
+  .why-benefits {
+    gap: var(--space-4);
+  }
+
+  .why-benefit-icon {
+    width: 60px;
+  }
+
+  .why-benefit-content p {
+    line-height: 1.5;
+  }
+}
+
+/* Small Desktop */
+
+@media (width < 1280px) {
+  .why-layout {
+    gap: var(--space-6);
+  }
+
+  .why-benefit {
+    gap: var(--space-3);
+  }
+}
+
+/* Tablet */
+
+@media (width < 1024px) {
+  .why-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-8);
+  }
+
+  .why-visual {
+    max-width: 650px;
+    margin-inline: auto;
+  }
+
+  .why-content {
+    max-width: 650px;
+    margin-inline: auto;
+  }
+
+  .why-title {
+    font-size: clamp(2rem, 4.5vw, 3rem);
+  }
+
+  .why-benefit-icon {
+    width: 68px;
+  }
+
+  .why-benefit-content h3 {
+    font-size: 1.4rem;
+  }
+}
+
+/* Mobile */
+
+@media (width < 768px) {
+  .why-layout {
+    gap: var(--space-6);
+  }
+
+  .why-visual {
+    padding-top: 20px;
+  }
+
+  .why-image-main,
+  .why-image-secondary {
+    border-width: 4px;
+    border-radius: 18px;
+  }
+
+  .why-visual::before,
+  .why-visual::after {
+    border-radius: 18px;
+  }
+
+  .why-title {
+    font-size: clamp(1.85rem, 6vw, 2.5rem);
+  }
+
+  .why-title br {
+    display: none;
+  }
+
+  .why-eyebrow {
+    font-size: var(--font-size-xs);
+    letter-spacing: 0.12em;
+  }
+
+  .why-benefits {
+    gap: var(--space-5);
+  }
+
+  .why-benefit-icon {
+    width: 56px;
+    border-radius: 15px;
+  }
+
+  .why-benefit-content h3 {
+    font-size: 1.2rem;
+  }
+
+  .why-benefit-content p {
+    font-size: var(--font-size-sm);
+  }
+
+  .why-botanical {
+    opacity: 0.1;
+  }
+}
+
+/* Small Mobile */
+
+@media (width < 480px) {
+  .why-benefit {
+    align-items: start;
+    gap: var(--space-3);
+  }
+
+  .why-benefit-icon {
+    width: 48px;
+    border-radius: 12px;
+  }
+
+  .why-btn {
+    width: 100%;
+    font-size: var(--font-size-base);
+  }
+}
+
+/* =================================================
+   05. WHY CHOOSE US RESPONSIVE ENDED
+================================================== */
+
+/* =================================================
+   06. OUR DESIGN PROCESS RESPONSIVE STARTED
+================================================== */
+
+/* Desktop: Compact Viewport Height */
+
+@media (min-width: 1024px) and (max-height: 800px) {
+  .process-content {
+    gap: var(--space-4);
+  }
+
+  .process-title {
+    font-size: clamp(2rem, 3.5vw, 3rem);
+  }
+
+  .process-steps {
+    gap: var(--space-3);
+  }
+
+  .process-step {
+    padding-block: var(--space-3);
+  }
+
+  .process-visual {
+    padding-block: 18px;
+  }
+
+  .process-image-frame {
+    max-width: 390px;
+    margin-inline: auto;
+  }
+}
+
+/* Small Desktop */
+
+@media (1024px <= width < 1280px) {
+  .process-layout {
+    grid-template-columns:
+      minmax(0, 0.9fr)
+      minmax(0, 1.2fr)
+      minmax(0, 1.05fr);
+    gap: var(--space-4);
+  }
+
+  .process-step {
+    gap: var(--space-2);
+    padding-inline: var(--space-3);
+    border-radius: 18px;
+  }
+
+  .process-step-icon {
+    width: 44px;
+    border-radius: 12px;
+  }
+
+  .process-step-number {
+    width: 28px;
+    font-size: var(--font-size-xs);
+  }
+
+  .process-step-content {
+    padding-left: var(--space-2);
+  }
+
+  .process-btn {
+    padding-inline: var(--space-4);
+    gap: var(--space-3);
+  }
+
+  .process-image-frame {
+    border-radius: 28px;
+  }
+}
+
+/* Tablet */
+
+@media (width < 1024px) {
+  .process-layout {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-8);
+  }
+
+  .process-content {
+    grid-column: 1 / -1;
+    align-items: center;
+    text-align: center;
+  }
+
+  .process-eyebrow::before {
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  .process-title {
+    font-size: clamp(2rem, 4.5vw, 3rem);
+  }
+
+  .process-title br {
+    display: none;
+  }
+
+  .process-description {
+    max-width: 55ch;
+  }
+
+  .process-step-icon {
+    width: 52px;
+  }
+
+  .process-step-number {
+    width: 30px;
+  }
+
+  .process-visual {
+    align-self: center;
+  }
+}
+
+/* Mobile */
+
+@media (width < 768px) {
+  .process-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-8);
+  }
+
+  .process-content {
+    grid-column: auto;
+    gap: var(--space-4);
+  }
+
+  .process-title {
+    font-size: clamp(1.85rem, 6vw, 2.5rem);
+  }
+
+  .process-eyebrow {
+    font-size: var(--font-size-xs);
+    letter-spacing: 0.15em;
+  }
+
+  .process-description {
+    font-size: var(--font-size-base);
+  }
+
+  .process-steps {
+    gap: var(--space-4);
+  }
+
+  .process-step {
+    gap: var(--space-3);
+    padding: var(--space-4);
+    border-radius: 18px;
+  }
+
+  .process-step-icon {
+    width: 54px;
+    border-radius: 12px;
+  }
+
+  .process-step-content h3 {
+    font-size: 1.4rem;
+  }
+
+  .process-step-content p {
+    font-size: var(--font-size-sm);
+  }
+
+  .process-visual {
+    width: 100%;
+    max-width: 440px;
+    margin-inline: auto;
+    padding: 16px 12px 16px 0;
+  }
+
+  .process-image-frame {
+    border-width: 4px;
+    border-radius: 26px;
+  }
+
+  .process-visual::before,
+  .process-visual::after {
+    border-radius: 30px;
+  }
+
+  .process-botanical {
+    opacity: 0.1;
+  }
+}
+
+/* Small Mobile */
+
+@media (width < 480px) {
+  .process-step {
+    gap: var(--space-2);
+    padding: var(--space-3);
+  }
+
+  .process-step-number {
+    width: 26px;
+    font-size: var(--font-size-xs);
+  }
+
+  .process-step-icon {
+    width: 40px;
+  }
+
+  .process-step-content {
+    padding-left: var(--space-2);
+  }
+
+  .process-step-content h3 {
+    font-size: 1.2rem;
+  }
+
+  .process-btn {
+    width: 100%;
+    font-size: var(--font-size-base);
+  }
+}
+
+/* =================================================
+   06. OUR DESIGN PROCESS RESPONSIVE ENDED
+================================================== */
+
+/* =================================================
+   06. OUR DESIGN PROCESS RESPONSIVE ENDED
+================================================== */
+
+/* =================================================
+   08. FREQUENTLY ASKED QUESTIONS RESPONSIVE STARTED
+================================================== */
+
+/* Desktop: Compact Viewport Height */
+
+@media (min-width: 1024px) and (max-height: 800px) {
+  .faqs-section {
+    padding-block: var(--space-5);
+  }
+
+  .faqs-eyebrow {
+    margin-bottom: var(--space-3);
+  }
+
+  .faqs-title {
+    font-size: clamp(2rem, 3.2vw, 3rem);
+    margin-bottom: var(--space-3);
+  }
+
+  .faqs-description {
+    margin-bottom: var(--space-4);
+    font-size: var(--font-size-base);
+    line-height: 1.5;
+  }
+
+  .faqs-visual {
+    max-width: 300px;
+    margin-top: var(--space-2);
+  }
+
+  .faqs-question {
+    min-height: 60px;
+    padding-block: var(--space-3);
+    font-size: clamp(1.1rem, 1.6vw, 1.4rem);
+  }
+
+  .faqs-answer {
+    padding-block: var(--space-3);
+  }
+
+  .faqs-answer p {
+    font-size: var(--font-size-base);
+    line-height: 1.5;
+  }
+}
+
+/* Small Desktop */
+
+@media (width < 1280px) {
+  .faqs-layout {
+    gap: var(--space-8);
+  }
+
+  .faqs-eyebrow {
+    letter-spacing: 0.1em;
+  }
+
+  .faqs-question {
+    padding-inline: var(--space-5);
+  }
+
+  .faqs-answer {
+    padding-inline: var(--space-5);
+  }
+}
+
+/* Tablet */
+
+@media (width < 1024px) {
+  .faqs-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-8);
+  }
+
+  .faqs-content {
+    align-items: center;
+    text-align: center;
+  }
+
+  .faqs-eyebrow {
+    max-width: 480px;
+    justify-content: center;
+  }
+
+  .faqs-title {
+    font-size: clamp(2.5rem, 5vw, 3.5rem);
+  }
+
+  .faqs-description {
+    max-width: 60ch;
+  }
+
+  .faqs-visual {
+    max-width: 360px;
+    margin-inline: auto;
+  }
+
+  .faqs-question {
+    min-height: 68px;
+    font-size: clamp(1.15rem, 2.5vw, 1.5rem);
+  }
+}
+
+/* Mobile */
+
+@media (width < 768px) {
+  .faqs-layout {
+    gap: var(--space-6);
+  }
+
+  .faqs-eyebrow {
+    margin-bottom: var(--space-4);
+    font-size: var(--font-size-xs);
+    letter-spacing: 0.08em;
+  }
+
+  .faqs-title {
+    font-size: clamp(2rem, 7vw, 2.75rem);
+    margin-bottom: var(--space-4);
+  }
+
+  .faqs-description {
+    font-size: var(--font-size-base);
+  }
+
+  .faqs-visual {
+    max-width: 280px;
+  }
+
+  .faqs-accordion {
+    border-radius: var(--radius-lg);
+  }
+
+  .faqs-question {
+    min-height: 60px;
+    padding: var(--space-4);
+    font-size: 1.15rem;
+  }
+
+  .faqs-answer {
+    padding: var(--space-4);
+  }
+
+  .faqs-answer p {
+    font-size: var(--font-size-base);
+  }
+
+  .faqs-item:not(:last-child)::after {
+    margin-inline: var(--space-4);
+  }
+
+  .faqs-chevron {
+    width: 11px;
+    height: 11px;
+  }
+}
+
+/* Small Mobile */
+
+@media (width < 480px) {
+  .faqs-btn {
+    width: 100%;
+  }
+
+  .faqs-question {
+    gap: var(--space-3);
+    font-size: 1.05rem;
+  }
+
+  .faqs-visual {
+    max-width: 250px;
+  }
+}
+
+/* =================================================
+   08. FREQUENTLY ASKED QUESTIONS RESPONSIVE ENDED
+================================================== */
+
+/* =================================================
+   09. CONTACT / CTA RESPONSIVE STARTED
+================================================== */
+
+/* Compact Desktop Viewport */
+
+@media (min-width: 1024px) and (max-height: 900px) {
+  .contact-section {
+    padding-block: 20px;
+  }
+
+  .contact-heading {
+    gap: 8px;
+    margin-bottom: 20px;
+  }
+
+  .contact-eyebrow {
+    padding-top: 12px;
+  }
+
+  .contact-title {
+    font-size: clamp(2rem, 3vw, 2.75rem);
+  }
+
+  .contact-info,
+  .contact-form-panel {
+    padding: 24px;
+  }
+
+  .contact-divider {
+    margin-block: 16px;
+  }
+
+  .contact-info-title {
+    font-size: clamp(2rem, 3vw, 2.75rem);
+    margin-bottom: 12px;
+  }
+
+  .contact-info-description,
+  .contact-form-description {
+    margin-bottom: 16px;
+  }
+
+  .contact-details,
+  .contact-form,
+  .contact-form-grid {
+    gap: 12px;
+  }
+
+  .contact-field textarea {
+    height: 90px;
+    min-height: 90px;
+  }
+
+  .contact-submit {
+    min-height: 46px;
+  }
+}
+
+/* Tablet */
+
+@media (width < 1024px) {
+  .contact-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-6);
+  }
+
+  .contact-heading {
+    margin-bottom: var(--space-6);
+  }
+
+  .contact-info,
+  .contact-form-panel {
+    padding: var(--space-8);
+  }
+}
+
+/* Mobile */
+
+@media (width < 768px) {
+  .contact-title {
+    font-size: clamp(1.85rem, 6vw, 2.5rem);
+  }
+
+  .contact-heading {
+    margin-bottom: var(--space-5);
+  }
+
+  .contact-eyebrow {
+    font-size: var(--font-size-xs);
+  }
+
+  .contact-info,
+  .contact-form-panel {
+    padding: var(--space-5);
+  }
+
+  .contact-form-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-4);
+  }
+
+  .contact-info-title {
+    font-size: clamp(2rem, 7vw, 2.75rem);
+  }
+
+  .contact-form-title {
+    font-size: 1.75rem;
+  }
+
+  .contact-description,
+  .contact-info-description,
+  .contact-form-description {
+    font-size: var(--font-size-sm);
+  }
+
+  .contact-detail {
+    gap: var(--space-3);
+  }
+
+  .contact-botanical {
+    width: 120px;
+  }
+}
+
+/* Small Mobile */
+
+@media (width < 480px) {
+  .contact-info,
+  .contact-form-panel {
+    padding: var(--space-4);
+  }
+
+  .contact-detail-icon {
+    width: 40px;
+    height: 40px;
+  }
+
+  .contact-detail-icon svg {
+    width: 20px;
+    height: 20px;
+  }
+
+  .contact-detail-label {
+    font-size: 0.65rem;
+  }
+
+  .contact-submit {
+    font-size: 1rem;
+  }
+}
+
+/* =================================================
+   09. CONTACT / CTA RESPONSIVE ENDED
+================================================== */
+
+/* =================================================
+   GLOBAL FOOTER RESPONSIVE STARTED
+================================================== */
+
+/* Small Desktop */
+
+@media (width < 1280px) {
+  .footer-column {
+    padding-inline: 16px;
+  }
+
+  .footer-brand {
+    gap: 8px;
+    padding: 8px;
+  }
+
+  .footer-brand .brand-icon {
+    width: 38px;
+    height: 38px;
+  }
+
+  .footer-brand .brand-wordmark {
+    width: 120px;
+  }
+
+  .footer-brand-divider {
+    height: 36px;
+  }
+
+  .footer-contact-item {
+    gap: 8px;
+  }
+
+  .footer-contact-icon {
+    width: 36px;
+    height: 36px;
+  }
+}
+
+/* Tablet */
+
+@media (width < 1024px) {
+  .footer-main {
+    padding-block: 36px 28px;
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 32px;
+  }
+
+  .footer-column {
+    padding-inline: 0;
+  }
+
+  .footer-column + .footer-column {
+    border-inline-start: 0;
+  }
+
+  .footer-heading {
+    font-size: 1.5rem;
+  }
+
+  .footer-brand .brand-icon {
+    width: 46px;
+    height: 46px;
+  }
+
+  .footer-brand .brand-wordmark {
+    width: 145px;
+  }
+
+  .footer-links a {
+    min-height: 44px;
+  }
+
+  .footer-contact-item {
+    gap: 12px;
+  }
+
+  .footer-contact-icon {
+    width: 42px;
+    height: 42px;
+  }
+}
+
+/* Mobile */
+
+@media (width < 768px) {
+  .footer-main {
+    padding-block: 32px 24px;
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px 20px;
+  }
+
+  .footer-brand-column,
+  .footer-column:last-child {
+    grid-column: 1 / -1;
+  }
+
+  .footer-description {
+    max-width: 48ch;
+    margin-top: 16px;
+  }
+
+  .footer-heading {
+    margin-bottom: 12px;
+    font-size: 1.35rem;
+  }
+
+  .footer-contact {
+    gap: 16px;
+  }
+
+  .footer-botanical {
+    width: 120px;
+  }
+
+  .footer-demo-notice {
+    display: block;
+    margin-inline-start: 0;
+  }
+}
+
+/* Small Mobile */
+
+@media (width < 480px) {
+  .footer-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+  }
+
+  .footer-brand-column,
+  .footer-column:last-child {
+    grid-column: auto;
+  }
+
+  .footer-column + .footer-column {
+    padding-top: 20px;
+    border-top: 1px solid rgba(184, 155, 114, 0.25);
+  }
+
+  .footer-brand .brand-icon {
+    width: 42px;
+    height: 42px;
+  }
+
+  .footer-brand .brand-wordmark {
+    width: 132px;
+  }
+
+  .footer-copyright {
+    font-size: var(--font-size-xs);
+  }
+}
+
+/* Reduced Motion */
+
+@media (prefers-reduced-motion: reduce) {
+  .footer-links a {
+    transition: none;
+  }
+}
+
+/* =================================================
+   GLOBAL FOOTER RESPONSIVE ENDED
+================================================== */
+
+/* ==================================================
+   GLOBAL EYEBROW MARK ALIGNMENT
+================================================== */
+
+.hero-eyebrow::before,
+.about-eyebrow::before,
+.services-eyebrow::before,
+.projects-eyebrow::before,
+.why-eyebrow::before,
+.process-eyebrow::before,
+.inspirations-eyebrow::before,
+.faqs-eyebrow::before,
+.contact-eyebrow::before {
+  left: 0;
+  right: auto;
+  transform: none;
+  align-self: flex-start;
+}
+
+.projects-eyebrow {
+  align-items: flex-start;
+}
