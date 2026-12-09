@@ -1,5 +1,53 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <!-- Public website URLs will be added after confirmation. -->
+
+  <url>
+    <loc>https://techglowsolutionsindia.github.io/auraspace-interiors/</loc>
+  </url>
+
+  <url>
+    <loc>https://techglowsolutionsindia.github.io/auraspace-interiors/about.html</loc>
+  </url>
+
+  <url>
+    <loc>https://techglowsolutionsindia.github.io/auraspace-interiors/services.html</loc>
+  </url>
+
+  <url>
+    <loc>https://techglowsolutionsindia.github.io/auraspace-interiors/modular-kitchens.html</loc>
+  </url>
+
+  <url>
+    <loc>https://techglowsolutionsindia.github.io/auraspace-interiors/residential-interiors.html</loc>
+  </url>
+
+  <url>
+    <loc>https://techglowsolutionsindia.github.io/auraspace-interiors/office-interiors.html</loc>
+  </url>
+
+  <url>
+    <loc>https://techglowsolutionsindia.github.io/auraspace-interiors/customized-decor.html</loc>
+  </url>
+
+  <url>
+    <loc>https://techglowsolutionsindia.github.io/auraspace-interiors/projects.html</loc>
+  </url>
+
+  <url>
+    <loc>https://techglowsolutionsindia.github.io/auraspace-interiors/inspirations.html</loc>
+  </url>
+
+  <url>
+    <loc>https://techglowsolutionsindia.github.io/auraspace-interiors/privacy-policy.html</loc>
+  </url>
+
+  <url>
+    <loc>https://techglowsolutionsindia.github.io/auraspace-interiors/terms-and-conditions.html</loc>
+  </url>
+
+  <url>
+    <loc>https://techglowsolutionsindia.github.io/auraspace-interiors/sitemap.html</loc>
+  </url>
+
 </urlset>
