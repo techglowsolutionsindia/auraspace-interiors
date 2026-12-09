@@ -14,10 +14,10 @@ residential and commercial interior design services.
 - Website Type: Multi-Page Website
 - Business Category: Interior Design Services
 - Information Status: Demonstration Information
-- Project Status: Under Development
+- Project Status: Deployed — final documentation and backup pending
 - Official Domain: NOT AVAILABLE
-- GitHub Repository: NOT AVAILABLE
-- GitHub Pages URL: NOT AVAILABLE
+- GitHub Repository: https://github.com/techglowsolutionsindia/auraspace-interiors (inferred from live URL)
+- GitHub Pages URL: https://techglowsolutionsindia.github.io/auraspace-interiors/
 
 ## Technologies
 
@@ -26,6 +26,8 @@ residential and commercial interior design services.
 - Vanilla JavaScript
 - SVG
 - WebP Images
+- Google Apps Script
+- Google Sheets
 
 ## Brand Identity
 
@@ -41,13 +43,15 @@ residential and commercial interior design services.
 
 Open the project folder in Visual Studio Code.
 
-Use the Live Server extension after the homepage HTML
-foundation has been implemented.
+Use the Live Server extension to preview the website locally.
 
 ## Deployment
 
-GitHub Pages deployment is planned after website
-development, backend integration, and quality assurance.
+The website is live on GitHub Pages. All 12 pages have been developed. A successful live enquiry submission, Google Sheets storage and both email receipts were verified on 09 December 2026.
+
+[View live website](https://techglowsolutionsindia.github.io/auraspace-interiors/)
+
+Final documentation synchronization and backup remain pending. See PROJECT-DOCUMENTATION.md for verification scope and limitations.
 
 ## Disclaimer
 
